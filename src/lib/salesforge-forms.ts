@@ -29,4 +29,9 @@ export const SALESFORGE_FORMS: Record<string, SalesforgeForm> = {
     fields: { name: "name", phone: "phone", email: "email", notes: "message" },
     extras: ["company", "topic"],
   },
+  ama: {
+    name: "Ask Me Anything question",
+    fields: { name: "name", email: "email", notes: "question" },
+    extras: ["topic", "anonymous", "public_name", "publish_consent"],
+  },
 };

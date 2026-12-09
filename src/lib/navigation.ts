@@ -27,6 +27,8 @@ export type PrimaryNavEntry = NavMenu | NavItem;
 export const isMenu = (e: PrimaryNavEntry): e is NavMenu => "columns" in e;
 
 export const primaryNav: PrimaryNavEntry[] = [
+  // "Home" opens the main home page at the site root. The /prl landing page stays reachable from the footer ("Landing Page").
+  { label: "Home", href: "/" },
   {
     label: "Product",
     href: "/features",
@@ -548,9 +550,12 @@ export const footerNav: NavColumn[] = [
       { label: "About", href: "/about" },
       { label: "Why PRL.gg", href: "/why-prl-gg" },
       { label: "What's New", href: "/whats-new" },
+      { label: "Landing Page", href: "/prl" },
       { label: "Pricing", href: "/pricing" },
+      { label: "Fair Pricing", href: "/pricing/fair-price-guarantee" },
       { label: "Get Started", href: "/get-started" },
       { label: "Contact", href: "/contact" },
+      { label: "Ask Me Anything", href: "/ama" },
       { label: "Talk to Sales", href: "/contact/sales" },
       { label: "Bulk & API Enquiries", href: "/bulk-and-api-enquiries" },
       { label: "Help & Support", href: "/support" },

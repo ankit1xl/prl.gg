@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowRight, CalendarClock, LogIn, Rocket } from "lucide-react";
+import { ArrowRight, CalendarClock, Globe2, LogIn, Rocket } from "lucide-react";
 import { allPages, getBreadcrumbs, getHubChildren, getPage } from "@/content/registry";
 import type { PageEntry } from "@/content/types";
 import { PageJourney } from "@/components/page/PageJourney";
@@ -13,10 +13,27 @@ import { HeroMockup } from "@/components/page/HeroMockup";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { TypeText } from "@/components/ui/TypeText";
 import { Tilt3D } from "@/components/ui/Tilt3D";
+import { META } from "@/data/integrations-directory";
 
+
+/** Standalone pages (own app/ routes, outside the content inventory) listed on the site map. */
+const SITE_MAP_EXTRAS = {
+  label: "Overview & Policies",
+  items: [
+    { slug: "prl", title: "PRL.gg Overview" },
+    { slug: "ama", title: "Ask Me Anything (AMA)" },
+    { slug: "pricing/fair-price-guarantee", title: "Fair Price Guarantee (Draft)" },
+  ],
+};
+
+/** Inventory slugs served by their own app/ route instead of this catch-all. */
+const OWN_ROUTE = new Set(["about/awards", "ecosystem/integrations"]);
+
+/** Pages listed in the Integrations Directory link back to it first in their "Related" row. */
+const INTEGRATIONS = "ecosystem/integrations";
 
 export function generateStaticParams() {
-  return allPages.map((p) => ({ slug: p.slug.split("/") }));
+  return allPages.filter((p) => !OWN_ROUTE.has(p.slug)).map((p) => ({ slug: p.slug.split("/") }));
 }
 
 function resolve(slug: string[]) {
@@ -55,7 +72,8 @@ export default async function Page({ params }: PageProps<"/[...slug]">) {
   const page = resolve((await params).slug);
   if (!page) notFound();
 
-  const related = page.related.map(getPage).filter((p): p is PageEntry => !!p).slice(0, 4);
+  const relatedSlugs = page.slug in META ? [INTEGRATIONS, ...page.related.filter((s) => s !== INTEGRATIONS)] : page.related;
+  const related = relatedSlugs.map(getPage).filter((p): p is PageEntry => !!p).slice(0, 4);
   const crumbs = getBreadcrumbs(page);
   const Icon = categoryIcon[page.category];
   const article = !["hub", "legal", "contact"].includes(page.template);
@@ -187,6 +205,9 @@ export default async function Page({ params }: PageProps<"/[...slug]">) {
                 <ContactCard icon={CalendarClock} title="Book A Call With Sales" body="Pick a time or meet now on Google Meet." href={site.links.bookCall} cta="Book A Call" />
                 <ContactCard icon={Rocket} title="Create An Account" body="Sign up and create your first Personal Redirect Link." href={site.links.signup} cta="Get Started" />
                 <ContactCard icon={LogIn} title="Already A Customer?" body="Log in and open Support to send a request and follow its status." href={site.links.login} cta="Log In" />
+                {page.slug === "pricing" && (
+                  <ContactCard icon={Globe2} title="Fair Price Guarantee" body="A proposed country-based pricing approach, linked to World Bank GDP per capita. Rates are still to be confirmed." href="/pricing/fair-price-guarantee" cta="See The Draft Policy" />
+                )}
               </aside>
             </div>
           )
@@ -200,7 +221,7 @@ export default async function Page({ params }: PageProps<"/[...slug]">) {
               {page.sections.map((s, i) => <ContentSection key={s.heading} s={s} index={i} />)}
             </div>
             <div className="mt-12">
-              {page.slug === "site-map" ? <SiteMapListing groups={getHubChildren(page.slug)} /> : <HubListing groups={getHubChildren(page.slug)} />}
+              {page.slug === "site-map" ? <SiteMapListing groups={[...getHubChildren(page.slug), SITE_MAP_EXTRAS]} /> : <HubListing groups={getHubChildren(page.slug)} />}
             </div>
           </>
         )}

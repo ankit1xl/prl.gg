@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  ArrowRight, BadgeCheck, BarChart3, Ban, Bolt, Briefcase,  Code2, FolderKanban, Globe, Layers, Link2, Lock,
+  ArrowRight, BadgeCheck, BarChart3, Ban, Bolt, Briefcase, CircleHelp, Code2, FolderKanban, Globe, Layers, Link2, Lock,
   Megaphone, Repeat, Share2, ShieldCheck, ShoppingBag, Sparkles, Tags, Timer, Upload, Users, QrCode, Ticket, Home as HomeIcon,
 } from "lucide-react";
 import { site } from "@/lib/site";
@@ -24,6 +24,7 @@ import { CapabilityBento } from "@/components/ui/CapabilityBento";
 import { SecurityCube } from "@/components/ui/SecurityCube";
 import { StepsShowcase } from "@/components/ui/StepsShowcase";
 import { CommandCenter, LinkTransform, QrStudio } from "@/components/ui/Showcase3D";
+import { HOME_FAQS } from "@/content/home-faqs";
 
 export const metadata: Metadata = {
   title: { absolute: "PRL.gg | Personal Redirect Link: Smart URL Shortener" },
@@ -74,15 +75,6 @@ const STEPS = [
   { title: "Share and track", body: "Publish anywhere, then watch clicks, sources, devices and countries come in." },
 ];
 
-const FAQS = [
-  { q: "What is PRL.gg?", a: "PRL.gg is a smart URL shortener and link management platform. It turns long URLs into short, branded links and gives you the tools around them: custom slugs, QR codes, UTM parameters, analytics, passwords, expiry dates and campaign organisation." },
-  { q: "What does “Personal Redirect Link” mean?", a: "It's what PRL stands for. It describes a link that belongs to you: you choose the slug, decide where it points, set the rules around it, and can change the destination later without changing the link itself." },
-  { q: "Can I track clicks?", a: "Yes. PRL.gg reports total clicks, unique visitors, the click timeline, traffic sources, referrers, devices, browsers and countries, per link and per campaign." },
-  { q: "Can I change the destination URL later?", a: "Yes. Change where your link goes without changing the link you already shared, so printed material, social posts and QR codes stay valid." },
-  { q: "Can links expire automatically?", a: "Set an expiry date and PRL.gg disables the link automatically once that date passes. It suits flash sales, limited offers, event registrations and time-boxed campaigns." },
-  { q: "Will PRL.gg provide an API?", a: "PRL.gg is designed with future API integrations in mind. A public API isn't available today. Teams that need volume now can use bulk upload." },
-];
-
 export default async function Home() {
   const qrSvg = await QRCode.toString("https://prl.gg/summer", { type: "svg", margin: 1, color: { dark: "#07231a", light: "#ffffff" } });
   return (
@@ -107,6 +99,7 @@ export default async function Home() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={site.links.signup} className="btn-primary">Create A Short Link <ArrowRight className="size-4" aria-hidden /></a>
               <Link href="/features" className="btn-ghost">{linkLabel("/features", "Features")}</Link>
+              <Link href="/ama" className="btn border border-gold-400/70 bg-gold-100 text-gold-700 hover:border-gold-500"><CircleHelp className="size-4" aria-hidden /> Ask Me Anything</Link>
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-500">
               <li className="flex items-center gap-2"><Bolt className="size-4 text-gold-600" aria-hidden /> Millisecond redirects</li>
@@ -283,8 +276,26 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* Ask Me Anything */}
+      <section aria-labelledby="ama-title" className="pt-12 sm:pt-16">
+        <div className="container-x">
+          <div className="card relative flex flex-col gap-6 overflow-hidden p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+            <div className="pointer-events-none absolute -right-20 -top-24 size-64 rounded-full bg-gold-400/15 blur-3xl" aria-hidden />
+            <div className="relative min-w-0">
+              <p className="eyebrow"><CircleHelp className="size-3.5" aria-hidden /> Ask Me Anything (AMA)</p>
+              <h2 id="ama-title" className="mt-4 text-2xl font-extrabold sm:text-3xl"><TypeText text="Got A Question? Ask Our Team Anything" /></h2>
+              <p className="mt-2 text-ink-500">Ask about short links, QR codes, analytics or pricing. Selected answers are published for everyone.</p>
+            </div>
+            <div className="relative flex shrink-0 flex-wrap gap-3">
+              <Link href="/ama#ask-form" className="btn-primary">Ask A Question</Link>
+              <Link href="/ama#published-answers" className="btn-ghost">Read Answers <ArrowRight className="size-4" aria-hidden /></Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="faq" className="container-x py-12">
-        <FaqList faqs={FAQS} title="Questions, Answered" />
+        <FaqList faqs={HOME_FAQS} title="Questions, Answered" />
         <p className="pb-8 text-center"><Link href="/resources/faq" className="inline-flex items-center gap-1 font-semibold text-emerald-700 hover:underline">View All FAQs <ArrowRight className="size-4" aria-hidden /></Link></p>
       </section>
 

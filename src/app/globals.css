@@ -442,3 +442,8 @@ html, body { overflow-x: clip; }
 @keyframes hero-sheen { 0% { transform: translateX(-120%) skewX(-18deg); } 55%, 100% { transform: translateX(220%) skewX(-18deg); } }
 .hero-sheen { background: linear-gradient(100deg, transparent 35%, rgba(255,255,255,.10) 50%, transparent 65%); width: 60%; animation: hero-sheen 7s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .hero-sheen { animation: none; opacity: 0; } }
+
+/* Floating Offers/scroll stack (ScrollControls): on phones and tablets, leave room at the end of
+   both footers so the stack never covers footer links once the page is scrolled to the bottom. */
+@media (max-width: 1023px) { body > footer, footer.l7f { padding-bottom: 9.5rem; } }
+@media (min-width: 640px) and (max-width: 1023px) { body > footer, footer.l7f { padding-bottom: 11rem; } }

@@ -1,17 +1,22 @@
 "use client";
 
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ArrowDown, ArrowUp } from "lucide-react";
+import { ChevronDown, ChevronUp, Gift } from "lucide-react";
+
+/** The site's existing offers page (the Deals hub). */
+const OFFERS_HREF = "/deals";
 
 /**
  * 1. Every page opens at its hero: on each navigation, jump to the very top
  *    (unless the URL targets an anchor such as #faq-title).
- * 2. A floating toggle: "down" near the top of a long page, "up" once scrolled.
+ * 2. A fixed bottom-right stack on every page: an "Offers" pill (to the Deals hub) above
+ *    "scroll to top" and "scroll to bottom" buttons (the arrows only on pages long enough to scroll).
+ *    The stack is marked data-fab so pages can move it clear of their own sticky bars (see prl.css).
  */
 export function ScrollControls() {
   const pathname = usePathname();
-  const [nearTop, setNearTop] = useState(true);
   const [scrollable, setScrollable] = useState(false);
 
   // Reloads should not restore an old scroll position either.
@@ -47,7 +52,6 @@ export function ScrollControls() {
     const update = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       setScrollable(max > window.innerHeight * 0.5);
-      setNearTop(window.scrollY < Math.max(400, max / 2));
     };
     update();
     window.addEventListener("scroll", update, { passive: true });
@@ -58,20 +62,33 @@ export function ScrollControls() {
     };
   }, [pathname]);
 
-  if (!scrollable) return null;
-  const reduce = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const go = () =>
-    window.scrollTo({ top: nearTop ? document.documentElement.scrollHeight : 0, behavior: reduce ? "instant" : "smooth" });
+  const scrollToY = (top: number) => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top, behavior: reduce ? "instant" : "smooth" });
+  };
+  const ring = "outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-offwhite";
+  const circle = `inline-flex size-10 items-center justify-center rounded-full border border-line bg-surface/90 text-ink-900 shadow-[var(--shadow-lift)] backdrop-blur-md transition hover:-translate-y-0.5 hover:border-emerald-500 hover:text-emerald-700 motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:size-11 ${ring}`;
 
   return (
-    <button
-      type="button"
-      onClick={go}
-      aria-label={nearTop ? "Scroll To Bottom" : "Scroll To Top"}
-      title={nearTop ? "Scroll To Bottom" : "Scroll To Top"}
-      className="fixed right-4 bottom-4 z-40 inline-flex size-11 items-center justify-center rounded-full bg-forest-900 text-white shadow-[var(--shadow-lift)] ring-1 ring-white/10 transition hover:bg-forest-700 sm:right-6 sm:bottom-6"
-    >
-      {nearTop ? <ArrowDown className="size-5" aria-hidden /> : <ArrowUp className="size-5" aria-hidden />}
-    </button>
+    <div data-fab="" className="fixed right-3 bottom-3 z-40 flex flex-col items-end gap-2 transition-[bottom] duration-300 motion-reduce:transition-none sm:right-6 sm:bottom-6">
+      <Link
+        href={OFFERS_HREF}
+        aria-label="View offers"
+        aria-current={pathname === OFFERS_HREF ? "page" : undefined}
+        className={`inline-flex h-10 items-center gap-1.5 rounded-full bg-primary px-3.5 text-sm font-bold text-primary-fg shadow-[var(--shadow-lift)] ring-1 ring-white/15 transition hover:-translate-y-0.5 hover:bg-primary-hover hover:shadow-[0_12px_30px_-8px_var(--c-emerald-500)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:h-11 sm:px-4 ${ring}`}
+      >
+        <Gift className="size-4" aria-hidden /> Offers
+      </Link>
+      {scrollable && (
+        <>
+          <button type="button" onClick={() => scrollToY(0)} aria-label="Scroll to top" title="Scroll to top" className={circle}>
+            <ChevronUp className="size-5" aria-hidden />
+          </button>
+          <button type="button" onClick={() => scrollToY(document.documentElement.scrollHeight)} aria-label="Scroll to bottom" title="Scroll to bottom" className={circle}>
+            <ChevronDown className="size-5" aria-hidden />
+          </button>
+        </>
+      )}
+    </div>
   );
 }

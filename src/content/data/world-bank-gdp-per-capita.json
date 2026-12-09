@@ -1,0 +1,1746 @@
+{
+ "source": "World Bank, World Development Indicators",
+ "indicator": "NY.GDP.PCAP.CD",
+ "indicatorName": "GDP per capita (current US$)",
+ "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+ "fetchedAt": "2026-12-09",
+ "note": "Most recent reported value per economy; the year is given with each value. Values rounded to whole US dollars.",
+ "countries": [
+  {
+   "name": "Afghanistan",
+   "code": "AF",
+   "code3": "AFG",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 417,
+   "year": 2024
+  },
+  {
+   "name": "Albania",
+   "code": "AL",
+   "code3": "ALB",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 12998,
+   "year": 2025
+  },
+  {
+   "name": "Algeria",
+   "code": "DZ",
+   "code3": "DZA",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 6051,
+   "year": 2025
+  },
+  {
+   "name": "American Samoa",
+   "code": "AS",
+   "code3": "ASM",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 18017,
+   "year": 2022
+  },
+  {
+   "name": "Andorra",
+   "code": "AD",
+   "code3": "AND",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 54292,
+   "year": 2025
+  },
+  {
+   "name": "Angola",
+   "code": "AO",
+   "code3": "AGO",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 3129,
+   "year": 2025
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "code": "AG",
+   "code3": "ATG",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 24819,
+   "year": 2025
+  },
+  {
+   "name": "Argentina",
+   "code": "AR",
+   "code3": "ARG",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 14898,
+   "year": 2025
+  },
+  {
+   "name": "Armenia",
+   "code": "AM",
+   "code3": "ARM",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 9474,
+   "year": 2025
+  },
+  {
+   "name": "Aruba",
+   "code": "AW",
+   "code3": "ABW",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 38591,
+   "year": 2024
+  },
+  {
+   "name": "Australia",
+   "code": "AU",
+   "code3": "AUS",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 65130,
+   "year": 2025
+  },
+  {
+   "name": "Austria",
+   "code": "AT",
+   "code3": "AUT",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 62930,
+   "year": 2025
+  },
+  {
+   "name": "Azerbaijan",
+   "code": "AZ",
+   "code3": "AZE",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 7411,
+   "year": 2025
+  },
+  {
+   "name": "Bahamas, The",
+   "code": "BS",
+   "code3": "BHS",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 39455,
+   "year": 2024
+  },
+  {
+   "name": "Bahrain",
+   "code": "BH",
+   "code3": "BHR",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 30597,
+   "year": 2025
+  },
+  {
+   "name": "Bangladesh",
+   "code": "BD",
+   "code3": "BGD",
+   "region": "South Asia",
+   "gdpPerCapita": 2597,
+   "year": 2025
+  },
+  {
+   "name": "Barbados",
+   "code": "BB",
+   "code3": "BRB",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 28365,
+   "year": 2025
+  },
+  {
+   "name": "Belarus",
+   "code": "BY",
+   "code3": "BLR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 10279,
+   "year": 2025
+  },
+  {
+   "name": "Belgium",
+   "code": "BE",
+   "code3": "BEL",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 60750,
+   "year": 2025
+  },
+  {
+   "name": "Belize",
+   "code": "BZ",
+   "code3": "BLZ",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 7865,
+   "year": 2025
+  },
+  {
+   "name": "Benin",
+   "code": "BJ",
+   "code3": "BEN",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1658,
+   "year": 2025
+  },
+  {
+   "name": "Bermuda",
+   "code": "BM",
+   "code3": "BMU",
+   "region": "North America",
+   "gdpPerCapita": 142250,
+   "year": 2024
+  },
+  {
+   "name": "Bhutan",
+   "code": "BT",
+   "code3": "BTN",
+   "region": "South Asia",
+   "gdpPerCapita": 4493,
+   "year": 2025
+  },
+  {
+   "name": "Bolivia",
+   "code": "BO",
+   "code3": "BOL",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 5148,
+   "year": 2025
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "code": "BA",
+   "code3": "BIH",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 10382,
+   "year": 2025
+  },
+  {
+   "name": "Botswana",
+   "code": "BW",
+   "code3": "BWA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 7778,
+   "year": 2025
+  },
+  {
+   "name": "Brazil",
+   "code": "BR",
+   "code3": "BRA",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 10713,
+   "year": 2025
+  },
+  {
+   "name": "British Virgin Islands",
+   "code": "VG",
+   "code3": "VGB",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": null,
+   "year": null
+  },
+  {
+   "name": "Brunei Darussalam",
+   "code": "BN",
+   "code3": "BRN",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 32235,
+   "year": 2025
+  },
+  {
+   "name": "Bulgaria",
+   "code": "BG",
+   "code3": "BGR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 20328,
+   "year": 2025
+  },
+  {
+   "name": "Burkina Faso",
+   "code": "BF",
+   "code3": "BFA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1148,
+   "year": 2025
+  },
+  {
+   "name": "Burundi",
+   "code": "BI",
+   "code3": "BDI",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 234,
+   "year": 2025
+  },
+  {
+   "name": "Cabo Verde",
+   "code": "CV",
+   "code3": "CPV",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 5796,
+   "year": 2025
+  },
+  {
+   "name": "Cambodia",
+   "code": "KH",
+   "code3": "KHM",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 2872,
+   "year": 2025
+  },
+  {
+   "name": "Cameroon",
+   "code": "CM",
+   "code3": "CMR",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1972,
+   "year": 2025
+  },
+  {
+   "name": "Canada",
+   "code": "CA",
+   "code3": "CAN",
+   "region": "North America",
+   "gdpPerCapita": 55698,
+   "year": 2025
+  },
+  {
+   "name": "Cayman Islands",
+   "code": "KY",
+   "code3": "CYM",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 104293,
+   "year": 2024
+  },
+  {
+   "name": "Central African Republic",
+   "code": "CF",
+   "code3": "CAF",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 556,
+   "year": 2025
+  },
+  {
+   "name": "Chad",
+   "code": "TD",
+   "code3": "TCD",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1022,
+   "year": 2025
+  },
+  {
+   "name": "Channel Islands",
+   "code": "JG",
+   "code3": "CHI",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 74586,
+   "year": 2023
+  },
+  {
+   "name": "Chile",
+   "code": "CL",
+   "code3": "CHL",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 17995,
+   "year": 2025
+  },
+  {
+   "name": "China",
+   "code": "CN",
+   "code3": "CHN",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 13862,
+   "year": 2025
+  },
+  {
+   "name": "Colombia",
+   "code": "CO",
+   "code3": "COL",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 8562,
+   "year": 2025
+  },
+  {
+   "name": "Comoros",
+   "code": "KM",
+   "code3": "COM",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 2056,
+   "year": 2025
+  },
+  {
+   "name": "Congo, Dem. Rep.",
+   "code": "CD",
+   "code3": "COD",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 807,
+   "year": 2025
+  },
+  {
+   "name": "Congo, Rep.",
+   "code": "CG",
+   "code3": "COG",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 2515,
+   "year": 2025
+  },
+  {
+   "name": "Costa Rica",
+   "code": "CR",
+   "code3": "CRI",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 19970,
+   "year": 2025
+  },
+  {
+   "name": "Cote d'Ivoire",
+   "code": "CI",
+   "code3": "CIV",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 3050,
+   "year": 2025
+  },
+  {
+   "name": "Croatia",
+   "code": "HR",
+   "code3": "HRV",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 27104,
+   "year": 2025
+  },
+  {
+   "name": "Cuba",
+   "code": "CU",
+   "code3": "CUB",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 9605,
+   "year": 2020
+  },
+  {
+   "name": "Curacao",
+   "code": "CW",
+   "code3": "CUW",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 22833,
+   "year": 2024
+  },
+  {
+   "name": "Cyprus",
+   "code": "CY",
+   "code3": "CYP",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 41783,
+   "year": 2025
+  },
+  {
+   "name": "Czechia",
+   "code": "CZ",
+   "code3": "CZE",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 35917,
+   "year": 2025
+  },
+  {
+   "name": "Denmark",
+   "code": "DK",
+   "code3": "DNK",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 76970,
+   "year": 2025
+  },
+  {
+   "name": "Djibouti",
+   "code": "DJ",
+   "code3": "DJI",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 3906,
+   "year": 2025
+  },
+  {
+   "name": "Dominica",
+   "code": "DM",
+   "code3": "DMA",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 10989,
+   "year": 2025
+  },
+  {
+   "name": "Dominican Republic",
+   "code": "DO",
+   "code3": "DOM",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 11059,
+   "year": 2025
+  },
+  {
+   "name": "Ecuador",
+   "code": "EC",
+   "code3": "ECU",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 7125,
+   "year": 2025
+  },
+  {
+   "name": "Egypt, Arab Rep.",
+   "code": "EG",
+   "code3": "EGY",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 3086,
+   "year": 2025
+  },
+  {
+   "name": "El Salvador",
+   "code": "SV",
+   "code3": "SLV",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 5767,
+   "year": 2025
+  },
+  {
+   "name": "Equatorial Guinea",
+   "code": "GQ",
+   "code3": "GNQ",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 6615,
+   "year": 2025
+  },
+  {
+   "name": "Eritrea",
+   "code": "ER",
+   "code3": "ERI",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 689,
+   "year": 2011
+  },
+  {
+   "name": "Estonia",
+   "code": "EE",
+   "code3": "EST",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 34418,
+   "year": 2025
+  },
+  {
+   "name": "Eswatini",
+   "code": "SZ",
+   "code3": "SWZ",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 4108,
+   "year": 2025
+  },
+  {
+   "name": "Ethiopia",
+   "code": "ET",
+   "code3": "ETH",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 933,
+   "year": 2025
+  },
+  {
+   "name": "Faroe Islands",
+   "code": "FO",
+   "code3": "FRO",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 74175,
+   "year": 2024
+  },
+  {
+   "name": "Fiji",
+   "code": "FJ",
+   "code3": "FJI",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 6642,
+   "year": 2025
+  },
+  {
+   "name": "Finland",
+   "code": "FI",
+   "code3": "FIN",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 56149,
+   "year": 2025
+  },
+  {
+   "name": "France",
+   "code": "FR",
+   "code3": "FRA",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 48986,
+   "year": 2025
+  },
+  {
+   "name": "French Polynesia",
+   "code": "PF",
+   "code3": "PYF",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 22440,
+   "year": 2024
+  },
+  {
+   "name": "Gabon",
+   "code": "GA",
+   "code3": "GAB",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 8263,
+   "year": 2025
+  },
+  {
+   "name": "Gambia, The",
+   "code": "GM",
+   "code3": "GMB",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 919,
+   "year": 2025
+  },
+  {
+   "name": "Georgia",
+   "code": "GE",
+   "code3": "GEO",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 9692,
+   "year": 2025
+  },
+  {
+   "name": "Germany",
+   "code": "DE",
+   "code3": "DEU",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 60496,
+   "year": 2025
+  },
+  {
+   "name": "Ghana",
+   "code": "GH",
+   "code3": "GHA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 3257,
+   "year": 2025
+  },
+  {
+   "name": "Gibraltar",
+   "code": "GI",
+   "code3": "GIB",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": null,
+   "year": null
+  },
+  {
+   "name": "Greece",
+   "code": "GR",
+   "code3": "GRC",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 26948,
+   "year": 2025
+  },
+  {
+   "name": "Greenland",
+   "code": "GL",
+   "code3": "GRL",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 58499,
+   "year": 2023
+  },
+  {
+   "name": "Grenada",
+   "code": "GD",
+   "code3": "GRD",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 12107,
+   "year": 2025
+  },
+  {
+   "name": "Guam",
+   "code": "GU",
+   "code3": "GUM",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 41833,
+   "year": 2022
+  },
+  {
+   "name": "Guatemala",
+   "code": "GT",
+   "code3": "GTM",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 6598,
+   "year": 2025
+  },
+  {
+   "name": "Guinea",
+   "code": "GN",
+   "code3": "GIN",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1877,
+   "year": 2025
+  },
+  {
+   "name": "Guinea-Bissau",
+   "code": "GW",
+   "code3": "GNB",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1124,
+   "year": 2025
+  },
+  {
+   "name": "Guyana",
+   "code": "GY",
+   "code3": "GUY",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 32414,
+   "year": 2025
+  },
+  {
+   "name": "Haiti",
+   "code": "HT",
+   "code3": "HTI",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 2694,
+   "year": 2025
+  },
+  {
+   "name": "Honduras",
+   "code": "HN",
+   "code3": "HND",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 3598,
+   "year": 2025
+  },
+  {
+   "name": "Hong Kong SAR, China",
+   "code": "HK",
+   "code3": "HKG",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 56983,
+   "year": 2025
+  },
+  {
+   "name": "Hungary",
+   "code": "HU",
+   "code3": "HUN",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 25907,
+   "year": 2025
+  },
+  {
+   "name": "Iceland",
+   "code": "IS",
+   "code3": "ISL",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 98323,
+   "year": 2025
+  },
+  {
+   "name": "India",
+   "code": "IN",
+   "code3": "IND",
+   "region": "South Asia",
+   "gdpPerCapita": 2702,
+   "year": 2025
+  },
+  {
+   "name": "Indonesia",
+   "code": "ID",
+   "code3": "IDN",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 5060,
+   "year": 2025
+  },
+  {
+   "name": "Iran, Islamic Rep.",
+   "code": "IR",
+   "code3": "IRN",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 3924,
+   "year": 2025
+  },
+  {
+   "name": "Iraq",
+   "code": "IQ",
+   "code3": "IRQ",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 5410,
+   "year": 2025
+  },
+  {
+   "name": "Ireland",
+   "code": "IE",
+   "code3": "IRL",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 131592,
+   "year": 2025
+  },
+  {
+   "name": "Isle of Man",
+   "code": "IM",
+   "code3": "IMN",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 90015,
+   "year": 2023
+  },
+  {
+   "name": "Israel",
+   "code": "IL",
+   "code3": "ISR",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 60337,
+   "year": 2025
+  },
+  {
+   "name": "Italy",
+   "code": "IT",
+   "code3": "ITA",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 43309,
+   "year": 2025
+  },
+  {
+   "name": "Jamaica",
+   "code": "JM",
+   "code3": "JAM",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 8003,
+   "year": 2025
+  },
+  {
+   "name": "Japan",
+   "code": "JP",
+   "code3": "JPN",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 35951,
+   "year": 2025
+  },
+  {
+   "name": "Jordan",
+   "code": "JO",
+   "code3": "JOR",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 5348,
+   "year": 2025
+  },
+  {
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "code3": "KAZ",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 14692,
+   "year": 2025
+  },
+  {
+   "name": "Kenya",
+   "code": "KE",
+   "code3": "KEN",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 2363,
+   "year": 2025
+  },
+  {
+   "name": "Kiribati",
+   "code": "KI",
+   "code3": "KIR",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 2559,
+   "year": 2025
+  },
+  {
+   "name": "Korea, Dem. People's Rep.",
+   "code": "KP",
+   "code3": "PRK",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": null,
+   "year": null
+  },
+  {
+   "name": "Korea, Rep.",
+   "code": "KR",
+   "code3": "KOR",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 36227,
+   "year": 2025
+  },
+  {
+   "name": "Kosovo",
+   "code": "XK",
+   "code3": "XKX",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 7899,
+   "year": 2025
+  },
+  {
+   "name": "Kuwait",
+   "code": "KW",
+   "code3": "KWT",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 32312,
+   "year": 2025
+  },
+  {
+   "name": "Kyrgyz Republic",
+   "code": "KG",
+   "code3": "KGZ",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 3081,
+   "year": 2025
+  },
+  {
+   "name": "Lao PDR",
+   "code": "LA",
+   "code3": "LAO",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 2325,
+   "year": 2025
+  },
+  {
+   "name": "Latvia",
+   "code": "LV",
+   "code3": "LVA",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 26312,
+   "year": 2025
+  },
+  {
+   "name": "Lebanon",
+   "code": "LB",
+   "code3": "LBN",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 4473,
+   "year": 2024
+  },
+  {
+   "name": "Lesotho",
+   "code": "LS",
+   "code3": "LSO",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1089,
+   "year": 2025
+  },
+  {
+   "name": "Liberia",
+   "code": "LR",
+   "code3": "LBR",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 915,
+   "year": 2025
+  },
+  {
+   "name": "Libya",
+   "code": "LY",
+   "code3": "LBY",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 6449,
+   "year": 2025
+  },
+  {
+   "name": "Liechtenstein",
+   "code": "LI",
+   "code3": "LIE",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 220167,
+   "year": 2024
+  },
+  {
+   "name": "Lithuania",
+   "code": "LT",
+   "code3": "LTU",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 32959,
+   "year": 2025
+  },
+  {
+   "name": "Luxembourg",
+   "code": "LU",
+   "code3": "LUX",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 147252,
+   "year": 2025
+  },
+  {
+   "name": "Macao SAR, China",
+   "code": "MO",
+   "code3": "MAC",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 75902,
+   "year": 2025
+  },
+  {
+   "name": "Madagascar",
+   "code": "MG",
+   "code3": "MDG",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 599,
+   "year": 2025
+  },
+  {
+   "name": "Malawi",
+   "code": "MW",
+   "code3": "MWI",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 672,
+   "year": 2025
+  },
+  {
+   "name": "Malaysia",
+   "code": "MY",
+   "code3": "MYS",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 13125,
+   "year": 2025
+  },
+  {
+   "name": "Maldives",
+   "code": "MV",
+   "code3": "MDV",
+   "region": "South Asia",
+   "gdpPerCapita": 14615,
+   "year": 2025
+  },
+  {
+   "name": "Mali",
+   "code": "ML",
+   "code3": "MLI",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1193,
+   "year": 2025
+  },
+  {
+   "name": "Malta",
+   "code": "MT",
+   "code3": "MLT",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 47907,
+   "year": 2025
+  },
+  {
+   "name": "Marshall Islands",
+   "code": "MH",
+   "code3": "MHL",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 8489,
+   "year": 2025
+  },
+  {
+   "name": "Mauritania",
+   "code": "MR",
+   "code3": "MRT",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 2198,
+   "year": 2025
+  },
+  {
+   "name": "Mauritius",
+   "code": "MU",
+   "code3": "MUS",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 12991,
+   "year": 2025
+  },
+  {
+   "name": "Mexico",
+   "code": "MX",
+   "code3": "MEX",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 13889,
+   "year": 2025
+  },
+  {
+   "name": "Micronesia, Fed. Sts.",
+   "code": "FM",
+   "code3": "FSM",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 4414,
+   "year": 2025
+  },
+  {
+   "name": "Moldova",
+   "code": "MD",
+   "code3": "MDA",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 8622,
+   "year": 2025
+  },
+  {
+   "name": "Monaco",
+   "code": "MC",
+   "code3": "MCO",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 288002,
+   "year": 2024
+  },
+  {
+   "name": "Mongolia",
+   "code": "MN",
+   "code3": "MNG",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 7108,
+   "year": 2025
+  },
+  {
+   "name": "Montenegro",
+   "code": "ME",
+   "code3": "MNE",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 14817,
+   "year": 2025
+  },
+  {
+   "name": "Morocco",
+   "code": "MA",
+   "code3": "MAR",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 4672,
+   "year": 2025
+  },
+  {
+   "name": "Mozambique",
+   "code": "MZ",
+   "code3": "MOZ",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 627,
+   "year": 2025
+  },
+  {
+   "name": "Myanmar",
+   "code": "MM",
+   "code3": "MMR",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 1489,
+   "year": 2025
+  },
+  {
+   "name": "Namibia",
+   "code": "NA",
+   "code3": "NAM",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 4876,
+   "year": 2025
+  },
+  {
+   "name": "Naoero",
+   "code": "NR",
+   "code3": "NRU",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 14640,
+   "year": 2025
+  },
+  {
+   "name": "Nepal",
+   "code": "NP",
+   "code3": "NPL",
+   "region": "South Asia",
+   "gdpPerCapita": 1536,
+   "year": 2025
+  },
+  {
+   "name": "Netherlands",
+   "code": "NL",
+   "code3": "NLD",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 73684,
+   "year": 2025
+  },
+  {
+   "name": "New Caledonia",
+   "code": "NC",
+   "code3": "NCL",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 29213,
+   "year": 2024
+  },
+  {
+   "name": "New Zealand",
+   "code": "NZ",
+   "code3": "NZL",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 49591,
+   "year": 2025
+  },
+  {
+   "name": "Nicaragua",
+   "code": "NI",
+   "code3": "NIC",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 3173,
+   "year": 2025
+  },
+  {
+   "name": "Niger",
+   "code": "NE",
+   "code3": "NER",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 775,
+   "year": 2025
+  },
+  {
+   "name": "Nigeria",
+   "code": "NG",
+   "code3": "NGA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1224,
+   "year": 2025
+  },
+  {
+   "name": "North Macedonia",
+   "code": "MK",
+   "code3": "MKD",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 10490,
+   "year": 2025
+  },
+  {
+   "name": "Northern Mariana Islands",
+   "code": "MP",
+   "code3": "MNP",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 23786,
+   "year": 2022
+  },
+  {
+   "name": "Norway",
+   "code": "NO",
+   "code3": "NOR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 94594,
+   "year": 2025
+  },
+  {
+   "name": "Oman",
+   "code": "OM",
+   "code3": "OMN",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 19947,
+   "year": 2025
+  },
+  {
+   "name": "Pakistan",
+   "code": "PK",
+   "code3": "PAK",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 1596,
+   "year": 2025
+  },
+  {
+   "name": "Palau",
+   "code": "PW",
+   "code3": "PLW",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 19532,
+   "year": 2025
+  },
+  {
+   "name": "Panama",
+   "code": "PA",
+   "code3": "PAN",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 19790,
+   "year": 2025
+  },
+  {
+   "name": "Papua New Guinea",
+   "code": "PG",
+   "code3": "PNG",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 3020,
+   "year": 2025
+  },
+  {
+   "name": "Paraguay",
+   "code": "PY",
+   "code3": "PRY",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 7027,
+   "year": 2025
+  },
+  {
+   "name": "Peru",
+   "code": "PE",
+   "code3": "PER",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 9684,
+   "year": 2025
+  },
+  {
+   "name": "Philippines",
+   "code": "PH",
+   "code3": "PHL",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 4171,
+   "year": 2025
+  },
+  {
+   "name": "Poland",
+   "code": "PL",
+   "code3": "POL",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 28420,
+   "year": 2025
+  },
+  {
+   "name": "Portugal",
+   "code": "PT",
+   "code3": "PRT",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 32082,
+   "year": 2025
+  },
+  {
+   "name": "Puerto Rico (US)",
+   "code": "PR",
+   "code3": "PRI",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 40620,
+   "year": 2025
+  },
+  {
+   "name": "Qatar",
+   "code": "QA",
+   "code3": "QAT",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 72525,
+   "year": 2025
+  },
+  {
+   "name": "Romania",
+   "code": "RO",
+   "code3": "ROU",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 22538,
+   "year": 2025
+  },
+  {
+   "name": "Russian Federation",
+   "code": "RU",
+   "code3": "RUS",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 17547,
+   "year": 2025
+  },
+  {
+   "name": "Rwanda",
+   "code": "RW",
+   "code3": "RWA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1124,
+   "year": 2025
+  },
+  {
+   "name": "Samoa",
+   "code": "WS",
+   "code3": "WSM",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 5873,
+   "year": 2025
+  },
+  {
+   "name": "San Marino",
+   "code": "SM",
+   "code3": "SMR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 59871,
+   "year": 2023
+  },
+  {
+   "name": "Sao Tome and Principe",
+   "code": "ST",
+   "code3": "STP",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 4084,
+   "year": 2025
+  },
+  {
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "code3": "SAU",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 34537,
+   "year": 2025
+  },
+  {
+   "name": "Senegal",
+   "code": "SN",
+   "code3": "SEN",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1955,
+   "year": 2025
+  },
+  {
+   "name": "Serbia",
+   "code": "RS",
+   "code3": "SRB",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 15262,
+   "year": 2025
+  },
+  {
+   "name": "Seychelles",
+   "code": "SC",
+   "code3": "SYC",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 19449,
+   "year": 2025
+  },
+  {
+   "name": "Sierra Leone",
+   "code": "SL",
+   "code3": "SLE",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 846,
+   "year": 2025
+  },
+  {
+   "name": "Singapore",
+   "code": "SG",
+   "code3": "SGP",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 98814,
+   "year": 2025
+  },
+  {
+   "name": "Sint Maarten (Dutch part)",
+   "code": "SX",
+   "code3": "SXM",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 42978,
+   "year": 2025
+  },
+  {
+   "name": "Slovak Republic",
+   "code": "SK",
+   "code3": "SVK",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 28544,
+   "year": 2025
+  },
+  {
+   "name": "Slovenia",
+   "code": "SI",
+   "code3": "SVN",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 37376,
+   "year": 2025
+  },
+  {
+   "name": "Solomon Islands",
+   "code": "SB",
+   "code3": "SLB",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 2086,
+   "year": 2025
+  },
+  {
+   "name": "Somalia, Fed. Rep.",
+   "code": "SO",
+   "code3": "SOM",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 661,
+   "year": 2025
+  },
+  {
+   "name": "South Africa",
+   "code": "ZA",
+   "code3": "ZAF",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 6598,
+   "year": 2025
+  },
+  {
+   "name": "South Sudan",
+   "code": "SS",
+   "code3": "SSD",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1080,
+   "year": 2015
+  },
+  {
+   "name": "Spain",
+   "code": "ES",
+   "code3": "ESP",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 38627,
+   "year": 2025
+  },
+  {
+   "name": "Sri Lanka",
+   "code": "LK",
+   "code3": "LKA",
+   "region": "South Asia",
+   "gdpPerCapita": 5002,
+   "year": 2025
+  },
+  {
+   "name": "St. Kitts and Nevis",
+   "code": "KN",
+   "code3": "KNA",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 25223,
+   "year": 2025
+  },
+  {
+   "name": "St. Lucia",
+   "code": "LC",
+   "code3": "LCA",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 14746,
+   "year": 2025
+  },
+  {
+   "name": "St. Martin (French part)",
+   "code": "MF",
+   "code3": "MAF",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 21668,
+   "year": 2021
+  },
+  {
+   "name": "St. Vincent and the Grenadines",
+   "code": "VC",
+   "code3": "VCT",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 12562,
+   "year": 2025
+  },
+  {
+   "name": "Sudan",
+   "code": "SD",
+   "code3": "SDN",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1165,
+   "year": 2025
+  },
+  {
+   "name": "Suriname",
+   "code": "SR",
+   "code3": "SUR",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 7070,
+   "year": 2025
+  },
+  {
+   "name": "Sweden",
+   "code": "SE",
+   "code3": "SWE",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 63133,
+   "year": 2025
+  },
+  {
+   "name": "Switzerland",
+   "code": "CH",
+   "code3": "CHE",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 114769,
+   "year": 2025
+  },
+  {
+   "name": "Syrian Arab Republic",
+   "code": "SY",
+   "code3": "SYR",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 1057,
+   "year": 2022
+  },
+  {
+   "name": "Tajikistan",
+   "code": "TJ",
+   "code3": "TJK",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 1637,
+   "year": 2025
+  },
+  {
+   "name": "Tanzania",
+   "code": "TZ",
+   "code3": "TZA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1319,
+   "year": 2025
+  },
+  {
+   "name": "Thailand",
+   "code": "TH",
+   "code3": "THA",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 8057,
+   "year": 2025
+  },
+  {
+   "name": "Timor-Leste",
+   "code": "TL",
+   "code3": "TLS",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 1341,
+   "year": 2025
+  },
+  {
+   "name": "Togo",
+   "code": "TG",
+   "code3": "TGO",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1384,
+   "year": 2025
+  },
+  {
+   "name": "Tonga",
+   "code": "TO",
+   "code3": "TON",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 6547,
+   "year": 2025
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "code": "TT",
+   "code3": "TTO",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 18967,
+   "year": 2025
+  },
+  {
+   "name": "Tunisia",
+   "code": "TN",
+   "code3": "TUN",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 4657,
+   "year": 2025
+  },
+  {
+   "name": "Turkiye",
+   "code": "TR",
+   "code3": "TUR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 18599,
+   "year": 2025
+  },
+  {
+   "name": "Turkmenistan",
+   "code": "TM",
+   "code3": "TKM",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 6540,
+   "year": 2025
+  },
+  {
+   "name": "Turks and Caicos Islands",
+   "code": "TC",
+   "code3": "TCA",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 37507,
+   "year": 2024
+  },
+  {
+   "name": "Tuvalu",
+   "code": "TV",
+   "code3": "TUV",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 6041,
+   "year": 2025
+  },
+  {
+   "name": "Uganda",
+   "code": "UG",
+   "code3": "UGA",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1206,
+   "year": 2025
+  },
+  {
+   "name": "Ukraine",
+   "code": "UA",
+   "code3": "UKR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 5866,
+   "year": 2025
+  },
+  {
+   "name": "United Arab Emirates",
+   "code": "AE",
+   "code3": "ARE",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 50274,
+   "year": 2024
+  },
+  {
+   "name": "United Kingdom",
+   "code": "GB",
+   "code3": "GBR",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 57602,
+   "year": 2025
+  },
+  {
+   "name": "United States",
+   "code": "US",
+   "code3": "USA",
+   "region": "North America",
+   "gdpPerCapita": 90027,
+   "year": 2025
+  },
+  {
+   "name": "Uruguay",
+   "code": "UY",
+   "code3": "URY",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 25216,
+   "year": 2025
+  },
+  {
+   "name": "Uzbekistan",
+   "code": "UZ",
+   "code3": "UZB",
+   "region": "Europe & Central Asia",
+   "gdpPerCapita": 3968,
+   "year": 2025
+  },
+  {
+   "name": "Vanuatu",
+   "code": "VU",
+   "code3": "VUT",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 4039,
+   "year": 2025
+  },
+  {
+   "name": "Venezuela, RB",
+   "code": "VE",
+   "code3": "VEN",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 3495,
+   "year": 2025
+  },
+  {
+   "name": "Viet Nam",
+   "code": "VN",
+   "code3": "VNM",
+   "region": "East Asia & Pacific",
+   "gdpPerCapita": 5066,
+   "year": 2025
+  },
+  {
+   "name": "Virgin Islands (U.S.)",
+   "code": "VI",
+   "code3": "VIR",
+   "region": "Latin America & Caribbean",
+   "gdpPerCapita": 44321,
+   "year": 2022
+  },
+  {
+   "name": "West Bank and Gaza",
+   "code": "PS",
+   "code3": "PSE",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 3171,
+   "year": 2025
+  },
+  {
+   "name": "Yemen, Rep.",
+   "code": "YE",
+   "code3": "YEM",
+   "region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "gdpPerCapita": 634,
+   "year": 2018
+  },
+  {
+   "name": "Zambia",
+   "code": "ZM",
+   "code3": "ZMB",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 1318,
+   "year": 2025
+  },
+  {
+   "name": "Zimbabwe",
+   "code": "ZW",
+   "code3": "ZWE",
+   "region": "Sub-Saharan Africa",
+   "gdpPerCapita": 3021,
+   "year": 2025
+  }
+ ]
+}

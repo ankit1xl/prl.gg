@@ -8,6 +8,7 @@ import { linkLabel } from "@/lib/page-names";
 import { Logo } from "./Logo";
 import { FooterGroup } from "./FooterGroup";
 import { FooterBody, FooterProvider, FooterToggle } from "./FooterCollapse";
+import "./footer-recognition.css";
 
 // Every page is linked once: pages listed in the document section are dropped from the other rows.
 const specHrefs = new Set(specFooter.flatMap((s) => s.columns.flatMap((c) => c.items.map((i) => i.href))));
@@ -123,6 +124,14 @@ export function Footer() {
               </li>
             ))}
           </ul>
+
+          <Link href="/about/awards" className="fx-recog">
+            <span className="fx-recog-ico" aria-hidden>
+              {/* Award ribbon */}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="9" r="6" /><path d="M8.6 14 7 22l5-3 5 3-1.6-8" /></svg>
+            </span>
+            <span className="fx-recog-txt"><small>Recognition</small><b>View Our Recognition</b></span>
+          </Link>
 
           <ul className="mt-8 hidden space-y-3 text-left md:block">
             {featureCards.map(({ icon: Icon, ...c }) => (

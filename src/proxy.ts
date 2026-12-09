@@ -11,6 +11,8 @@ import { ECOSYSTEM_SUBDOMAINS } from "@/lib/ecosystem";
  * always see 404 (not a soft 404) for anything outside the approved routes.
  */
 const known = new Set(inventory.flatMap((c) => c.rows.map(([slug]) => "/" + slug)));
+/** Standalone routes with their own app/ folder (outside the content inventory). */
+const standalone = new Set(["/prl", "/pricing/fair-price-guarantee", "/ama"]);
 
 /**
  * Subdomain routing (spec sections 2–5): when DNS points e.g. status.prl.gg at
@@ -38,7 +40,7 @@ export async function proxy(request: NextRequest) {
   const sub = subdomainOf(request.headers.get("host"));
   if (sub && path === "/") return NextResponse.rewrite(new URL(`/ecosystem/${sub}`, request.url));
 
-  if (known.has(path) || path === "/not-found-page" || path === "/explore") return NextResponse.next();
+  if (known.has(path) || standalone.has(path) || path === "/not-found-page" || path === "/explore") return NextResponse.next();
 
   // A rewrite cannot change the status, so respond directly with the
   // prerendered 404 page's HTML and a real 404 status.

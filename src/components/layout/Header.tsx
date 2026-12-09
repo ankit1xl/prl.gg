@@ -75,7 +75,7 @@ export function Header({ searchGroups, startHere }: { searchGroups: SearchGroup[
     <>
     <header className={`sticky top-0 z-50 border-b transition-colors ${scrolled || openMenu ? "border-line bg-offwhite/95 backdrop-blur" : "border-transparent bg-offwhite"}`}>
       <div ref={navRef} className="relative">
-        <div className="container-x flex h-16 items-center justify-between gap-4 lg:h-[74px]">
+        <div className="container-x flex h-16 items-center justify-between gap-3 lg:h-[74px]">
           <Logo />
 
           <nav aria-label="Primary" className="hidden min-[1360px]:block">
@@ -86,7 +86,7 @@ export function Header({ searchGroups, startHere }: { searchGroups: SearchGroup[
                   <li key={item.label}>
                     <button
                       type="button"
-                      className={`relative flex items-center gap-1 rounded-full px-2.5 py-2 text-sm font-medium transition hover:text-ink-900 2xl:px-3.5 ${highlighted ? "bg-emerald-50 text-emerald-700" : openMenu === item.label ? "text-ink-900" : "text-ink-700"}`}
+                      className={`relative flex items-center gap-1 rounded-full px-2 py-2 text-sm font-medium transition hover:text-ink-900 2xl:px-3 ${highlighted ? "bg-emerald-50 text-emerald-700" : openMenu === item.label ? "text-ink-900" : "text-ink-700"}`}
                       aria-expanded={openMenu === item.label}
                       aria-controls="mega-menu"
                       data-active={highlighted || undefined}
@@ -100,7 +100,7 @@ export function Header({ searchGroups, startHere }: { searchGroups: SearchGroup[
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className={`rounded-full px-2.5 py-2 text-sm font-medium hover:text-ink-900 2xl:px-3.5 ${highlighted ? "bg-emerald-50 text-emerald-700" : "text-ink-700"}`}
+                      className={`rounded-full px-2 py-2 text-sm font-medium hover:text-ink-900 2xl:px-3 ${highlighted ? "bg-emerald-50 text-emerald-700" : "text-ink-700"}`}
                       aria-current={pathname === item.href ? "page" : undefined}
                       data-active={highlighted || undefined}
                     >
@@ -121,11 +121,11 @@ export function Header({ searchGroups, startHere }: { searchGroups: SearchGroup[
             <Link
               href="/contact"
               aria-current={pathname === "/contact" ? "page" : undefined}
-              className={`rounded-full px-2.5 py-2 text-sm font-semibold hover:text-emerald-700 2xl:px-3.5 ${pathname.startsWith("/contact") ? "text-emerald-700" : "text-ink-900"}`}
+              className={`rounded-full px-2 py-2 text-sm font-semibold hover:text-emerald-700 2xl:px-3 ${pathname.startsWith("/contact") ? "text-emerald-700" : "text-ink-900"}`}
             >
               Contact
             </Link>
-            <a href={site.links.login} className="rounded-full px-2.5 py-2 text-sm font-semibold text-ink-900 hover:text-emerald-700 2xl:px-4">
+            <a href={site.links.login} className="rounded-full px-2 py-2 text-sm font-semibold text-ink-900 hover:text-emerald-700 2xl:px-3">
               Login
             </a>
             <a href={site.links.signup} className="btn-primary !py-2.5 whitespace-nowrap">

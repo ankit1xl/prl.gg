@@ -439,7 +439,8 @@ const pages: PageEntry[] = [
     ],
     related: ["features/browser-extension", "features/bulk-link-creation", "features/qr-code-generator", "developers/api-roadmap", "ecosystem/developers"],
     status: "needs-client-input",
-    indexable: false,
+    // Indexable since the route became the Integrations Directory (src/app/ecosystem/integrations), which lists
+    // only real, existing pages and states plainly that no official connectors are published.
   },
   {
     slug: "ecosystem/sandbox",

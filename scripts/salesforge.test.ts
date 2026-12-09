@@ -31,7 +31,9 @@ test("every form builds the standard body and calls its listener once", async ()
     assert.ok(r.delivered);
     const b = JSON.parse(calls[0].body);
     assert.deepEqual(b.form, { id, name: form.name });
-    assert.ok(b.name && b.phone && b.external_id);
+    assert.ok(b.name && b.external_id);
+    // Forms without a phone field (e.g. the AMA question form) are still delivered; Salesforge flags them for review.
+    if (form.fields.phone) assert.ok(b.phone);
     assert.equal(b.unlisted, undefined);
     assert.equal(b.utm.source, "g");
     assert.equal(calls[0].headers["webhook-id"], `lead_${b.external_id}`);

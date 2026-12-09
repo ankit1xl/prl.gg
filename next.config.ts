@@ -12,6 +12,16 @@ const nextConfig: NextConfig = {
       { source: "/legal/cookie-policy", destination: "/legal/cookies", permanent: true },
       { source: "/talk-to-sales", destination: "/contact/sales", permanent: true },
       { source: "/platform/support", destination: "/support", permanent: true },
+      // Recognition lives at the existing /about/awards page (same company address pattern).
+      { source: "/recognition", destination: "/about/awards", permanent: true },
+      { source: "/company/recognition", destination: "/about/awards", permanent: true },
+      { source: "/awards", destination: "/about/awards", permanent: true },
+      { source: "/fair-price-guarantee", destination: "/pricing/fair-price-guarantee", permanent: true },
+      { source: "/overview", destination: "/prl", permanent: true },
+      // Integrations Directory lives at the existing /ecosystem/integrations page.
+      { source: "/integrations", destination: "/ecosystem/integrations", permanent: true },
+      { source: "/apps", destination: "/ecosystem/integrations", permanent: true },
+      { source: "/apps-directory", destination: "/ecosystem/integrations", permanent: true },
     ];
   },
   turbopack: {

@@ -1,0 +1,96 @@
+/* Shared premium layer for the /prl landing page and the Fair Price Guarantee page.
+   Ported from the Design Kit (landing.css + product-pages.css). The kit's theme tokens are mapped onto
+   PRL.gg's own colour variables (--c-* in globals.css), so these pages follow the site's light
+   ("Ivory & Forest") and dark ("Forest Night & Gold") themes automatically. Blue/violet accents in the
+   kit are replaced by the logo colours: forest green, olive and antique gold. */
+
+.ls-page {
+  --font-ui: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: var(--font-manrope), "Manrope", "Inter", sans-serif;
+  --radius: 14px; --radius-sm: 10px; --radius-lg: 20px;
+  --bg: var(--c-bg); --bg-elev: var(--c-surface); --surface: var(--c-surface); --surface-2: var(--c-surface-2); --surface-3: var(--c-line-soft);
+  --text: var(--c-ink-900); --text-muted: var(--c-ink-500); --text-faint: var(--c-ink-400);
+  --border: var(--c-line); --border-strong: color-mix(in srgb, var(--c-ink-400) 35%, var(--c-line));
+  --primary: var(--c-emerald-600); --primary-hover: var(--c-emerald-700); --primary-soft: var(--c-emerald-50);
+  --violet: var(--c-gold-500); --cyan: var(--c-emerald-400); --success: var(--c-emerald-600); --success-soft: var(--c-emerald-50);
+  --warning: var(--c-gold-600); --ink-primary: var(--c-emerald-700); --on-primary: var(--c-primary-fg);
+  --btn-bg: var(--c-primary); --btn-bg-hover: var(--c-primary-hover); --btn-fg: var(--c-primary-fg);
+  --lpx-grad: var(--g-brand);
+  --lpx-grad-soft: linear-gradient(135deg, var(--c-emerald-50), color-mix(in srgb, var(--c-gold-100) 60%, var(--c-surface)));
+  --lpx-hover-border: color-mix(in srgb, var(--c-emerald-500) 45%, var(--c-line));
+  --lpx-pill-bg: var(--c-emerald-50); --lpx-pill-border: var(--c-emerald-100);
+  --lpx-icon-bg: var(--c-emerald-50); --lpx-icon-fg: var(--c-emerald-700);
+  --lpx-card-hover-shadow: 0 16px 36px -22px color-mix(in srgb, var(--c-emerald-600) 45%, transparent);
+  --shadow: var(--sh-soft);
+  font-family: var(--font-ui);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility;
+}
+/* globals.css gives every heading the ink colour; inside these pages headings follow their section (dark bands included). */
+.ls-page :is(h1, h2, h3, h4) { color: inherit; }
+
+.lpx-container { width: 100%; max-width: 1280px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
+.lpx-section { position: relative; padding: 60px 0; }
+@media (max-width: 768px) { .lpx-section { padding: 44px 0; } .lpx-container { padding-left: 18px; padding-right: 18px; } }
+
+.lpx-grad-text { background: linear-gradient(110deg, var(--c-gold-500), var(--c-olive-500), var(--c-emerald-600), var(--c-gold-500)); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; animation: lpx-flow 7s linear infinite; }
+[data-theme="dark"] .lpx-grad-text { background-image: linear-gradient(110deg, #e3c770, #a8b35a, #4fc98d, #e3c770); }
+@keyframes lpx-flow { to { background-position: -220% 0; } }
+
+.lpx-eyebrow, .ls-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-primary); background: var(--lpx-pill-bg); border: 1px solid var(--lpx-pill-border); }
+
+.lpx-card { position: relative; border-radius: 20px; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); transition: border-color .25s cubic-bezier(.22,1,.36,1), box-shadow .25s cubic-bezier(.22,1,.36,1), transform .25s cubic-bezier(.22,1,.36,1); }
+.lpx-card:hover { border-color: var(--lpx-hover-border); box-shadow: var(--lpx-card-hover-shadow); }
+
+.lpx-btn { position: relative; overflow: hidden; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 999px; border: 1px solid transparent; font: inherit; font-size: 14.5px; font-weight: 650; white-space: nowrap; cursor: pointer; text-decoration: none; transition: transform .15s ease, box-shadow .25s ease, background-color .25s ease, border-color .25s ease, color .25s ease; }
+.lpx-btn:active { transform: translateY(1px) scale(.99); }
+.lpx-btn:focus-visible { outline: 2px solid var(--c-emerald-500); outline-offset: 3px; }
+.lpx-btn-primary { color: var(--btn-fg); background: var(--btn-bg); box-shadow: 0 10px 26px -14px color-mix(in srgb, var(--c-forest-900) 80%, transparent); }
+.lpx-btn-primary:hover { background: var(--btn-bg-hover); transform: translateY(-2px); box-shadow: 0 16px 34px -14px color-mix(in srgb, var(--c-emerald-600) 60%, transparent); }
+.lpx-btn-primary::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(100deg, transparent 20%, rgb(255 255 255 / .28) 50%, transparent 80%); transform: translateX(-120%); transition: transform .7s cubic-bezier(.22,1,.36,1); }
+.lpx-btn-primary:hover::after { transform: translateX(120%); }
+.lpx-btn-ghost { color: var(--text); background: var(--surface); border-color: var(--border-strong); }
+.lpx-btn-ghost:hover { border-color: var(--lpx-hover-border); background: var(--surface-2); transform: translateY(-2px); }
+
+/* ---------- product-page building blocks (pp-*) used by the Fair Price Guarantee page ---------- */
+.pp-hero { position: relative; isolation: isolate; overflow: hidden; padding: 72px 0 56px; background: radial-gradient(60% 70% at 80% 0%, color-mix(in srgb, var(--c-emerald-400) 16%, transparent), transparent 70%), radial-gradient(45% 60% at 5% 10%, color-mix(in srgb, var(--c-gold-400) 14%, transparent), transparent 70%), var(--bg); }
+.pp-grid-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; background-image: linear-gradient(color-mix(in srgb, var(--text) 5%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--text) 5%, transparent) 1px, transparent 1px); background-size: 64px 64px; -webkit-mask-image: radial-gradient(70% 60% at 50% 20%, #000, transparent 75%); mask-image: radial-gradient(70% 60% at 50% 20%, #000, transparent 75%); }
+.pp-plane { position: absolute; left: -20%; right: -20%; bottom: -2px; height: 46%; z-index: 0; opacity: .35; pointer-events: none; background: linear-gradient(color-mix(in srgb, var(--c-emerald-500) 30%, transparent) 1px, transparent 1px) 0 0 / 100% 44px, linear-gradient(90deg, color-mix(in srgb, var(--c-emerald-500) 30%, transparent) 1px, transparent 1px) 0 0 / 64px 100%; transform: perspective(420px) rotateX(62deg); transform-origin: 50% 100%; -webkit-mask-image: linear-gradient(0deg, #000, transparent 85%); mask-image: linear-gradient(0deg, #000, transparent 85%); }
+.pp-par { position: absolute; inset: 0; z-index: 0; pointer-events: none; will-change: transform; }
+.pp-orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .55; pointer-events: none; }
+.pp-orb-a { width: 420px; height: 420px; top: -120px; right: -80px; background: color-mix(in srgb, var(--c-emerald-400) 45%, transparent); }
+.pp-orb-b { width: 340px; height: 340px; bottom: -160px; left: -120px; background: color-mix(in srgb, var(--c-gold-400) 40%, transparent); }
+[data-theme="light"] .pp-orb { opacity: .35; }
+.pp-crumbs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 22px; font-size: 13px; color: var(--text-faint); }
+.pp-crumbs a { color: var(--text-muted); }
+.pp-crumbs a:hover { color: var(--primary); }
+.pp-crumbs [aria-current] { color: var(--text); }
+.pp-title { margin-top: 16px; max-width: 880px; font-family: var(--font-heading); font-weight: 800; font-size: clamp(36px, 5.4vw, 64px); line-height: 1.04; letter-spacing: -.04em; color: var(--text); text-wrap: balance; }
+.pp-lead { margin-top: 20px; max-width: 680px; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.65; color: var(--text-muted); }
+.pp-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.pp-heading { max-width: 720px; margin: 0 auto 44px; text-align: center; }
+.pp-heading h2 { margin-top: 12px; font-family: var(--font-heading); font-weight: 800; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -.03em; color: var(--text); text-wrap: balance; }
+.pp-heading p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--text-muted); }
+.pp-cards { display: grid; gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr)); perspective: 1400px; }
+.pp-card { padding: 26px; display: flex; flex-direction: column; gap: 10px; background: var(--surface); }
+.pp-card:hover { transform: translateY(-4px); }
+.pp-card-icon { width: 44px; height: 44px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; color: var(--lpx-icon-fg); background: var(--lpx-icon-bg); border: 1px solid var(--lpx-pill-border); margin-bottom: 6px; }
+.pp-card h3 { font-family: var(--font-heading); font-size: 18px; font-weight: 700; letter-spacing: -.01em; }
+.pp-card p { font-size: 14.5px; line-height: 1.6; color: var(--text-muted); }
+.pp-step-n { flex-shrink: 0; width: 52px; height: 52px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 800; font-size: 17px; color: var(--btn-fg); background: var(--btn-bg); box-shadow: 0 10px 24px -12px var(--c-forest-900); }
+.pp-cta { position: relative; isolation: isolate; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(28px, 4vw, 48px); border-radius: 24px; border: 1px solid var(--lpx-hover-border); background: var(--lpx-grad-soft); box-shadow: var(--lpx-card-hover-shadow); }
+.pp-cta::before { content: ""; position: absolute; inset: -1px; z-index: -1; border-radius: inherit; padding: 1px; pointer-events: none; background: conic-gradient(from var(--pp-ang, 0deg), transparent 0deg, color-mix(in srgb, var(--c-emerald-500) 80%, transparent) 70deg, transparent 150deg, transparent 220deg, color-mix(in srgb, var(--c-gold-500) 70%, transparent) 290deg, transparent 360deg); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: pp-spin 6s linear infinite; }
+@property --pp-ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes pp-spin { to { --pp-ang: 360deg; } }
+.pp-cta h2 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(24px, 2.8vw, 34px); letter-spacing: -.03em; }
+.pp-cta p { margin-top: 8px; max-width: 560px; font-size: 16px; line-height: 1.6; color: var(--text-muted); }
+.pp-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 1024px) { .pp-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .pp-hero { padding: 40px 0 40px; } .pp-cards { grid-template-columns: 1fr; } .pp-hero-actions .lpx-btn, .pp-cta-actions .lpx-btn { flex: 1 1 100%; } }
+@media (max-width: 480px) { .pp-plane, .pp-orb { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lpx-grad-text, .pp-cta::before { animation: none; }
+  .lpx-btn-primary::after { transition: none; }
+  .lpx-btn:hover, .lpx-card:hover, .pp-card:hover { transform: none; }
+}

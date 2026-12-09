@@ -210,7 +210,7 @@ export function HubListing({ groups }: { groups: { label: string; items: PageEnt
   );
 }
 
-export function SiteMapListing({ groups }: { groups: { label: string; items: PageEntry[] }[] }) {
+export function SiteMapListing({ groups }: { groups: { label: string; items: Pick<PageEntry, "slug" | "title">[] }[] }) {
   return (
     <div className="columns-1 gap-10 sm:columns-2 lg:columns-3">
       {groups.map((g) => (
