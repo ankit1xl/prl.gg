@@ -10,6 +10,7 @@ import { PromoPopup } from "./PromoPopup";
 import { PrlFooter } from "./PrlFooter";
 import { Scene } from "./three/SceneHost";
 import { HeroRouting } from "./HeroRouting";
+import { ClickFlow } from "./ClickFlow";
 import { Dash, type DashKind } from "./Dashboards";
 
 /* /prl: the PRL.gg overview landing page, ported from the Design Kit. Every capability comes from the verified list in
@@ -264,9 +265,10 @@ function Demo() {
         </Reveal>
         <div className="l3-disc-grid">
           <Reveal className="l3-disc-globe">
-            <Scene kind="globe" focus={focus} discover={discover} speed={0.05} className="l3-disc-scene">
+            <div className="l3-disc-scene">
+              <ClickFlow phase={phase} channel={channel} clicks={rows * 37} />
               <div className={`l3-pin${phase === "idle" ? "" : " is-on"}`} aria-hidden="true"><i /><span>Clicks arriving · {channel}</span></div>
-            </Scene>
+            </div>
             <ol className="l3-steps-row" aria-label="Demo progress">
               {LABELS.map((l, i) => <li key={l} data-on={i <= stepOf}><i />{l}</li>)}
             </ol>
