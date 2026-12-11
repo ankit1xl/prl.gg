@@ -373,7 +373,7 @@ export function IntegrationsDirectory({
         <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
           <ElseCell href="/contact" icon={MessageSquarePlus} title="Request An Integration" body={`Tell the ${productName} team which tool you need a connection with.`} />
           <ElseCell href="/developers/api-roadmap" icon={Code2} title="API Position" body={`${productName} has no public API yet. See what is and isn't available.`} />
-          <ElseCell href="/features" icon={Sparkles} title="All Features" body={`See everything ${productName} does today.`} />
+          <ElseCell href="/product" icon={Sparkles} title="All Features" body={`See everything ${productName} does today.`} />
           <ElseCell href="/guides" icon={BookOpen} title="Guides" body="Step-by-step help for links, QR codes, UTM tags and bulk uploads." />
         </ul>
       </section>

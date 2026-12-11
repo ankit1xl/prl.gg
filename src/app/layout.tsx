@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ScrollControls } from "@/components/layout/ScrollControls";
 import { SiteMotion } from "@/components/layout/SiteMotion";
+import { AmaChat } from "@/components/ama/AmaChat";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { themeInitScript } from "@/lib/theme";
 import { site } from "@/lib/site";
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <ScrollControls />
         <SiteMotion />
+        <AmaChat />
       </body>
     </html>
   );

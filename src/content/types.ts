@@ -78,7 +78,7 @@ export interface Faq {
 }
 
 export interface PageEntry {
-  /** Route without leading slash, e.g. "features/url-shortening". */
+  /** Route without leading slash, e.g. "product/url-shortening". */
   slug: string;
   category: CategoryKey;
   template: Template;

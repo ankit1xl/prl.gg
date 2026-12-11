@@ -32,8 +32,8 @@ ok((home.match(/Interactive Preview/g) ?? []).length >= 5, "home: 5 interactive 
 ok(home.includes("https://prl.gg/signup") && home.includes("https://prl.gg/login") && home.includes("https://prl.gg/book-a-call/"), "home: CTAs point to verified app routes");
 for (const id of ["features", "how-it-works", "use-cases", "analytics", "security", "faq", "utm", "qr-codes"]) ok(home.includes(`id="${id}"`), `home: legacy anchor #${id} still exists`);
 ok((await html("/tools/utm-builder")).includes("Interactive Preview"), "utm-builder: demo present");
-ok((await html("/features/qr-code-generator")).includes("Interactive Preview"), "qr page: demo present");
-ok(/Illustrative sample data/.test(await html("/features/link-analytics")), "analytics demo: labelled as sample data");
+ok((await html("/product/qr-code-generator")).includes("Interactive Preview"), "qr page: demo present");
+ok(/Illustrative sample data/.test(await html("/product/link-analytics")), "analytics demo: labelled as sample data");
 const legal = await html("/legal/privacy");
 ok(/<meta name="robots" content="noindex/.test(legal), "legal placeholder: noindex");
 const sitemap = await html("/sitemap.xml");

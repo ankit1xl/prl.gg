@@ -2,7 +2,7 @@ import type { PageEntry } from "../types";
 
 const pages: PageEntry[] = [
   {
-    slug: "features/url-shortening",
+    slug: "product/url-shortening",
     category: "url-shortening",
     template: "feature",
     title: "URL Shortening",
@@ -82,7 +82,7 @@ const pages: PageEntry[] = [
       { q: "Can I Change Where A Link Goes After I Have Shared It?", a: "Yes. You can change the destination at any time, and the short link and its QR code keep working with the new address." },
       { q: "Is There A QR Code For Every Short Link?", a: "Yes. Every short link comes with a QR code you can download as PNG or SVG." },
     ],
-    related: ["features/custom-slugs", "platform/create-link", "guides/create-your-first-short-link", "features/qr-code-generator", "url-shortening/what-is-a-url-shortener"],
+    related: ["product/custom-slugs", "platform/create-link", "guides/create-your-first-short-link", "product/qr-code-generator", "url-shortening/what-is-a-url-shortener"],
     demo: "shortener",
     status: "verified",
   },
@@ -162,7 +162,7 @@ const pages: PageEntry[] = [
       { q: "What Is The Part After The Slash Called?", a: "It is usually called the slug or the back-half. In PRL.gg/summer, the slug is 'summer'." },
       { q: "Can I See Who Clicked A Short Link?", a: "PRL.gg reports aggregate details such as clicks, unique visitors, countries, devices, browsers and referrers. It does not describe identifying individual people." },
     ],
-    related: ["url-shortening/how-url-redirects-work", "slugs/what-is-a-url-slug", "features/url-shortening", "compare/url-shortener-vs-link-management-platform", "resources/what-is-link-management"],
+    related: ["url-shortening/how-url-redirects-work", "slugs/what-is-a-url-slug", "product/url-shortening", "compare/url-shortener-vs-link-management-platform", "resources/what-is-link-management"],
     status: "verified",
   },
   {
@@ -323,7 +323,7 @@ const pages: PageEntry[] = [
       { q: "Do I Need A Different Link For Each Version Of A Page?", a: "Not necessarily. You can keep one link and update its destination when the page changes." },
       { q: "Can I See What A Link Pointed To Before?", a: "Yes. Every PRL.gg link has a History showing who changed what, when, and what it was before, so earlier destinations are not lost when you update one." },
     ],
-    related: ["about", "features/custom-slugs", "features/destination-management", "url-shortening/what-is-a-url-shortener", "why-prl-gg"],
+    related: ["about", "product/custom-slugs", "product/destination-management", "url-shortening/what-is-a-url-shortener", "why-prl-gg"],
     status: "verified",
   },
   {
@@ -488,7 +488,7 @@ const pages: PageEntry[] = [
       { q: "Can A Long URL Be Tracked Without Shortening It?", a: "UTM tags can be added to a long URL, but PRL.gg's click analytics apply to its short links, because the click passes through PRL.gg." },
       { q: "Does Shortening Change The Page People See?", a: "No. Visitors land on exactly the same page the long URL would open, including any tracking tags attached to it." },
     ],
-    related: ["url-shortening/long-links-that-break", "url-shortening/memorable-links", "url-shortening/what-is-a-url-shortener", "utm/hide-long-utm-urls", "features/url-shortening"],
+    related: ["url-shortening/long-links-that-break", "url-shortening/memorable-links", "url-shortening/what-is-a-url-shortener", "utm/hide-long-utm-urls", "product/url-shortening"],
     status: "verified",
   },
   {
@@ -572,7 +572,7 @@ const pages: PageEntry[] = [
       { q: "Will A Mismatched Source Be Blocked?", a: "No. PRL.gg warns you and suggests fixes, but you can choose 'Keep as it is' if the mismatch is intentional." },
       { q: "Can I Add A Coupon Or Referrer To A Campaign Link?", a: "Yes. Links can be credited to referrers, affiliates and coupon codes using utm_referral, utm_affiliate and utm_coupon_code, and a campaign can have a default coupon code." },
     ],
-    related: ["features/utm-tracking", "utm/hide-long-utm-urls", "guides/create-links-for-several-sources", "utm/source-check", "features/campaign-management"],
+    related: ["product/utm-tracking", "utm/hide-long-utm-urls", "guides/create-links-for-several-sources", "utm/source-check", "product/campaign-management"],
     status: "verified",
   },
   {
@@ -752,7 +752,7 @@ const pages: PageEntry[] = [
       { q: "Are Link Rules Checked Before The Redirect?", a: "Yes. Link-level rules are applied before the visitor reaches the destination." },
       { q: "Does PRL.gg Name A Security Standard Beyond HTTPS?", a: "No further standard is documented, so this page does not claim one. What PRL.gg states is that every hop is served over HTTPS, with link-level rules applied first." },
     ],
-    related: ["url-shortening/how-url-redirects-work", "features/link-security", "features/password-protection", "url-shortening/fast-redirects", "resources/link-security-checklist"],
+    related: ["url-shortening/how-url-redirects-work", "product/link-security", "product/password-protection", "url-shortening/fast-redirects", "resources/link-security-checklist"],
     status: "verified",
   },
   {
@@ -1006,7 +1006,7 @@ const pages: PageEntry[] = [
       { q: "What If The Printed Link Should Stop Working After An Event?", a: "Set an expiry date so PRL.gg disables it automatically, or point it at a general page instead." },
       { q: "How Should I Print The Slug?", a: "In plain lower case, in a clear typeface, large enough to read at the expected distance, without decorative characters." },
     ],
-    related: ["use-cases/print-marketing", "qr-codes/qr-code-print-size-and-placement", "features/destination-management", "url-shortening/short-links-for-business-cards", "resources/qr-print-checklist"],
+    related: ["use-cases/print-marketing", "qr-codes/qr-code-print-size-and-placement", "product/destination-management", "url-shortening/short-links-for-business-cards", "resources/qr-print-checklist"],
     status: "verified",
   },
   {
@@ -1092,7 +1092,7 @@ const pages: PageEntry[] = [
       { q: "Will People Trust A Short Link In A Text?", a: "A readable slug that names the action helps. Pair it with a sentence that identifies your business." },
       { q: "Can I See How Many People Opened The Link?", a: "PRL.gg shows clicks and unique visitors for each link, so you can see both total taps and how many different people they came from." },
     ],
-    related: ["use-cases/sms-marketing", "url-shortening/sharing-links-across-channels", "features/link-expiration", "utm/utm-source", "url-shortening/link-trust"],
+    related: ["use-cases/sms-marketing", "url-shortening/sharing-links-across-channels", "product/link-expiration", "utm/utm-source", "url-shortening/link-trust"],
     status: "verified",
   },
   {
@@ -1180,7 +1180,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Compare Responses At Different Events?", a: "Create a slug per event, all pointing at the same page. Each one reports separately." },
       { q: "Is A Webinar Different From A Live Talk?", a: "In a webinar people can usually click, but a readable link still helps those watching on another device or a recording." },
     ],
-    related: ["use-cases/webinars-and-online-events", "url-shortening/memorable-links", "analytics/click-timeline", "features/qr-code-generator", "destinations/evergreen-links"],
+    related: ["use-cases/webinars-and-online-events", "url-shortening/memorable-links", "analytics/click-timeline", "product/qr-code-generator", "destinations/evergreen-links"],
     status: "verified",
   },
   {
@@ -1351,7 +1351,7 @@ const pages: PageEntry[] = [
       { q: "Do Typed Visits Count The Same As Clicks?", a: "Yes. Whether someone clicks from show notes or types the link, the visit passes through PRL.gg and is counted." },
       { q: "Can One Link Serve Every Episode?", a: "It can, if it points to an episode list. Use separate slugs only when you want per-episode figures, or when a sponsor needs its own count." },
     ],
-    related: ["use-cases/podcast-promotion", "url-shortening/memorable-links", "features/referral-and-affiliate-tracking", "url-shortening/short-links-for-video-descriptions", "analytics/click-timeline"],
+    related: ["use-cases/podcast-promotion", "url-shortening/memorable-links", "product/referral-and-affiliate-tracking", "url-shortening/short-links-for-video-descriptions", "analytics/click-timeline"],
     status: "verified",
   },
   {
@@ -1435,7 +1435,7 @@ const pages: PageEntry[] = [
       { q: "Should Printed Documents Show The Link Text?", a: "Yes. Readers of a printed copy cannot click, so print the short link plainly." },
       { q: "Can Several Documents Share One Link?", a: "Yes. If many documents refer to the same page, one link means one place to update." },
     ],
-    related: ["security/secure-document-sharing", "destinations/moved-pages-and-site-changes", "platform/link-health", "features/destination-management", "destinations/avoiding-dead-links"],
+    related: ["security/secure-document-sharing", "destinations/moved-pages-and-site-changes", "platform/link-health", "product/destination-management", "destinations/avoiding-dead-links"],
     status: "verified",
   },
   {
@@ -1606,7 +1606,7 @@ const pages: PageEntry[] = [
       { q: "Can We See Which Help Links Are Never Used?", a: "Yes. The Links list shows links with no clicks yet in its 'At a glance' row." },
       { q: "Should Support Links Have Passwords?", a: "Usually not for public help content. Use a password only for links to material meant for one customer, and share the password through a separate message." },
     ],
-    related: ["use-cases/customer-support-teams", "features/team-link-management", "platform/link-history", "security/roles-explained", "url-shortening/link-trust"],
+    related: ["use-cases/customer-support-teams", "product/team-link-management", "platform/link-history", "security/roles-explained", "url-shortening/link-trust"],
     status: "verified",
   },
   {
@@ -1780,7 +1780,7 @@ const pages: PageEntry[] = [
       { q: "Is A Long Slug A Problem?", a: "It defeats the purpose if it becomes hard to read or type. Two or three short words is usually plenty." },
       { q: "Does A Custom Slug Reveal The Destination?", a: "Only as much as you choose. The slug is a label; the full destination address is not shown in the short link." },
     ],
-    related: ["features/custom-slugs", "slugs/how-to-choose-a-good-slug", "url-shortening/memorable-links", "url-shortening/link-trust", "slugs/what-is-a-url-slug"],
+    related: ["product/custom-slugs", "slugs/how-to-choose-a-good-slug", "url-shortening/memorable-links", "url-shortening/link-trust", "slugs/what-is-a-url-slug"],
     status: "verified",
   },
   {
@@ -1949,7 +1949,7 @@ const pages: PageEntry[] = [
       { q: "What If People Share My Link Somewhere Else?", a: "PRL.gg notices when clicks mostly come from a different site than the tagged Source and raises an issue so you can respond." },
       { q: "Can I Create All Channel Links At Once?", a: "Yes. Choose a link for each place on the UTM Tracking step, or use Bulk Upload for larger sets." },
     ],
-    related: ["features/link-sharing", "slugs/channel-specific-slugs", "guides/create-links-for-several-sources", "platform/issues", "use-cases/whatsapp-marketing"],
+    related: ["product/link-sharing", "slugs/channel-specific-slugs", "guides/create-links-for-several-sources", "platform/issues", "use-cases/whatsapp-marketing"],
     status: "verified",
   },
   {
@@ -2136,11 +2136,11 @@ const pages: PageEntry[] = [
       { q: "What Matters Most For A Team?", a: "Roles, a shared workspace, a History of changes and a way to find links quickly." },
       { q: "Should I Trial A Shortener Before Committing?", a: "It is sensible to create a handful of real links, share them, change one destination and read the analytics a week later. That shows more than any feature list." },
     ],
-    related: ["compare/traditional-url-shortener", "compare/url-shortener-vs-link-management-platform", "resources/url-shortener-myths", "pricing", "features"],
+    related: ["compare/traditional-url-shortener", "compare/url-shortener-vs-link-management-platform", "resources/url-shortener-myths", "pricing", "product"],
     status: "verified",
   },
   {
-    slug: "features/custom-slugs",
+    slug: "product/custom-slugs",
     category: "slugs-destinations",
     template: "feature",
     title: "Custom Slugs",
@@ -2222,12 +2222,12 @@ const pages: PageEntry[] = [
       { q: "Can I Create Slugs In Bulk?", a: "Yes. Bulk Upload creates many links, slugs and QR codes from a single file." },
       { q: "Is A Custom Slug The Same As Using My Own Domain?", a: "No. A custom slug is the wording after PRL.gg/. Links stay on the PRL.gg domain, and using a separate domain is not part of PRL.gg's documented features." },
     ],
-    related: ["slugs/what-is-a-url-slug", "slugs/how-to-choose-a-good-slug", "slugs/multiple-slugs-one-destination", "bulk/bulk-slugs", "features/url-shortening"],
+    related: ["slugs/what-is-a-url-slug", "slugs/how-to-choose-a-good-slug", "slugs/multiple-slugs-one-destination", "bulk/bulk-slugs", "product/url-shortening"],
     demo: "shortener",
     status: "verified",
   },
   {
-    slug: "features/destination-management",
+    slug: "product/destination-management",
     category: "slugs-destinations",
     template: "feature",
     title: "Destination Management",
@@ -2393,7 +2393,7 @@ const pages: PageEntry[] = [
       { q: "Which Characters Can A PRL.gg Slug Use?", a: "PRL.gg has not published its rules. Plain lower-case words and hyphens are the safest choice." },
       { q: "Do Slugs Matter For People Who Never See Them?", a: "Yes. Even when a link sits behind button text, your team still sees the slug in the Links list and in reports, so a clear one saves time when you are reviewing performance." },
     ],
-    related: ["features/custom-slugs", "slugs/how-to-choose-a-good-slug", "url-shortening/random-vs-custom-short-links", "resources/glossary", "url-shortening/what-is-a-url-shortener"],
+    related: ["product/custom-slugs", "slugs/how-to-choose-a-good-slug", "url-shortening/random-vs-custom-short-links", "resources/glossary", "url-shortening/what-is-a-url-shortener"],
     status: "verified",
   },
   {
@@ -2484,7 +2484,7 @@ const pages: PageEntry[] = [
       { q: "What If The Slug I Want Is Taken?", a: "Add a short distinguishing word, such as your brand or the audience, rather than random numbers." },
       { q: "Should The Slug Match The Page Title?", a: "Not necessarily. The page title is written for people already on the page; the slug is written for people deciding whether to open it. A shorter, action-led word often works better." },
     ],
-    related: ["slugs/slug-naming-conventions", "slugs/channel-specific-slugs", "url-shortening/memorable-links", "features/custom-slugs", "url-shortening/branded-short-links"],
+    related: ["slugs/slug-naming-conventions", "slugs/channel-specific-slugs", "url-shortening/memorable-links", "product/custom-slugs", "url-shortening/branded-short-links"],
     status: "verified",
   },
   {
@@ -2572,7 +2572,7 @@ const pages: PageEntry[] = [
       { q: "What About Links Created Before The Convention?", a: "Leave working links alone. Apply the convention to new links and retire old ones as campaigns end." },
       { q: "Who Should Own The Convention?", a: "One person, usually whoever runs reporting, should own and update it. Others can suggest changes, but a single owner keeps it consistent." },
     ],
-    related: ["slugs/how-to-choose-a-good-slug", "utm/utm-naming-conventions", "organization/naming-campaigns", "resources/link-hygiene-for-teams", "features/team-link-management"],
+    related: ["slugs/how-to-choose-a-good-slug", "utm/utm-naming-conventions", "organization/naming-campaigns", "resources/link-hygiene-for-teams", "product/team-link-management"],
     status: "verified",
   },
   {
@@ -2661,7 +2661,7 @@ const pages: PageEntry[] = [
       { q: "Can I See The Combined Total?", a: "Yes. Put the links into one campaign and read the campaign as one number." },
       { q: "Should Every Page Get Several Slugs?", a: "Only pages promoted in more than one place. A page shared in one channel needs one link." },
     ],
-    related: ["slugs/channel-specific-slugs", "features/custom-slugs", "features/campaign-management", "utm/multi-channel-campaign-tracking", "organization/bulk-editing-links"],
+    related: ["slugs/channel-specific-slugs", "product/custom-slugs", "product/campaign-management", "utm/multi-channel-campaign-tracking", "organization/bulk-editing-links"],
     status: "verified",
   },
   {
@@ -2840,7 +2840,7 @@ const pages: PageEntry[] = [
       { q: "Does A Name Slug Come With A QR Code?", a: "Yes. Every PRL.gg short link comes with a QR code in PNG or SVG." },
       { q: "Can I Rename The Slug If I Change My Name?", a: "Renaming a slug is not documented. You could create a new slug and point the old one at the same page." },
     ],
-    related: ["platform/profiles", "profiles/personal-profile-pages", "url-shortening/short-links-for-business-cards", "features/custom-slugs", "use-cases/creators"],
+    related: ["platform/profiles", "profiles/personal-profile-pages", "url-shortening/short-links-for-business-cards", "product/custom-slugs", "use-cases/creators"],
     status: "needs-client-input",
   },
   {
@@ -2932,7 +2932,7 @@ const pages: PageEntry[] = [
       { q: "What Happens To My UTM Tags?", a: "They are part of the destination. Include them in the new destination if you want visits tagged the same way." },
       { q: "Can I Undo A Destination Change?", a: "The link's History shows the previous destination, so you can set it back." },
     ],
-    related: ["features/destination-management", "guides/change-a-link-destination", "platform/link-history", "destinations/fix-a-wrong-link", "analytics/custom-date-ranges"],
+    related: ["product/destination-management", "guides/change-a-link-destination", "platform/link-history", "destinations/fix-a-wrong-link", "analytics/custom-date-ranges"],
     status: "verified",
   },
   {
@@ -3282,7 +3282,7 @@ const pages: PageEntry[] = [
       { q: "Is An Evergreen Link Suitable For Print?", a: "Yes. It is one of the best uses, because printed items stay up long after documents change." },
       { q: "What If I Need Figures Per Version?", a: "Use custom date ranges around each update, since clicks continue on the same link." },
     ],
-    related: ["destinations/seasonal-destination-swaps", "features/destination-management", "url-shortening/short-links-in-social-bios", "qr-codes/editable-qr-destinations", "qr-codes/qr-codes-for-menus"],
+    related: ["destinations/seasonal-destination-swaps", "product/destination-management", "url-shortening/short-links-in-social-bios", "qr-codes/editable-qr-destinations", "qr-codes/qr-codes-for-menus"],
     status: "verified",
   },
   {

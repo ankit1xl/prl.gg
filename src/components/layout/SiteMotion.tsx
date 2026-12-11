@@ -38,7 +38,7 @@ export function SiteMotion() {
           }
         }
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+      { rootMargin: "0px 0px 0px 0px", threshold: 0.08 },
     );
 
     // Section arrival: each top-level section animates in as a whole when it
@@ -52,7 +52,7 @@ export function SiteMotion() {
           }
         }
       },
-      { rootMargin: "0px 0px -12% 0px", threshold: 0 },
+      { rootMargin: "0px 0px -2% 0px", threshold: 0 },
     );
     const ARRIVALS = ["lift", "wipe", "bloom"];
     let sectionCount = 0;

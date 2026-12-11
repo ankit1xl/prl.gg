@@ -251,11 +251,11 @@ const pages: PageEntry[] = [
       { q: "Can I Try The Flow Before Signing Up?", a: "The demo on this page shows how a long URL becomes a short link. Creating real links requires an account." },
       { q: "Can I Skip The Optional Steps?", a: "Yes. Tracking, security and scheduling are optional, so a basic link needs only a destination and a slug." },
     ],
-    related: ["platform/create-link", "get-started", "platform/link-details", "why-prl-gg", "features"],
+    related: ["platform/create-link", "get-started", "platform/link-details", "why-prl-gg", "product"],
     status: "verified",
   },
   {
-    slug: "features",
+    slug: "product",
     category: "company",
     template: "hub",
     title: "Features",
@@ -374,7 +374,7 @@ const pages: PageEntry[] = [
       { q: "Can One Workspace Cover Several Use Cases?", a: "Yes. Campaigns, profiles and protected links can all live in the same workspace." },
       { q: "What If My Use Case Is Not Listed?", a: "Book a call at https://prl.gg/book-a-call/ and describe the job; the team can tell you whether PRL.gg fits." },
     ],
-    related: ["features", "industries", "how-it-works"],
+    related: ["product", "industries", "how-it-works"],
     status: "verified",
   },
   {
@@ -435,7 +435,7 @@ const pages: PageEntry[] = [
       { q: "Are There Industry-Specific Features?", a: "No. Every industry uses the same capabilities; the industry pages show which ones matter most for each sector." },
       { q: "Can PRL.gg Help With Printed Materials In My Sector?", a: "Yes. Every link has a download-ready QR code, and changing the link's destination updates where every printed code goes." },
     ],
-    related: ["use-cases", "features", "contact/sales"],
+    related: ["use-cases", "product", "contact/sales"],
     status: "verified",
   },
   {
@@ -518,7 +518,7 @@ const pages: PageEntry[] = [
       { q: "Can I Move Links From Another Shortener?", a: "You can recreate links in PRL.gg individually or through a CSV or Excel bulk upload. The old short links themselves stay with the previous provider." },
       { q: "Is This Comparison About A Specific Competitor?", a: "No. It compares PRL.gg with the general category of basic shorteners, not any named product." },
     ],
-    related: ["why-prl-gg", "platform/link-control-layer", "features", "how-it-works", "get-started"],
+    related: ["why-prl-gg", "platform/link-control-layer", "product", "how-it-works", "get-started"],
     status: "verified",
   },
   {
@@ -655,7 +655,7 @@ const pages: PageEntry[] = [
       { q: "Where Do I Log In?", a: "Log in to the product at https://prl.gg/login." },
       { q: "Why Are Some Pages Marked As Being Prepared?", a: "PRL.gg has not yet published certain details, such as official policy text. Those pages say so plainly rather than guess." },
     ],
-    related: ["features", "platform", "use-cases", "contact"],
+    related: ["product", "platform", "use-cases", "contact"],
     status: "verified",
   },
   {
@@ -711,7 +711,7 @@ const pages: PageEntry[] = [
       { q: "Where Are Workspace Settings?", a: "Settings holds workspace options such as the timezone, which affects dashboard days, link dates and report periods." },
       { q: "Is The Platform Available On Mobile?", a: "PRL.gg has not published details about dedicated mobile apps. Profile pages include a live mobile preview in the editor." },
     ],
-    related: ["features", "how-it-works", "platform/link-control-layer"],
+    related: ["product", "how-it-works", "platform/link-control-layer"],
     status: "verified",
   },
   {
@@ -2010,7 +2010,7 @@ const pages: PageEntry[] = [
       { q: "Can Invoices Show My Company Details?", a: "You can add invoice details in the app, including optional website and company registration number fields." },
       { q: "Is There A Free Trial?", a: "PRL.gg has not published trial details. Ask the sales team, or create an account at https://prl.gg/signup to see what is offered." },
     ],
-    related: ["contact/sales", "get-started", "bulk-and-api-enquiries", "features"],
+    related: ["contact/sales", "get-started", "bulk-and-api-enquiries", "product"],
     status: "needs-client-input",
   },
   {
@@ -2027,8 +2027,8 @@ const pages: PageEntry[] = [
     capabilities: ["support"],
     sections: [
       {
-        heading: "If You Are Considering PRL.gg",
-        body: ["Book a call with the sales team at https://prl.gg/book-a-call/. You can pick a time that suits you or meet now via Google Meet. It is the right route for questions about plans, team set-up, volume and whether PRL.gg fits your workflow."],
+        heading: "What To Include In Your Message",
+        body: ["A short note helps the team reply faster. Say who you are, what you are trying to do with your links, and anything that is blocking you. If you are asking about a specific page or feature, name it so the answer can be precise."],
       },
       {
         heading: "If You Are Already A Customer",

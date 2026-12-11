@@ -29,7 +29,7 @@ export function getHubChildren(slug: string): { label: string; items: PageEntry[
       return { label: c.label, items: c.rows.map(([s]) => bySlug.get(s)).filter((p): p is PageEntry => !!p && p.slug !== slug) };
     });
   switch (slug) {
-    case "features":
+    case "product":
       return group(["url-shortening", "slugs-destinations", "analytics", "utm-campaigns", "qr-codes", "security", "organization", "bulk", "additional"]).map((g) => ({
         ...g,
         items: g.items.filter((p) => p.template === "feature"),

@@ -21,7 +21,7 @@ const VIEWPORTS = [
 ];
 
 async function routes() {
-  // Routes may be given without a leading slash ("home", "features/x") so Git Bash does not rewrite them.
+  // Routes may be given without a leading slash ("home", "product/x") so Git Bash does not rewrite them.
   if (only) return only.map((r) => (r === "home" ? "/" : r.startsWith("/") ? r : "/" + r));
   const xml = await (await fetch(base + "/sitemap.xml")).text();
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);

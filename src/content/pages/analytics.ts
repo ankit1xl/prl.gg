@@ -2,7 +2,7 @@ import type { PageEntry } from "../types";
 
 const pages: PageEntry[] = [
   {
-    slug: "features/link-analytics",
+    slug: "product/link-analytics",
     category: "analytics",
     template: "feature",
     title: "Link Analytics",
@@ -60,7 +60,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Report Sales Or Conversions?", a: "No. PRL.gg reports on clicks and visitors. Outcomes on your site, such as purchases, belong in your own website or shop reporting." },
       { q: "Where Can I Try It?", a: "You can create an account at https://prl.gg/signup and open the Analytics area once your first link has been clicked." },
     ],
-    related: ["analytics/total-clicks", "analytics/unique-visitors", "analytics/campaign-analytics", "guides/read-your-link-analytics", "features/utm-tracking"],
+    related: ["analytics/total-clicks", "analytics/unique-visitors", "analytics/campaign-analytics", "guides/read-your-link-analytics", "product/utm-tracking"],
     demo: "analytics",
     status: "verified",
   },
@@ -492,7 +492,7 @@ const pages: PageEntry[] = [
       { q: "Do Profile Pages Show Device Data?", a: "Yes. Profile analytics include devices and browsers alongside visits and clicks." },
       { q: "Can I Filter Devices By Country?", a: "Yes. The country filter on every Analytics tab narrows the device breakdown to the country you choose." },
     ],
-    related: ["analytics/browser-analytics", "analytics/country-analytics", "features/destination-management", "analytics/reading-link-reports"],
+    related: ["analytics/browser-analytics", "analytics/country-analytics", "product/destination-management", "analytics/reading-link-reports"],
     status: "verified",
   },
   {
@@ -928,7 +928,7 @@ const pages: PageEntry[] = [
       { q: "Is utm_campaign The Same As A PRL.gg Campaign?", a: "They are related but separate. The campaign groups links in PRL.gg; utm_campaign is the tag passed to the destination. Moving links lets you keep, set or remove that tag." },
       { q: "Can I Hide A Finished Campaign Without Losing It?", a: "Yes. Archive the campaign to hide it from view. Deleting is permanent, although its links remain as No campaign." },
     ],
-    related: ["features/campaign-management", "utm/multi-channel-campaign-tracking", "guides/build-a-campaign", "analytics/sources-report"],
+    related: ["product/campaign-management", "utm/multi-channel-campaign-tracking", "guides/build-a-campaign", "analytics/sources-report"],
     status: "verified",
   },
   {
@@ -993,7 +993,7 @@ const pages: PageEntry[] = [
       { q: "Can I Tell Scans Apart From Clicks On The Same Link?", a: "QR scans show up as their own source in analytics. For the cleanest separation, give printed material its own slug." },
       { q: "What If The Code Is Scanned After The Campaign Ends?", a: "You can set an expiry date or disable the link, or change its destination to a current page so late scans still land somewhere useful." },
     ],
-    related: ["features/qr-code-generator", "qr-codes/editable-qr-destinations", "resources/offline-to-online-tracking", "analytics/traffic-sources"],
+    related: ["product/qr-code-generator", "qr-codes/editable-qr-destinations", "resources/offline-to-online-tracking", "analytics/traffic-sources"],
     status: "verified",
   },
   {
@@ -1125,7 +1125,7 @@ const pages: PageEntry[] = [
       { q: "Can I See Who Entered The Password?", a: "No. Analytics report clicks, visitors, sources and other aggregate details, not the identity of individual visitors." },
       { q: "Will Changing The Password Reset Analytics?", a: "No. The link stays the same, so its history continues." },
     ],
-    related: ["features/password-protection", "security/sharing-proposals-and-pricing", "security/how-password-protected-links-work", "security/link-status-explained"],
+    related: ["product/password-protection", "security/sharing-proposals-and-pricing", "security/how-password-protected-links-work", "security/link-status-explained"],
     status: "verified",
   },
   {
@@ -1192,7 +1192,7 @@ const pages: PageEntry[] = [
       { q: "Can A Campaign Apply A Coupon Automatically?", a: "A campaign can have a default coupon code that its links use." },
       { q: "Can I See One Partner's Links In One Place?", a: "Yes. The Referrers and Affiliates tabs in the UTM library show each person's links and clicks." },
     ],
-    related: ["utm/coupon-and-referral-parameters", "features/referral-and-affiliate-tracking", "guides/credit-a-link-to-an-affiliate", "use-cases/affiliate-marketing"],
+    related: ["utm/coupon-and-referral-parameters", "product/referral-and-affiliate-tracking", "guides/credit-a-link-to-an-affiliate", "use-cases/affiliate-marketing"],
     status: "verified",
   },
   {
@@ -1583,7 +1583,7 @@ const pages: PageEntry[] = [
     status: "verified",
   },
   {
-    slug: "features/utm-tracking",
+    slug: "product/utm-tracking",
     category: "utm-campaigns",
     template: "feature",
     title: "UTM Tracking",
@@ -1708,7 +1708,7 @@ const pages: PageEntry[] = [
       { q: "Do I Have To Fill In Every Field?", a: "No. Source, medium and campaign name are the usual minimum; term and content are optional." },
       { q: "Will The Builder Save My Links?", a: "The builder on this page does not keep a history. To save tagged links and their analytics, create a PRL.gg account." },
     ],
-    related: ["features/utm-tracking", "utm/utm-naming-conventions", "utm/what-are-utm-parameters", "utm/hide-long-utm-urls"],
+    related: ["product/utm-tracking", "utm/utm-naming-conventions", "utm/what-are-utm-parameters", "utm/hide-long-utm-urls"],
     demo: "utm",
     status: "verified",
   },
@@ -2351,7 +2351,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Pay Affiliates?", a: "No. PRL.gg credits and reports clicks. Payouts are handled by your own programme." },
       { q: "Where Do I Add Referrers And Affiliates?", a: "In the Referrers and Affiliates tabs of the UTM library, one at a time or by bulk import." },
     ],
-    related: ["analytics/referrer-affiliate-reporting", "features/referral-and-affiliate-tracking", "organization/default-coupon-codes", "use-cases/referral-programs"],
+    related: ["analytics/referrer-affiliate-reporting", "product/referral-and-affiliate-tracking", "organization/default-coupon-codes", "use-cases/referral-programs"],
     status: "verified",
   },
   {
@@ -2557,7 +2557,7 @@ const pages: PageEntry[] = [
       { q: "Can I Use My Own Domain For The Short Link?", a: "Links are created on the PRL.gg domain with a slug you choose, such as PRL.gg/summer." },
       { q: "Does The Short Link Come With A QR Code?", a: "Yes. Every PRL.gg short link comes with a download-ready QR code that encodes the short link." },
     ],
-    related: ["url-shortening/shorten-long-campaign-urls", "tools/utm-builder", "features/url-shortening", "slugs/how-to-choose-a-good-slug"],
+    related: ["url-shortening/shorten-long-campaign-urls", "tools/utm-builder", "product/url-shortening", "slugs/how-to-choose-a-good-slug"],
     status: "verified",
   },
 ];
@@ -2566,7 +2566,7 @@ type Extra = { sections: PageEntry["sections"]; faqs: PageEntry["faqs"] };
 
 /** Additional depth for each page, merged into the entries above. */
 const extras: Record<string, Extra> = {
-  "features/link-analytics": {
+  "product/link-analytics": {
     sections: [
       {
         heading: "A Worked Example: Reading One Launch",
@@ -3404,7 +3404,7 @@ const extras: Record<string, Extra> = {
       { q: "Will An API Let Me Pull Link Data Into Other Tools?", a: "PRL.gg is designed with future API integrations in mind, but no public API is available today. Reports are read within PRL.gg." },
     ],
   },
-  "features/utm-tracking": {
+  "product/utm-tracking": {
     sections: [
       {
         heading: "Setting Up UTM Tracking Step By Step",
@@ -3925,7 +3925,7 @@ const extras: Record<string, Extra> = {
 
 /** Further questions and short sections that round out each page. */
 const further: Record<string, Partial<Extra>> = {
-  "features/link-analytics": {
+  "product/link-analytics": {
     faqs: [
       { q: "Who In My Team Can See Link Analytics?", a: "Access is set through roles in Roles and access: Owner, Admin, Manager, Member and Viewer. A Viewer role suits colleagues who need to read reports without creating or editing links." },
     ],
@@ -4055,7 +4055,7 @@ const further: Record<string, Partial<Extra>> = {
       { q: "Can Link Analytics Tell Me Why Someone Did Not Click?", a: "No. Analytics only record what happened. Understanding why people ignored a link needs other evidence, such as asking customers, testing different wording or reviewing where the link appeared." },
     ],
   },
-  "features/utm-tracking": {
+  "product/utm-tracking": {
     faqs: [
       { q: "Can I See All The Tags Before Creating The Link?", a: "Yes. Every UTM tag is shown as the link is built, and the Review step lets you check everything before the link is created." },
     ],

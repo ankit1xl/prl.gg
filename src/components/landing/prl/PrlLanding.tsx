@@ -399,17 +399,17 @@ function Engine({ openFeature }: { openFeature: (k: string) => void }) {
 
 type View = { dash: DashKind; step?: number } | { rows: [string, string][] } | { flow: string[] };
 const TABS: { key: string; label: string; icon: string; title: string; body: string; href: string; view: View }[] = [
-  { key: "shorten", label: "Short Links", icon: P.link, title: "Smart URL shortening & custom slugs", body: "Turn long, complicated URLs into clean, memorable short links. Choose a meaningful slug instead of random characters, and point several slugs at one destination.", href: "/features/url-shortening", view: { dash: "create", step: 0 } },
-  { key: "links", label: "Links List", icon: P.list, title: "One list for every link", body: "Search, filter and edit every link from one dashboard, with an At a glance row, a Mine / Workspace switch and each link's status: Active, Expired, Protected or Disabled.", href: "/features/link-organization", view: { dash: "links" } },
-  { key: "analytics", label: "Analytics", icon: P.chart, title: "Link analytics", body: "Clicks, unique visitors, the click timeline, traffic sources, referrers, devices, browsers and countries, per link and per campaign.", href: "/features/link-analytics", view: { dash: "analytics" } },
-  { key: "share", label: "Share & QR", icon: P.qr, title: "Sharing and QR codes", body: "One tap to copy or share to WhatsApp, Facebook, Instagram, LinkedIn, email and SMS. Every short link comes with a QR code as PNG, SVG or a branded frame.", href: "/features/qr-code-generator", view: { dash: "share" } },
-  { key: "utm", label: "UTM Builder", icon: P.tag, title: "UTM parameters", body: "Build and manage campaign parameters on any link, then share one clean short URL. Make one link, or a link for each place, in a single pass.", href: "/features/utm-tracking", view: { dash: "create", step: 1 } },
-  { key: "security", label: "Security", icon: P.lock, title: "Link security", body: "Password-protected links, expiry dates, click limits, country rules and an instant off switch, all applied before the visitor reaches the destination.", href: "/features/link-security", view: { dash: "create", step: 2 } },
-  { key: "campaigns", label: "Campaigns", icon: P.megaphone, title: "Campaign management", body: "Group links by campaign and read performance as one number instead of twenty.", href: "/features/campaign-management", view: { rows: [["Group", "Links by campaign"], ["Read", "The whole campaign as one number"], ["Archive", "Hide a finished campaign; its links stay"]] } },
-  { key: "bulk", label: "Bulk Upload", icon: P.upload, title: "Bulk link creation", body: "Upload a CSV or Excel file and generate many short links, slugs, UTM sets and QR codes in a single pass, with a history of every upload.", href: "/features/bulk-link-creation", view: { flow: ["CSV or Excel file", "Bulk upload", "Links, slugs & QR codes"] } },
-  { key: "team", label: "Team & Roles", icon: P.users, title: "Team roles and access", body: "Decide who in the team can create, edit, disable or view links. Every link keeps a history of who changed what, and when.", href: "/features/team-link-management", view: { rows: [["Roles", "Owner · Admin · Manager · Member · Viewer"], ["Link history", "Who changed what, and when"], ["Logs", "Sign-ins, actions and data changes"]] } },
+  { key: "shorten", label: "Short Links", icon: P.link, title: "Smart URL shortening & custom slugs", body: "Turn long, complicated URLs into clean, memorable short links. Choose a meaningful slug instead of random characters, and point several slugs at one destination.", href: "/product/url-shortening", view: { dash: "create", step: 0 } },
+  { key: "links", label: "Links List", icon: P.list, title: "One list for every link", body: "Search, filter and edit every link from one dashboard, with an At a glance row, a Mine / Workspace switch and each link's status: Active, Expired, Protected or Disabled.", href: "/product/link-organization", view: { dash: "links" } },
+  { key: "analytics", label: "Analytics", icon: P.chart, title: "Link analytics", body: "Clicks, unique visitors, the click timeline, traffic sources, referrers, devices, browsers and countries, per link and per campaign.", href: "/product/link-analytics", view: { dash: "analytics" } },
+  { key: "share", label: "Share & QR", icon: P.qr, title: "Sharing and QR codes", body: "One tap to copy or share to WhatsApp, Facebook, Instagram, LinkedIn, email and SMS. Every short link comes with a QR code as PNG, SVG or a branded frame.", href: "/product/qr-code-generator", view: { dash: "share" } },
+  { key: "utm", label: "UTM Builder", icon: P.tag, title: "UTM parameters", body: "Build and manage campaign parameters on any link, then share one clean short URL. Make one link, or a link for each place, in a single pass.", href: "/product/utm-tracking", view: { dash: "create", step: 1 } },
+  { key: "security", label: "Security", icon: P.lock, title: "Link security", body: "Password-protected links, expiry dates, click limits, country rules and an instant off switch, all applied before the visitor reaches the destination.", href: "/product/link-security", view: { dash: "create", step: 2 } },
+  { key: "campaigns", label: "Campaigns", icon: P.megaphone, title: "Campaign management", body: "Group links by campaign and read performance as one number instead of twenty.", href: "/product/campaign-management", view: { rows: [["Group", "Links by campaign"], ["Read", "The whole campaign as one number"], ["Archive", "Hide a finished campaign; its links stay"]] } },
+  { key: "bulk", label: "Bulk Upload", icon: P.upload, title: "Bulk link creation", body: "Upload a CSV or Excel file and generate many short links, slugs, UTM sets and QR codes in a single pass, with a history of every upload.", href: "/product/bulk-link-creation", view: { flow: ["CSV or Excel file", "Bulk upload", "Links, slugs & QR codes"] } },
+  { key: "team", label: "Team & Roles", icon: P.users, title: "Team roles and access", body: "Decide who in the team can create, edit, disable or view links. Every link keeps a history of who changed what, and when.", href: "/product/team-link-management", view: { rows: [["Roles", "Owner · Admin · Manager · Member · Viewer"], ["Link history", "Who changed what, and when"], ["Logs", "Sign-ins, actions and data changes"]] } },
   { key: "profiles", label: "Profiles", icon: P.user, title: "Profile pages", body: "Create profile pages for Creator, Business, Personal or Event use, with links, social icons, blocks, cover photos and templates.", href: "/profiles/creator-profile-pages", view: { rows: [["Page types", "Creator · Business · Personal · Event"], ["Design", "Web fonts, header layouts and templates"], ["Profile analytics", "Visits, and clicks per link and icon"]] } },
-  { key: "extension", label: "Extension", icon: P.browser, title: "Browser extension", body: "Get the PRL.gg browser extension. The download is pre-configured for your PRL.gg server and tells you when a newer version is available.", href: "/features/browser-extension", view: { flow: ["Get the extension", "Pre-configured for your server", "Update notices"] } },
+  { key: "extension", label: "Extension", icon: P.browser, title: "Browser extension", body: "Get the PRL.gg browser extension. The download is pre-configured for your PRL.gg server and tells you when a newer version is available.", href: "/product/browser-extension", view: { flow: ["Get the extension", "Pre-configured for your server", "Update notices"] } },
 ];
 
 function TabView({ t }: { t: (typeof TABS)[number] }) {
@@ -484,7 +484,7 @@ function Showcase({ tab, setTab }: { tab: string; setTab: (k: string) => void })
         </div>
         <div className="l3-cta-row l3-cta-c">
           <Btn href={site.links.signup}>Try PRL.gg</Btn>
-          <Btn kind="ghost" href="/features">Explore All Features</Btn>
+          <Btn kind="ghost" href="/product">Explore All Features</Btn>
         </div>
       </div>
     </section>
@@ -530,10 +530,10 @@ function Integrations() {
           ))}
         </ul>
         <p className="l3-hub-note">
-          Need volume? Use <Link href="/features/bulk-link-creation">bulk upload from CSV or Excel</Link>. A public API is not available today;
+          Need volume? Use <Link href="/product/bulk-link-creation">bulk upload from CSV or Excel</Link>. A public API is not available today;
           PRL.gg is designed with future API integrations in mind.
         </p>
-        <div className="l3-cta-row l3-cta-c"><Btn href="/features/link-sharing">Explore Link Sharing</Btn></div>
+        <div className="l3-cta-row l3-cta-c"><Btn href="/product/link-sharing">Explore Link Sharing</Btn></div>
       </div>
     </section>
   );

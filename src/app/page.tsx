@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  ArrowRight, BadgeCheck, BarChart3, Ban, Bolt, Briefcase, CircleHelp, Code2, FolderKanban, Globe, Layers, Link2, Lock,
+  ArrowRight, BadgeCheck, BarChart3, Ban, Bolt, Briefcase, Code2, FolderKanban, Globe, Layers, Link2, Lock,
   Megaphone, Repeat, Share2, ShieldCheck, ShoppingBag, Sparkles, Tags, Timer, Upload, Users, QrCode, Ticket, Home as HomeIcon,
 } from "lucide-react";
 import { site } from "@/lib/site";
@@ -34,18 +34,18 @@ export const metadata: Metadata = {
 };
 
 const CAPABILITIES = [
-  { icon: Link2, title: "Smart URL Shortening", body: "Turn long, complicated URLs into clean, memorable short links that look good anywhere you paste them.", href: "/features/url-shortening" },
-  { icon: Tags, title: "Custom Slugs", body: "Choose a meaningful slug instead of random characters. Your link, your words.", href: "/features/custom-slugs" },
+  { icon: Link2, title: "Smart URL Shortening", body: "Turn long, complicated URLs into clean, memorable short links that look good anywhere you paste them.", href: "/product/url-shortening" },
+  { icon: Tags, title: "Custom Slugs", body: "Choose a meaningful slug instead of random characters. Your link, your words.", href: "/product/custom-slugs" },
   { icon: Layers, title: "Many Slugs, One Destination", body: "Point several slugs at the same destination so every channel gets its own trackable link.", href: "/slugs/multiple-slugs-one-destination" },
-  { icon: QrCode, title: "QR Code Generator", body: "Every short link comes with a download-ready QR code: PNG, SVG or a branded frame.", href: "/features/qr-code-generator" },
-  { icon: FolderKanban, title: "UTM Parameters", body: "Build and manage campaign parameters on any link, then share one clean short URL.", href: "/features/utm-tracking" },
-  { icon: BarChart3, title: "Link Analytics", body: "Clicks, unique visitors, sources, referrers, devices, browsers and countries.", href: "/features/link-analytics" },
-  { icon: Timer, title: "Link Expiration", body: "Set an expiry date and PRL.gg disables the link automatically when the campaign is over.", href: "/features/link-expiration" },
-  { icon: Lock, title: "Password Protection", body: "Add a password to sensitive links so only the people you trust reach the destination.", href: "/features/password-protection" },
-  { icon: Repeat, title: "Destination Management", body: "Change where a link goes without changing the link you already shared.", href: "/features/destination-management" },
-  { icon: Megaphone, title: "Campaign Management", body: "Group links by campaign and read performance as one number instead of twenty.", href: "/features/campaign-management" },
-  { icon: Upload, title: "Bulk Link Creation", body: "Upload a CSV and generate many short links, slugs and QR codes in a single pass.", href: "/features/bulk-link-creation" },
-  { icon: Share2, title: "Link Sharing", body: "One tap to copy or share to WhatsApp, Facebook, Instagram, LinkedIn, email and SMS.", href: "/features/link-sharing" },
+  { icon: QrCode, title: "QR Code Generator", body: "Every short link comes with a download-ready QR code: PNG, SVG or a branded frame.", href: "/product/qr-code-generator" },
+  { icon: FolderKanban, title: "UTM Parameters", body: "Build and manage campaign parameters on any link, then share one clean short URL.", href: "/product/utm-tracking" },
+  { icon: BarChart3, title: "Link Analytics", body: "Clicks, unique visitors, sources, referrers, devices, browsers and countries.", href: "/product/link-analytics" },
+  { icon: Timer, title: "Link Expiration", body: "Set an expiry date and PRL.gg disables the link automatically when the campaign is over.", href: "/product/link-expiration" },
+  { icon: Lock, title: "Password Protection", body: "Add a password to sensitive links so only the people you trust reach the destination.", href: "/product/password-protection" },
+  { icon: Repeat, title: "Destination Management", body: "Change where a link goes without changing the link you already shared.", href: "/product/destination-management" },
+  { icon: Megaphone, title: "Campaign Management", body: "Group links by campaign and read performance as one number instead of twenty.", href: "/product/campaign-management" },
+  { icon: Upload, title: "Bulk Link Creation", body: "Upload a CSV and generate many short links, slugs and QR codes in a single pass.", href: "/product/bulk-link-creation" },
+  { icon: Share2, title: "Link Sharing", body: "One tap to copy or share to WhatsApp, Facebook, Instagram, LinkedIn, email and SMS.", href: "/product/link-sharing" },
 ];
 
 const SECURITY = [
@@ -98,8 +98,7 @@ export default async function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={site.links.signup} className="btn-primary">Create A Short Link <ArrowRight className="size-4" aria-hidden /></a>
-              <Link href="/features" className="btn-ghost">{linkLabel("/features", "Features")}</Link>
-              <Link href="/ama" className="btn border border-gold-400/70 bg-gold-100 text-gold-700 hover:border-gold-500"><CircleHelp className="size-4" aria-hidden /> Ask Me Anything</Link>
+              <Link href="/product" className="btn-ghost">{linkLabel("/product", "Features")}</Link>
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-500">
               <li className="flex items-center gap-2"><Bolt className="size-4 text-gold-600" aria-hidden /> Millisecond redirects</li>
@@ -133,7 +132,7 @@ export default async function Home() {
         <div className="container-x">
           <SectionHeading eyebrow="Platform capabilities" title="Everything you need to control your links" intro="Create, manage, protect, track and share every link, from a single short URL to an entire multi-channel campaign." />
           <div><CapabilityBento qrSvg={qrSvg} items={CAPABILITIES.map((c) => ({ title: c.title, label: linkLabel(c.href, c.title), body: c.body, href: c.href }))} /></div>
-          <p className="mt-8"><Link href="/features" className="inline-flex items-center gap-1 font-semibold text-emerald-700 hover:underline">{linkLabel("/features", "Features")} <ArrowRight className="size-4" aria-hidden /></Link></p>
+          <p className="mt-8"><Link href="/product" className="inline-flex items-center gap-1 font-semibold text-emerald-700 hover:underline">{linkLabel("/product", "Features")} <ArrowRight className="size-4" aria-hidden /></Link></p>
         </div>
       </section>
 
@@ -168,11 +167,11 @@ export default async function Home() {
         </div>
       </section>
 
-      <Feature id="create"eyebrow="Create" title="Turn any URL into a powerful short link" body="Paste a long, parameter-heavy URL and get back something short enough for a bio, a billboard or a WhatsApp message, with your own slug on the end." points={["Custom slugs beat random characters every time.", "Every link gets a QR code the moment it exists.", "People can see where a branded link goes before they tap it."]} href="/features/url-shortening" cta="Explore URL Shortening" demo={<ShortenerDemo />} />
-      <Feature id="analytics" eyebrow="Measure" title="Know what happens after every click" body="A short link is only half the story. PRL.gg records the other half: who clicked, from where, on what, and how it changed over time." points={["Sources and referrers show whether traffic came from Instagram, email or a partner site.", "Devices and browsers tell you which audience you actually have.", "Unique visitors separate genuine reach from repeat taps."]} href="/features/link-analytics" cta="See Link Analytics" demo={<AnalyticsDemo />} flip />
-      <Feature id="security" eyebrow="Control" title="Links that expire, lock and switch off" body="Time-boxed offers shouldn't outlive the offer, and some links aren't for everyone. Give a link a deadline or a password, and keep it fully tracked." points={["Pick an expiry date and the redirect stops when the window closes.", "Change the password or disable the link in a click.", "Protected links keep reporting clicks and sources."]} href="/features/link-security" cta="Explore Security Controls" demo={<ProtectionDemo />} />
+      <Feature id="create"eyebrow="Create" title="Turn any URL into a powerful short link" body="Paste a long, parameter-heavy URL and get back something short enough for a bio, a billboard or a WhatsApp message, with your own slug on the end." points={["Custom slugs beat random characters every time.", "Every link gets a QR code the moment it exists.", "People can see where a branded link goes before they tap it."]} href="/product/url-shortening" cta="Explore URL Shortening" demo={<ShortenerDemo />} />
+      <Feature id="analytics" eyebrow="Measure" title="Know what happens after every click" body="A short link is only half the story. PRL.gg records the other half: who clicked, from where, on what, and how it changed over time." points={["Sources and referrers show whether traffic came from Instagram, email or a partner site.", "Devices and browsers tell you which audience you actually have.", "Unique visitors separate genuine reach from repeat taps."]} href="/product/link-analytics" cta="See Link Analytics" demo={<AnalyticsDemo />} flip />
+      <Feature id="security" eyebrow="Control" title="Links that expire, lock and switch off" body="Time-boxed offers shouldn't outlive the offer, and some links aren't for everyone. Give a link a deadline or a password, and keep it fully tracked." points={["Pick an expiry date and the redirect stops when the window closes.", "Change the password or disable the link in a click.", "Protected links keep reporting clicks and sources."]} href="/product/link-security" cta="Explore Security Controls" demo={<ProtectionDemo />} />
       <Feature id="utm" eyebrow="Campaigns" title="Build trackable campaign links in seconds" body="Give every channel its own slug and its own UTM set, then read the whole campaign as one number, without exporting a spreadsheet." points={["Consistent parameters, with no mistyped values breaking reports.", "A source check warns when a link's source doesn't match its URL.", "Credit links to referrers, affiliates and coupons."]} href="/tools/utm-builder" cta="UTM Builder" demo={<UtmBuilder />} flip />
-      <Feature id="qr-codes" eyebrow="QR codes" title="Every link can become a QR code" body="Print it on a brochure, a property board, a menu, an event badge or a product box. The QR points at your Personal Redirect Link, so you can change the destination later without reprinting anything." points={["Generated instantly with every short link.", "QR scans show up in analytics like any other source.", "Update the destination and every printed code follows."]} href="/features/qr-code-generator" cta="Explore QR Codes" demo={<QrDemo />} />
+      <Feature id="qr-codes" eyebrow="QR codes" title="Every link can become a QR code" body="Print it on a brochure, a property board, a menu, an event badge or a product box. The QR points at your Personal Redirect Link, so you can change the destination later without reprinting anything." points={["Generated instantly with every short link.", "QR scans show up in analytics like any other source.", "Update the destination and every printed code follows."]} href="/product/qr-code-generator" cta="Explore QR Codes" demo={<QrDemo />} />
 
       {/* Security grid */}
       <section className="relative overflow-hidden bg-forest-950 py-14 text-white sm:py-20 lg:py-24">
@@ -194,7 +193,7 @@ export default async function Home() {
             </div>
           </div>
           <div className="mt-12"><AccessGate /></div>
-          <Link href="/features/link-security" className="btn-gold mt-10">{linkLabel("/features/link-security", "Link Security")} <ArrowRight className="size-4" aria-hidden /></Link>
+          <Link href="/product/link-security" className="btn-gold mt-10">{linkLabel("/product/link-security", "Link Security")} <ArrowRight className="size-4" aria-hidden /></Link>
         </div>
       </section>
 
@@ -268,29 +267,11 @@ export default async function Home() {
           <div>
             <SectionHeading eyebrow="Scale" title="Hundreds of links without the busywork" intro="Upload a spreadsheet and PRL.gg builds the whole set, slug by slug and campaign by campaign. Each link is tracked and QR-ready from the first second." />
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/features/bulk-link-creation" className="btn-primary">Bulk Link Creation</Link>
+              <Link href="/product/bulk-link-creation" className="btn-primary">Bulk Link Creation</Link>
               <Link href="/bulk-and-api-enquiries" className="btn-ghost">{linkLabel("/bulk-and-api-enquiries", "Bulk And API Enquiries")}</Link>
             </div>
           </div>
           <BulkStack />
-        </div>
-      </section>
-
-      {/* Ask Me Anything */}
-      <section aria-labelledby="ama-title" className="pt-12 sm:pt-16">
-        <div className="container-x">
-          <div className="card relative flex flex-col gap-6 overflow-hidden p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-            <div className="pointer-events-none absolute -right-20 -top-24 size-64 rounded-full bg-gold-400/15 blur-3xl" aria-hidden />
-            <div className="relative min-w-0">
-              <p className="eyebrow"><CircleHelp className="size-3.5" aria-hidden /> Ask Me Anything (AMA)</p>
-              <h2 id="ama-title" className="mt-4 text-2xl font-extrabold sm:text-3xl"><TypeText text="Got A Question? Ask Our Team Anything" /></h2>
-              <p className="mt-2 text-ink-500">Ask about short links, QR codes, analytics or pricing. Selected answers are published for everyone.</p>
-            </div>
-            <div className="relative flex shrink-0 flex-wrap gap-3">
-              <Link href="/ama#ask-form" className="btn-primary">Ask A Question</Link>
-              <Link href="/ama#published-answers" className="btn-ghost">Read Answers <ArrowRight className="size-4" aria-hidden /></Link>
-            </div>
-          </div>
         </div>
       </section>
 

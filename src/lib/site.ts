@@ -18,7 +18,7 @@ export const site = {
     extension: `${APP}/extension/download`,
   },
   // TODO: replace with the real support inbox and social profile URLs.
-  email: "support@prl.gg",
+  email: "contact@prl.gg",
   social: {
     facebook: "https://www.facebook.com/",
     instagram: "https://www.instagram.com/",

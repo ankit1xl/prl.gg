@@ -56,7 +56,9 @@ export function validateAmaField(field: AmaField, v: AmaValues): string | undefi
       const n = v.name.trim();
       if (!n) return "Please enter your name.";
       if (n.length < NAME_MIN) return `Please enter your name (at least ${NAME_MIN} characters).`;
-      return n.length > NAME_MAX ? `Keep your name to ${NAME_MAX} characters.` : undefined;
+      if (n.length > NAME_MAX) return `Keep your name to ${NAME_MAX} characters.`;
+      // Letters (any language) plus spaces, apostrophes, dots and hyphens; no digits or symbols.
+      return /^\p{L}[\p{L}\p{M}\s'’.\-]*$/u.test(n) ? undefined : "Please enter a valid name using letters only.";
     }
     case "email": {
       const e = v.email.trim();

@@ -79,7 +79,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Tell Whether A Board Or A Brochure Brought More Interest?", a: "Give each its own slug pointing at the same listing. Analytics then shows clicks and unique visitors for each one, including scans from the QR codes." },
       { q: "Can I Prepare Links For A Whole Development At Once?", a: "Yes. Bulk upload accepts a CSV or Excel file and creates links, slugs, UTM tags, campaigns and QR codes together, which suits phase launches with many plots." },
     ],
-    related: ["use-cases/qr-enabled-brochures", "qr-codes/qr-codes-for-brochures", "features/bulk-link-creation", "security/sharing-proposals-and-pricing", "use-cases/lead-generation"],
+    related: ["use-cases/qr-enabled-brochures", "qr-codes/qr-codes-for-brochures", "product/bulk-link-creation", "security/sharing-proposals-and-pricing", "use-cases/lead-generation"],
     status: "verified",
   },
   {
@@ -155,7 +155,7 @@ const pages: PageEntry[] = [
       { q: "Will An Expired Sale Link Keep Working?", a: "No. Once the expiry passes, PRL.gg disables the link. You can extend or reactivate it later without creating a new one." },
       { q: "Do Clicks From Link Previews Inflate My Numbers?", a: "PRL.gg counts a short link opened once as one click; browser prefetching or a restored sleeping tab does not add extra clicks." },
     ],
-    related: ["use-cases/product-promotions", "use-cases/influencer-campaigns", "features/referral-and-affiliate-tracking", "security/expiring-links-for-promotions", "qr-codes/qr-codes-for-product-packaging"],
+    related: ["use-cases/product-promotions", "use-cases/influencer-campaigns", "product/referral-and-affiliate-tracking", "security/expiring-links-for-promotions", "qr-codes/qr-codes-for-product-packaging"],
     status: "verified",
   },
   {
@@ -325,7 +325,7 @@ const pages: PageEntry[] = [
       { q: "What File Format Should I Give The Print Shop?", a: "SVG is a vector format that scales cleanly for large displays; PNG works well for smaller cards and digital use." },
       { q: "Can Store Staff Edit Links?", a: "That depends on the role you give them. Roles range from Owner and Admin to Manager, Member and Viewer." },
     ],
-    related: ["qr-codes/qr-codes-for-retail-displays", "use-cases/print-marketing", "features/team-link-management", "qr-codes/qr-code-print-size-and-placement", "use-cases/small-businesses"],
+    related: ["qr-codes/qr-codes-for-retail-displays", "use-cases/print-marketing", "product/team-link-management", "qr-codes/qr-code-print-size-and-placement", "use-cases/small-businesses"],
     status: "verified",
   },
   {
@@ -485,7 +485,7 @@ const pages: PageEntry[] = [
       { q: "Can The Same QR Code Serve Different Content In Winter And Summer?", a: "Yes. Change the destination of the short link and every printed code follows it." },
       { q: "Which Room-Card Placement Works Best?", a: "Give each placement its own slug and compare their clicks in analytics. That tells you what works in your building." },
     ],
-    related: ["qr-codes/editable-qr-destinations", "qr-codes/branded-qr-frames", "security/sharing-proposals-and-pricing", "features/campaign-management", "use-cases/email-campaigns"],
+    related: ["qr-codes/editable-qr-destinations", "qr-codes/branded-qr-frames", "security/sharing-proposals-and-pricing", "product/campaign-management", "use-cases/email-campaigns"],
     status: "verified",
   },
   {
@@ -570,7 +570,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Book Trips?", a: "No. It links to your booking or information pages and reports on the clicks." },
       { q: "What Happens To Brochures From Last Season?", a: "If their QR codes encode a PRL.gg link, change the destination and the old brochures lead to current information." },
     ],
-    related: ["security/country-restrictions", "qr-codes/qr-codes-for-brochures", "features/link-analytics", "use-cases/qr-enabled-brochures", "use-cases/whatsapp-marketing"],
+    related: ["security/country-restrictions", "qr-codes/qr-codes-for-brochures", "product/link-analytics", "use-cases/qr-enabled-brochures", "use-cases/whatsapp-marketing"],
     status: "verified",
   },
   {
@@ -653,7 +653,7 @@ const pages: PageEntry[] = [
       { q: "Can We Create Links For Every Module At Once?", a: "Yes. Bulk upload creates links, slugs and QR codes for every row of a CSV or Excel file in one pass." },
       { q: "Can Teaching Staff See The Numbers Without Editing Links?", a: "Yes. The Viewer role allows people to view links without changing them." },
     ],
-    related: ["security/expiring-registration-links", "security/roles-explained", "features/bulk-link-creation", "use-cases/internal-communications", "qr-codes/qr-code-best-practices"],
+    related: ["security/expiring-registration-links", "security/roles-explained", "product/bulk-link-creation", "use-cases/internal-communications", "qr-codes/qr-code-best-practices"],
     status: "verified",
   },
   {
@@ -826,7 +826,7 @@ const pages: PageEntry[] = [
       { q: "Can Equipment Stickers Be Updated When A Video Changes?", a: "Yes. Each sticker's code encodes a short link, so you only change the destination in PRL.gg and the sticker stays on the machine." },
       { q: "Can A Trial Link Stop Working After One Use?", a: "Yes. A click limit of one turns it into a one-time link." },
     ],
-    related: ["use-cases/referral-programs", "security/one-time-links", "features/referral-and-affiliate-tracking", "use-cases/small-businesses", "qr-codes/editable-qr-destinations"],
+    related: ["use-cases/referral-programs", "security/one-time-links", "product/referral-and-affiliate-tracking", "use-cases/small-businesses", "qr-codes/editable-qr-destinations"],
     status: "verified",
   },
   {
@@ -923,7 +923,7 @@ const pages: PageEntry[] = [
       { q: "Can Old Leaflets Lead To A New Appeal?", a: "Yes. Change the destination of the leaflet's link and every printed copy follows it." },
       { q: "Can Volunteers Share Links From Their Phones?", a: "Yes. Links can be copied or shared in one tap to WhatsApp, Facebook, Instagram, LinkedIn, email and SMS." },
     ],
-    related: ["use-cases/referral-programs", "features/campaign-management", "use-cases/print-marketing", "use-cases/social-media-marketing", "qr-codes/qr-code-best-practices"],
+    related: ["use-cases/referral-programs", "product/campaign-management", "use-cases/print-marketing", "use-cases/social-media-marketing", "qr-codes/qr-code-best-practices"],
     status: "verified",
   },
   {
@@ -1017,7 +1017,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Connect To Our Content System?", a: "No CMS integration is documented. A browser extension is available for creating links while you work in the browser." },
       { q: "Can Editors See Who Changed A Link?", a: "Yes. Every link has a history of who changed what and when." },
     ],
-    related: ["use-cases/newsletter-publishers", "use-cases/print-marketing", "features/utm-tracking", "use-cases/client-campaign-reporting", "features/browser-extension"],
+    related: ["use-cases/newsletter-publishers", "use-cases/print-marketing", "product/utm-tracking", "use-cases/client-campaign-reporting", "product/browser-extension"],
     status: "verified",
   },
   {
@@ -1104,7 +1104,7 @@ const pages: PageEntry[] = [
       { q: "Will We Be Warned If A Docs Link Breaks?", a: "PRL.gg scans links for health and reports whether each one is working, broken or showing warnings." },
       { q: "Can We Credit Trial Sign-Ups To A Partner?", a: "PRL.gg credits clicks, not sign-ups. Give each partner a credited link and the reports show clicks and visitors per partner; conversions stay in your own systems." },
     ],
-    related: ["use-cases/product-launches", "features/utm-tracking", "use-cases/affiliate-marketing", "features/destination-management", "use-cases/developers"],
+    related: ["use-cases/product-launches", "product/utm-tracking", "use-cases/affiliate-marketing", "product/destination-management", "use-cases/developers"],
     status: "verified",
   },
   {
@@ -1190,7 +1190,7 @@ const pages: PageEntry[] = [
       { q: "Can An Expired Link Be Reopened For A Client?", a: "Yes. Links can be extended or reactivated without being reissued, so the client keeps the same address." },
       { q: "Can We Export A Record Of Who Changed Links?", a: "The Logs page supports search, date filters and export, and each link has its own change history." },
     ],
-    related: ["security/secure-document-sharing", "security/team-permissions", "security/sessions-and-devices", "use-cases/sales-teams", "features/link-security"],
+    related: ["security/secure-document-sharing", "security/team-permissions", "security/sessions-and-devices", "use-cases/sales-teams", "product/link-security"],
     status: "needs-client-input",
   },
   {
@@ -1284,7 +1284,7 @@ const pages: PageEntry[] = [
       { q: "Which Listings Are Attracting No Interest?", a: "The Links list's 'At a glance' row counts links with no clicks yet, and the list can be sorted and filtered by clicks and unique visitors." },
       { q: "Can A Launch-Weekend Link Stop On Time?", a: "Yes. Give it an expiry date and time and PRL.gg disables it automatically when the weekend ends." },
     ],
-    related: ["features/bulk-link-creation", "use-cases/sales-teams", "qr-codes/qr-code-print-size-and-placement", "use-cases/whatsapp-marketing", "security/disabling-links"],
+    related: ["product/bulk-link-creation", "use-cases/sales-teams", "qr-codes/qr-code-print-size-and-placement", "use-cases/whatsapp-marketing", "security/disabling-links"],
     status: "verified",
   },
   {
@@ -1471,7 +1471,7 @@ const pages: PageEntry[] = [
       { q: "Can I Revoke A Proposal Link?", a: "Yes. Switch it off, change the password, or let the expiry close it." },
       { q: "Can I Use My Own Domain For Links?", a: "Links are branded through readable slugs on PRL.gg. Other domain options are not documented." },
     ],
-    related: ["security/sharing-proposals-and-pricing", "features/password-protection", "use-cases/linkedin-outreach", "security/revoking-access", "use-cases/client-campaign-reporting"],
+    related: ["security/sharing-proposals-and-pricing", "product/password-protection", "use-cases/linkedin-outreach", "security/revoking-access", "use-cases/client-campaign-reporting"],
     status: "verified",
   },
   {
@@ -1557,7 +1557,7 @@ const pages: PageEntry[] = [
       { q: "Can We Stop A Link Working After A Matter Closes?", a: "Yes. Links can be switched off instantly or set to expire on a chosen date." },
       { q: "Can We See Who In The Firm Edited A Link?", a: "Yes. Link history and the Logs page record who changed what and when." },
     ],
-    related: ["security/secure-document-sharing", "security/revoking-access", "security/roles-explained", "features/link-expiration", "use-cases/event-registration"],
+    related: ["security/secure-document-sharing", "security/revoking-access", "security/roles-explained", "product/link-expiration", "use-cases/event-registration"],
     status: "needs-client-input",
   },
   {
@@ -1655,7 +1655,7 @@ const pages: PageEntry[] = [
       { q: "Can I Stop Applications Through A Link Once The Role Is Filled?", a: "Yes. Switch the link off or let its expiry close it." },
       { q: "Can I Compare Consultants' Outreach?", a: "Yes, through referrer crediting and the team-activity view." },
     ],
-    related: ["use-cases/recruiting", "use-cases/linkedin-outreach", "security/one-time-links", "features/utm-tracking", "security/expiring-registration-links"],
+    related: ["use-cases/recruiting", "use-cases/linkedin-outreach", "security/one-time-links", "product/utm-tracking", "security/expiring-registration-links"],
     status: "verified",
   },
   {
@@ -1746,7 +1746,7 @@ const pages: PageEntry[] = [
       { q: "Can We Generate Codes For Every SKU At Once?", a: "Yes. Bulk upload creates links and QR codes from a CSV or Excel file." },
       { q: "Does PRL.gg Connect To Our ERP Or PIM?", a: "No such integration is documented. Product data can be exported to a spreadsheet and used with bulk upload." },
     ],
-    related: ["qr-codes/qr-codes-for-product-packaging", "qr-codes/png-vs-svg", "features/bulk-link-creation", "qr-codes/dynamic-vs-static-qr-codes", "security/country-restrictions"],
+    related: ["qr-codes/qr-codes-for-product-packaging", "qr-codes/png-vs-svg", "product/bulk-link-creation", "qr-codes/dynamic-vs-static-qr-codes", "security/country-restrictions"],
     status: "verified",
   },
   {
@@ -1837,7 +1837,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Compare Two Creators Fairly?", a: "Give each a credited link and, if you wish, a coupon code. Reports list clicks per affiliate, referrer and coupon." },
       { q: "Can Swing-Tag Codes Change After Printing?", a: "Yes. Change the link's destination and every printed tag follows." },
     ],
-    related: ["use-cases/influencer-campaigns", "use-cases/product-launches", "security/click-limits", "qr-codes/branded-qr-frames", "features/referral-and-affiliate-tracking"],
+    related: ["use-cases/influencer-campaigns", "use-cases/product-launches", "security/click-limits", "qr-codes/branded-qr-frames", "product/referral-and-affiliate-tracking"],
     status: "verified",
   },
   {
@@ -2118,7 +2118,7 @@ const pages: PageEntry[] = [
       { q: "Can A Volunteer View Results Without Editing Links?", a: "Yes. The Viewer role allows that." },
       { q: "Can The Club Have A Single Page Of Links For Social Bios?", a: "Yes. A profile page can gather fixtures, tickets, membership and social links in one place." },
     ],
-    related: ["use-cases/event-registration", "features/team-link-management", "security/roles-explained", "qr-codes/qr-codes-for-event-signage", "use-cases/social-media-marketing"],
+    related: ["use-cases/event-registration", "product/team-link-management", "security/roles-explained", "qr-codes/qr-codes-for-event-signage", "use-cases/social-media-marketing"],
     status: "verified",
   },
   {
@@ -2208,7 +2208,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Replace Our Document-Management System?", a: "No. It provides stable, controllable links to documents held wherever you keep them." },
       { q: "Can We See Who Repointed A Drawings Link?", a: "Yes. Each link's history shows who changed what and when, and what it was before." },
     ],
-    related: ["qr-codes/qr-code-print-size-and-placement", "security/secure-document-sharing", "features/destination-management", "qr-codes/png-vs-svg", "security/extending-and-reactivating-links"],
+    related: ["qr-codes/qr-code-print-size-and-placement", "security/secure-document-sharing", "product/destination-management", "qr-codes/png-vs-svg", "security/extending-and-reactivating-links"],
     status: "verified",
   },
 ];

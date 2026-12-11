@@ -28,7 +28,7 @@ export const inventory: InventoryCategory[] = [
       ["about", "About", "company", "What PRL stands for, what the product is for, and who builds it"],
       ["why-prl-gg", "Why PRL.gg", "company", "Why treat a link as infrastructure rather than just a shorter URL"],
       ["how-it-works", "How It Works", "company", "The four steps from long URL to tracked smart link", "shortener"],
-      ["features", "Features", "hub", "Directory of every verified capability"],
+      ["product", "Features", "hub", "Directory of every verified capability"],
       ["use-cases", "Use Cases", "hub", "Directory of jobs and workflows PRL.gg supports"],
       ["industries", "Industries", "hub", "Directory of industry solution pages"],
       ["products", "Products", "company", "The product line-up: web app, browser extension and Profiles"],
@@ -63,9 +63,9 @@ export const inventory: InventoryCategory[] = [
   {
     key: "url-shortening",
     label: "URL Shortening",
-    parent: "features/url-shortening",
+    parent: "product/url-shortening",
     rows: [
-      ["features/url-shortening", "URL Shortening", "feature", "Core shortening feature", "shortener"],
+      ["product/url-shortening", "URL Shortening", "feature", "Core shortening feature", "shortener"],
       ["url-shortening/what-is-a-url-shortener", "What Is A URL Shortener?", "resource", "Definition and how shorteners are used"],
       ["url-shortening/how-url-redirects-work", "How URL Redirects Work", "resource", "What happens between the click and the destination"],
       ["url-shortening/what-is-a-personal-redirect-link", "What Is A Personal Redirect Link?", "resource", "The concept behind the PRL name"],
@@ -95,10 +95,10 @@ export const inventory: InventoryCategory[] = [
   {
     key: "slugs-destinations",
     label: "Slugs & Destinations",
-    parent: "features/custom-slugs",
+    parent: "product/custom-slugs",
     rows: [
-      ["features/custom-slugs", "Custom Slugs", "feature", "Choosing the words at the end of your link", "shortener"],
-      ["features/destination-management", "Destination Management", "feature", "Changing where a link goes without changing the link"],
+      ["product/custom-slugs", "Custom Slugs", "feature", "Choosing the words at the end of your link", "shortener"],
+      ["product/destination-management", "Destination Management", "feature", "Changing where a link goes without changing the link"],
       ["slugs/what-is-a-url-slug", "What Is A URL Slug?", "resource", "Definition of a slug in a short link"],
       ["slugs/how-to-choose-a-good-slug", "How To Choose A Good Slug", "topic", "Criteria for readable, durable slugs"],
       ["slugs/slug-naming-conventions", "Slug Naming Conventions", "topic", "Consistent slug patterns across a team"],
@@ -117,9 +117,9 @@ export const inventory: InventoryCategory[] = [
   {
     key: "analytics",
     label: "Link Analytics",
-    parent: "features/link-analytics",
+    parent: "product/link-analytics",
     rows: [
-      ["features/link-analytics", "Link Analytics", "feature", "What PRL.gg measures after every click", "analytics"],
+      ["product/link-analytics", "Link Analytics", "feature", "What PRL.gg measures after every click", "analytics"],
       ["analytics/total-clicks", "Total Clicks", "topic", "What a click count includes"],
       ["analytics/unique-visitors", "Unique Visitors", "topic", "Separating reach from repeat taps"],
       ["analytics/accurate-click-counting", "Accurate Click Counting", "topic", "Why prefetches and restored tabs don't add clicks"],
@@ -149,9 +149,9 @@ export const inventory: InventoryCategory[] = [
   {
     key: "utm-campaigns",
     label: "UTM & Campaign Tracking",
-    parent: "features/utm-tracking",
+    parent: "product/utm-tracking",
     rows: [
-      ["features/utm-tracking", "UTM Tracking", "feature", "UTM parameters on every PRL.gg link", "utm"],
+      ["product/utm-tracking", "UTM Tracking", "feature", "UTM parameters on every PRL.gg link", "utm"],
       ["tools/utm-builder", "UTM Builder", "feature", "Interactive UTM URL builder tool", "utm"],
       ["utm/what-are-utm-parameters", "What Are UTM Parameters?", "resource", "Definition of the five UTM tags"],
       ["utm/utm-source", "UTM Source", "resource", "The source parameter"],
@@ -171,9 +171,9 @@ export const inventory: InventoryCategory[] = [
   {
     key: "qr-codes",
     label: "QR Codes",
-    parent: "features/qr-code-generator",
+    parent: "product/qr-code-generator",
     rows: [
-      ["features/qr-code-generator", "QR Code Generator", "feature", "A QR code for every short link", "qr"],
+      ["product/qr-code-generator", "QR Code Generator", "feature", "A QR code for every short link", "qr"],
       ["qr-codes/how-qr-codes-work", "How QR Codes Work", "resource", "What a QR code encodes"],
       ["qr-codes/dynamic-vs-static-qr-codes", "Dynamic Vs Static QR Codes", "resource", "Why a QR that points to a short link can change"],
       ["qr-codes/png-vs-svg", "PNG Vs SVG", "resource", "Choosing a file format for screen and print"],
@@ -193,11 +193,11 @@ export const inventory: InventoryCategory[] = [
   {
     key: "security",
     label: "Link Security",
-    parent: "features/link-security",
+    parent: "product/link-security",
     rows: [
-      ["features/link-security", "Link Security", "feature", "Overview of every protection on a PRL.gg link", "protection"],
-      ["features/password-protection", "Password Protection", "feature", "Gating a destination behind a password", "protection"],
-      ["features/link-expiration", "Link Expiration", "feature", "Links that retire themselves on schedule", "protection"],
+      ["product/link-security", "Link Security", "feature", "Overview of every protection on a PRL.gg link", "protection"],
+      ["product/password-protection", "Password Protection", "feature", "Gating a destination behind a password", "protection"],
+      ["product/link-expiration", "Link Expiration", "feature", "Links that retire themselves on schedule", "protection"],
       ["security/how-password-protected-links-work", "How Password-Protected Links Work", "topic", "The visitor's experience of a protected link"],
       ["security/changing-link-passwords", "Changing Link Passwords", "topic", "Rotating access without a new link"],
       ["security/secure-document-sharing", "Secure Document Sharing", "use-case", "Sending documents via a password-gated link"],
@@ -220,10 +220,10 @@ export const inventory: InventoryCategory[] = [
   {
     key: "organization",
     label: "Campaigns & Organization",
-    parent: "features/campaign-management",
+    parent: "product/campaign-management",
     rows: [
-      ["features/campaign-management", "Campaign Management", "feature", "Grouping links into campaigns"],
-      ["features/link-organization", "Link Organization", "feature", "Keeping hundreds of links findable"],
+      ["product/campaign-management", "Campaign Management", "feature", "Grouping links into campaigns"],
+      ["product/link-organization", "Link Organization", "feature", "Keeping hundreds of links findable"],
       ["organization/creating-campaigns", "Creating Campaigns", "topic", "Setting up a campaign"],
       ["organization/grouping-links-into-campaigns", "Grouping Links Into Campaigns", "topic", "Adding existing links to a campaign"],
       ["organization/archiving-campaigns", "Archiving Campaigns", "topic", "Hiding finished campaigns"],
@@ -247,9 +247,9 @@ export const inventory: InventoryCategory[] = [
   {
     key: "bulk",
     label: "Bulk Link Creation",
-    parent: "features/bulk-link-creation",
+    parent: "product/bulk-link-creation",
     rows: [
-      ["features/bulk-link-creation", "Bulk Link Creation", "feature", "Creating many links from one file", "bulk"],
+      ["product/bulk-link-creation", "Bulk Link Creation", "feature", "Creating many links from one file", "bulk"],
       ["bulk/csv-upload", "CSV Upload", "topic", "Uploading a CSV to create links"],
       ["bulk/preparing-your-spreadsheet", "Preparing Your Spreadsheet", "resource", "Getting a file ready for upload"],
       ["bulk/sample-file-and-column-guide", "Sample File And Column Guide", "topic", "Using the provided template"],
@@ -437,12 +437,12 @@ export const inventory: InventoryCategory[] = [
   {
     key: "additional",
     label: "More Features",
-    parent: "features",
+    parent: "product",
     rows: [
-      ["features/browser-extension", "Browser Extension", "feature", "Using PRL.gg from the browser"],
-      ["features/link-sharing", "Link Sharing", "feature", "Copy and share links in one tap"],
-      ["features/referral-and-affiliate-tracking", "Referral And Affiliate Tracking", "feature", "Crediting links to people and coupons"],
-      ["features/team-link-management", "Team Link Management", "feature", "Roles, activity and logs for teams"],
+      ["product/browser-extension", "Browser Extension", "feature", "Using PRL.gg from the browser"],
+      ["product/link-sharing", "Link Sharing", "feature", "Copy and share links in one tap"],
+      ["product/referral-and-affiliate-tracking", "Referral And Affiliate Tracking", "feature", "Crediting links to people and coupons"],
+      ["product/team-link-management", "Team Link Management", "feature", "Roles, activity and logs for teams"],
       ["profiles/creator-profile-pages", "Creator Profile Pages", "use-case", "Creator profile template and uses"],
       ["profiles/business-profile-pages", "Business Profile Pages", "use-case", "Business profile template and uses"],
       ["profiles/event-profile-pages", "Event Profile Pages", "use-case", "Event profile template and uses"],

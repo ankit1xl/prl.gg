@@ -6,7 +6,7 @@ import type { PageEntry } from "@/content/types";
 import { PageJourney } from "@/components/page/PageJourney";
 import { site } from "@/lib/site";
 import { Demo } from "@/components/demos";
-import { Breadcrumbs, ContentSection, CtaBand, FaqList, HubListing, RelatedPages, SiteMapListing, StatusNotice, categoryIcon } from "@/components/page/blocks";
+import { Breadcrumbs, ContentSection, CtaBand, FaqList, HubListing, RelatedPages, SiteMapListing, categoryIcon } from "@/components/page/blocks";
 import { ComparisonTable } from "@/components/page/ComparisonTable";
 import { ContactForm } from "@/components/page/ContactForm";
 import { HeroMockup } from "@/components/page/HeroMockup";
@@ -162,7 +162,6 @@ export default async function Page({ params }: PageProps<"/[...slug]">) {
       <PageJourney page={page} />
 
       <div className="container-x py-10 sm:py-16">
-        {page.status === "needs-client-input" && <div className="mb-8 max-w-3xl sm:mb-10"><StatusNotice /></div>}
 
         {article ? (
           <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_280px]">

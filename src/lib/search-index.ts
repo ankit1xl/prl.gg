@@ -14,7 +14,7 @@ export interface SearchGroup {
 }
 
 // Every entry must be a real page slug (getStartHere drops unknown slugs silently).
-const START_HERE = ["features", "how-it-works", "ecosystem/integrations", "pricing", "features/link-security", "contact"];
+const START_HERE = ["product", "how-it-works", "ecosystem/integrations", "pricing", "product/link-security", "contact"];
 
 /** Every page, grouped by inventory section, in inventory order. */
 export function getSearchGroups(): SearchGroup[] {

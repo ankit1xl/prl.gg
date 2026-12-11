@@ -437,7 +437,7 @@ const pages: PageEntry[] = [
       { q: "Can PRL.gg Links Be Used With My Analytics Tool?", a: "Yes, indirectly. UTM tags added to a link's destination travel with the visitor, so the analytics tool on your site can read the campaign, source and medium in the usual way." },
       { q: "Can I Bring Links In From A Spreadsheet?", a: "Yes. Bulk upload accepts CSV or Excel files, and a sample file with a column guide shows what each column should contain." },
     ],
-    related: ["features/browser-extension", "features/bulk-link-creation", "features/qr-code-generator", "developers/api-roadmap", "ecosystem/developers"],
+    related: ["product/browser-extension", "product/bulk-link-creation", "product/qr-code-generator", "developers/api-roadmap", "ecosystem/developers"],
     status: "needs-client-input",
     // Indexable since the route became the Integrations Directory (src/app/ecosystem/integrations), which lists
     // only real, existing pages and states plainly that no official connectors are published.
@@ -702,7 +702,7 @@ const pages: PageEntry[] = [
       { q: "Should I Quote Version Numbers When Contacting Support?", a: "Yes. Including both the web app and extension versions from About PRL.gg helps the team reproduce what you are seeing." },
       { q: "Why Did My Click Numbers Change After An Update?", a: "Read the release notes for changes to how clicks are counted. For example, PRL.gg records that a short link opened once is counted once, even when a browser prefetches it or restores a sleeping tab." },
     ],
-    related: ["whats-new", "features/browser-extension", "ecosystem/labs", "ecosystem/status", "support"],
+    related: ["whats-new", "product/browser-extension", "ecosystem/labs", "ecosystem/status", "support"],
     status: "verified",
     indexable: true,
   },
@@ -1162,7 +1162,7 @@ const pages: PageEntry[] = [
       { q: "How Can Expiry Dates Help Reduce Waste?", a: "A link that switches itself off when a campaign ends stops visitors reaching outdated pages, and because the destination can be edited, the printed code can later be given a new purpose instead of being discarded." },
       { q: "Will The Hub Include Social As Well As Environmental Topics?", a: "That is the intention, covering both environmental and social progress, but no content has been published yet. The main Sustainability page sets out the current approach." },
     ],
-    related: ["sustainability", "about", "features/qr-code-generator", "contact"],
+    related: ["sustainability", "about", "product/qr-code-generator", "contact"],
     status: "needs-client-input",
     indexable: false,
   },

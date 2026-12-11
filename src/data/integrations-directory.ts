@@ -65,7 +65,7 @@ export const CATEGORIES: CategoryDef[] = [
 /** Grouping only, keyed by content slug. Everything else comes from the page itself. */
 export const META: Record<string, Meta> = {
   // Sharing & Messaging
-  "features/link-sharing": { category: "sharing", kind: "Copy & Paste", keywords: ["whatsapp", "email", "sms", "instagram", "facebook", "linkedin", "newsletter", "share"], popular: 1 },
+  "product/link-sharing": { category: "sharing", kind: "Copy & Paste", keywords: ["whatsapp", "email", "sms", "instagram", "facebook", "linkedin", "newsletter", "share"], popular: 1 },
   "url-shortening/sharing-links-across-channels": { category: "sharing", kind: "Copy & Paste", keywords: ["whatsapp", "email", "sms", "instagram", "facebook", "linkedin", "channels"] },
   "use-cases/whatsapp-marketing": { category: "sharing", kind: "Copy & Paste", keywords: ["whatsapp", "messaging", "chat"], popular: 4 },
   "use-cases/email-campaigns": { category: "sharing", kind: "Copy & Paste", keywords: ["email", "newsletter"] },
@@ -76,23 +76,23 @@ export const META: Record<string, Meta> = {
   "profiles/social-icons-and-blocks": { category: "profiles", kind: "Built In", keywords: ["social icons", "bio", "profile"] },
   "url-shortening/short-links-in-social-bios": { category: "profiles", kind: "Copy & Paste", keywords: ["instagram", "bio", "link in bio", "social"] },
   // QR Codes & Print
-  "features/qr-code-generator": { category: "qr", kind: "File", keywords: ["qr code", "png", "svg", "print", "download"], popular: 2 },
+  "product/qr-code-generator": { category: "qr", kind: "File", keywords: ["qr code", "png", "svg", "print", "download"], popular: 2 },
   "qr-codes/png-vs-svg": { category: "qr", kind: "File", keywords: ["qr code", "png", "svg", "print", "design"] },
   "developers/qr-codes-in-websites": { category: "qr", kind: "File", keywords: ["qr code", "html", "website", "png", "svg"] },
   "analytics/qr-scan-tracking": { category: "qr", kind: "Built In", keywords: ["qr code", "scans", "print", "analytics"] },
   // Spreadsheets & Files
-  "features/bulk-link-creation": { category: "files", kind: "File", keywords: ["csv", "excel", "spreadsheet", "bulk"], popular: 3 },
+  "product/bulk-link-creation": { category: "files", kind: "File", keywords: ["csv", "excel", "spreadsheet", "bulk"], popular: 3 },
   "bulk/csv-upload": { category: "files", kind: "File", keywords: ["csv", "excel", "spreadsheet", "upload", "bulk"] },
   "bulk/sample-file-and-column-guide": { category: "files", kind: "File", keywords: ["csv", "excel", "spreadsheet", "columns", "template"] },
   "bulk/importing-utm-places": { category: "files", kind: "File", keywords: ["csv", "excel", "utm", "spreadsheet"] },
   "organization/exporting-links": { category: "files", kind: "File", keywords: ["export", "spreadsheet", "download"] },
   "bulk/upload-history": { category: "files", kind: "Built In", keywords: ["csv", "upload", "bulk", "history"] },
   // UTM & Analytics Tools
-  "features/utm-tracking": { category: "analytics", kind: "Built In", keywords: ["utm", "analytics", "campaign"], popular: 7 },
+  "product/utm-tracking": { category: "analytics", kind: "Built In", keywords: ["utm", "analytics", "campaign"], popular: 7 },
   "tools/utm-builder": { category: "analytics", kind: "Built In", keywords: ["utm", "campaign", "analytics"] },
   "utm/hide-long-utm-urls": { category: "analytics", kind: "Built In", keywords: ["utm", "campaign", "short link"] },
   // Browser Extension
-  "features/browser-extension": { category: "browser", kind: "Extension", keywords: ["browser extension", "browser", "download"], popular: 5 },
+  "product/browser-extension": { category: "browser", kind: "Extension", keywords: ["browser extension", "browser", "download"], popular: 5 },
   "guides/install-the-browser-extension": { category: "browser", kind: "Extension", keywords: ["browser extension", "browser", "install"] },
   // Developers & API
   "developers/short-links-in-apps": { category: "developers", kind: "Copy & Paste", keywords: ["android", "ios", "apps", "developers"] },

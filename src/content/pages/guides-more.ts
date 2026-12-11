@@ -374,7 +374,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Find Links Without A QR Code Yet?", a: "Filter the Links list by whether a QR code has been made." },
       { q: "Can I Add A Frame To The Code?", a: "The reference site shows a branded frame among the formats, which helps a code stand out on busy material." },
     ],
-    related: ["features/qr-code-generator", "qr-codes/png-vs-svg", "resources/qr-print-checklist", "qr-codes/editable-qr-destinations"],
+    related: ["product/qr-code-generator", "qr-codes/png-vs-svg", "resources/qr-print-checklist", "qr-codes/editable-qr-destinations"],
     status: "verified",
   },
   {
@@ -465,7 +465,7 @@ const pages: PageEntry[] = [
       { q: "Is The Password Step Shown On Phones As Well As Computers?", a: "Yes. Anyone opening the link must enter the password before the redirect resolves, whatever device they use, so test it on a phone before sharing." },
       { q: "Can Colleagues See Which Links Are Protected?", a: "Yes. The Protected status appears in the Links list, including in the Workspace view of the team's links." },
     ],
-    related: ["features/password-protection", "security/how-password-protected-links-work", "guides/set-a-link-expiry-date", "resources/link-security-checklist"],
+    related: ["product/password-protection", "security/how-password-protected-links-work", "guides/set-a-link-expiry-date", "resources/link-security-checklist"],
     status: "verified",
   },
   {
@@ -557,7 +557,7 @@ const pages: PageEntry[] = [
       { q: "Can I Set An Expiry On A Link That Already Exists?", a: "Expiry is documented as part of creating a link, and links can be extended or reactivated later. Exact controls for adding a date afterwards may be labelled differently in the app." },
       { q: "What Do Visitors See After Expiry?", a: "The homepage demo shows an optional expiry notice page for visitors. Treat its exact wording as illustrative." },
     ],
-    related: ["features/link-expiration", "security/expiring-links-for-promotions", "security/extending-and-reactivating-links", "guides/limit-clicks-on-a-link"],
+    related: ["product/link-expiration", "security/expiring-links-for-promotions", "security/extending-and-reactivating-links", "guides/limit-clicks-on-a-link"],
     status: "verified",
   },
   {
@@ -745,7 +745,7 @@ const pages: PageEntry[] = [
       { q: "Do Country Rules Apply To QR Scans?", a: "Yes. The QR code encodes the short link, so its link-level rules apply before anyone reaches the destination." },
       { q: "Is A Country Rule A Security Guarantee?", a: "No. It depends on where a visitor appears to connect from, so treat it as a sensible boundary and pair it with a password when access really matters." },
     ],
-    related: ["security/country-restrictions", "analytics/country-analytics", "features/link-security", "guides/password-protect-a-link"],
+    related: ["security/country-restrictions", "analytics/country-analytics", "product/link-security", "guides/password-protect-a-link"],
     status: "verified",
   },
   {
@@ -841,7 +841,7 @@ const pages: PageEntry[] = [
       { q: "Will PRL.gg Tell Me If A Destination Breaks?", a: "PRL.gg scans links for health and marks them as working, broken or with warnings, so a broken destination is easier to spot." },
       { q: "Can I Change A Colleague's Link?", a: "If your role allows editing, switch to the Workspace view to find it. The change is recorded in the link's History under your name." },
     ],
-    related: ["features/destination-management", "destinations/change-destination-url", "destinations/test-destination", "platform/link-history"],
+    related: ["product/destination-management", "destinations/change-destination-url", "destinations/test-destination", "platform/link-history"],
     status: "verified",
   },
   {
@@ -1026,7 +1026,7 @@ const pages: PageEntry[] = [
       { q: "Can I See Who Uploaded A File?", a: "Yes. Recent uploads shows who uploaded each file and when, which helps teams trace where a set of links came from." },
       { q: "Can I Edit Uploaded Links As A Group Afterwards?", a: "Yes. From the Links list you can edit a whole group of links at once." },
     ],
-    related: ["features/bulk-link-creation", "bulk/sample-file-and-column-guide", "bulk/errors-and-warnings", "bulk/upload-history"],
+    related: ["product/bulk-link-creation", "bulk/sample-file-and-column-guide", "bulk/errors-and-warnings", "bulk/upload-history"],
     status: "verified",
   },
   {
@@ -1115,7 +1115,7 @@ const pages: PageEntry[] = [
       { q: "Should Every Link In A Campaign Share One utm_campaign Value?", a: "Yes. A single value means the campaign reads as one in PRL.gg and in any web analytics tool that receives the tags." },
       { q: "Can I Hide A Finished Campaign Without Losing It?", a: "Yes. Archive it to hide it from everyday views while keeping its data." },
     ],
-    related: ["features/campaign-management", "organization/creating-campaigns", "guides/add-links-to-a-campaign", "analytics/campaign-analytics", "resources/campaign-launch-checklist"],
+    related: ["product/campaign-management", "organization/creating-campaigns", "guides/add-links-to-a-campaign", "analytics/campaign-analytics", "resources/campaign-launch-checklist"],
     status: "verified",
   },
   {
@@ -1305,7 +1305,7 @@ const pages: PageEntry[] = [
       { q: "What Is The Difference Between A Referrer And An Affiliate?", a: "A referrer usually recommends you informally or through a referral scheme. An affiliate promotes you under an agreement. PRL.gg records them with separate tags." },
       { q: "Can I Create The Same Links For A Group Of Partners?", a: "Yes. When creating several links, ticking more than one person makes one set of links per person." },
     ],
-    related: ["features/referral-and-affiliate-tracking", "utm/coupon-and-referral-parameters", "analytics/referrer-affiliate-reporting", "use-cases/affiliate-marketing"],
+    related: ["product/referral-and-affiliate-tracking", "utm/coupon-and-referral-parameters", "analytics/referrer-affiliate-reporting", "use-cases/affiliate-marketing"],
     status: "verified",
   },
   {
@@ -1399,7 +1399,7 @@ const pages: PageEntry[] = [
       { q: "Which Role Suits Someone Who Only Reads Reports?", a: "Viewer is the natural fit for stakeholders who only look at results, though the exact permissions should be confirmed with PRL.gg." },
       { q: "Can I Export A Record Of Who Did What?", a: "Yes. The Logs page includes export, alongside date filters, search and a timeline for each person." },
     ],
-    related: ["features/team-link-management", "security/roles-explained", "platform/team-activity", "security/sessions-and-devices"],
+    related: ["product/team-link-management", "security/roles-explained", "platform/team-activity", "security/sessions-and-devices"],
     status: "needs-client-input",
   },
   {
@@ -1492,7 +1492,7 @@ const pages: PageEntry[] = [
       { q: "Will I Be Told About Busy Links Without Opening Reports?", a: "One daily notification summarises clicks across your links and names the busiest." },
       { q: "Does Analytics Show Sales Or Sign-Ups?", a: "No. PRL.gg measures clicks and visitors. Use the destination's own tools to see what visitors did after arriving." },
     ],
-    related: ["features/link-analytics", "analytics/reading-link-reports", "analytics/click-heatmap", "guides/compare-performance-periods"],
+    related: ["product/link-analytics", "analytics/reading-link-reports", "analytics/click-heatmap", "guides/compare-performance-periods"],
     status: "verified",
   },
   {
@@ -1851,11 +1851,11 @@ const pages: PageEntry[] = [
       { q: "What Should I Do If Installation Fails?", a: "Check whether your browser or organisation restricts extensions, then use the in-app Support page. Include your browser name and version so the request can be answered quickly." },
       { q: "Can My Whole Team Use The Same Download Page?", a: "Yes. The official page is the same for everyone, and the download arrives set up for your PRL.gg server. It is sensible for one person to try it first before the rest of the team installs it." },
     ],
-    related: ["features/browser-extension", "support", "get-started", "whats-new"],
+    related: ["product/browser-extension", "support", "get-started", "whats-new"],
     status: "needs-client-input",
   },
   {
-    slug: "features/browser-extension",
+    slug: "product/browser-extension",
     category: "additional",
     template: "feature",
     title: "Browser Extension",
@@ -1938,11 +1938,11 @@ const pages: PageEntry[] = [
       { q: "Is The Extension Included In My Plan?", a: "PRL.gg does not publish plan names, prices or limits, so ask the sales team how the extension relates to your workspace's plan." },
       { q: "Can I Trial It With Part Of The Team First?", a: "Yes. Nothing requires everyone to install it at once, so one or two people can try it before a wider rollout." },
     ],
-    related: ["guides/install-the-browser-extension", "features", "support", "whats-new"],
+    related: ["guides/install-the-browser-extension", "product", "support", "whats-new"],
     status: "needs-client-input",
   },
   {
-    slug: "features/link-sharing",
+    slug: "product/link-sharing",
     category: "additional",
     template: "feature",
     title: "Link Sharing",
@@ -2029,7 +2029,7 @@ const pages: PageEntry[] = [
     status: "verified",
   },
   {
-    slug: "features/referral-and-affiliate-tracking",
+    slug: "product/referral-and-affiliate-tracking",
     category: "additional",
     template: "feature",
     title: "Referral And Affiliate Tracking",
@@ -2118,7 +2118,7 @@ const pages: PageEntry[] = [
     status: "verified",
   },
   {
-    slug: "features/team-link-management",
+    slug: "product/team-link-management",
     category: "additional",
     template: "feature",
     title: "Team Link Management",
@@ -2926,7 +2926,7 @@ const pages: PageEntry[] = [
       { q: "Where Do I See A Link's Page Clicks Beside Its Total Clicks?", a: "On the Content tab, each link shows its clicks from the page beside its clicks in all." },
       { q: "Can I See Analytics For A Single Icon Or Block?", a: "Yes. View details opens for icons and blocks as well as links, with taps by day, countries, devices and browsers." },
     ],
-    related: ["features/link-analytics", "profiles/social-icons-and-blocks", "analytics/unique-visitors", "platform/profiles"],
+    related: ["product/link-analytics", "profiles/social-icons-and-blocks", "analytics/unique-visitors", "platform/profiles"],
     status: "verified",
   },
   {
@@ -3112,7 +3112,7 @@ const pages: PageEntry[] = [
       { q: "Do Bulk-Created Links Come With QR Codes?", a: "Yes. Bulk upload can generate QR codes alongside links, slugs, campaigns and UTM sets, which suits large print runs." },
       { q: "Can I See Which Links Already Have A QR Code?", a: "Yes. The Links list can be filtered by whether a link's QR code has been made." },
     ],
-    related: ["qr-codes/dynamic-vs-static-qr-codes", "features/qr-code-generator", "qr-codes/editable-qr-destinations", "resources/qr-print-checklist"],
+    related: ["qr-codes/dynamic-vs-static-qr-codes", "product/qr-code-generator", "qr-codes/editable-qr-destinations", "resources/qr-print-checklist"],
     status: "verified",
   },
   {

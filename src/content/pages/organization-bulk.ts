@@ -3,7 +3,7 @@ import type { PageEntry } from "../types";
 const pages: PageEntry[] = [
   // ───────────────────────────── ORGANIZATION ─────────────────────────────
   {
-    slug: "features/campaign-management",
+    slug: "product/campaign-management",
     category: "organization",
     template: "feature",
     title: "Campaign Management",
@@ -78,11 +78,11 @@ const pages: PageEntry[] = [
       { q: "Is A Campaign The Same As utm_campaign?", a: "Not exactly. The campaign groups links inside PRL.gg; utm_campaign is a parameter on the destination URL. When you move links you choose whether to keep, set or remove that label." },
       { q: "Can I See Analytics For A Whole Campaign?", a: "Yes. PRL.gg reports clicks, visitors, sources, referrers, devices, browsers and countries per campaign as well as per link." },
     ],
-    related: ["organization/creating-campaigns", "organization/moving-links-between-campaigns", "features/utm-tracking", "guides/build-a-campaign", "features/link-organization"],
+    related: ["organization/creating-campaigns", "organization/moving-links-between-campaigns", "product/utm-tracking", "guides/build-a-campaign", "product/link-organization"],
     status: "verified",
   },
   {
-    slug: "features/link-organization",
+    slug: "product/link-organization",
     category: "organization",
     template: "feature",
     title: "Link Organization",
@@ -169,7 +169,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Support Tags?", a: "Tags were mentioned in earlier copy, but their current status is unconfirmed, so we recommend organising with campaigns, sources and filters." },
       { q: "Can I Organise Links I Have Already Shared?", a: "Yes. Moving a link into a campaign or editing its details does not change the short link people already have." },
     ],
-    related: ["features/campaign-management", "organization/search-and-filter-links", "organization/mine-vs-workspace", "organization/organizing-by-source", "organization/organizing-hundreds-of-links"],
+    related: ["product/campaign-management", "organization/search-and-filter-links", "organization/mine-vs-workspace", "organization/organizing-by-source", "organization/organizing-hundreds-of-links"],
     status: "verified",
   },
   {
@@ -260,7 +260,7 @@ const pages: PageEntry[] = [
       { q: "Should The Campaign Name Match utm_campaign?", a: "It often helps reporting if they align, but they are separate. PRL.gg lets you keep, set or remove utm_campaign when links move between campaigns." },
       { q: "Can A Campaign Have A Coupon Code?", a: "Yes. Campaigns can carry a default coupon code, which is useful when one code applies across every link in the promotion." },
     ],
-    related: ["features/campaign-management", "organization/naming-campaigns", "organization/default-coupon-codes", "guides/build-a-campaign", "resources/campaign-launch-checklist"],
+    related: ["product/campaign-management", "organization/naming-campaigns", "organization/default-coupon-codes", "guides/build-a-campaign", "resources/campaign-launch-checklist"],
     status: "verified",
   },
   {
@@ -354,7 +354,7 @@ const pages: PageEntry[] = [
       { q: "What If A Link Is Already In Another Campaign?", a: "Moving links between campaigns is its own action, and it asks whether to keep, set or remove the utm_campaign label." },
       { q: "Can I Group Links I Did Not Create?", a: "That depends on your role in the workspace. Roles in PRL.gg decide who can create, edit, disable or view links." },
     ],
-    related: ["features/campaign-management", "organization/moving-links-between-campaigns", "guides/add-links-to-a-campaign", "organization/creating-campaigns"],
+    related: ["product/campaign-management", "organization/moving-links-between-campaigns", "guides/add-links-to-a-campaign", "organization/creating-campaigns"],
     status: "verified",
   },
   {
@@ -450,7 +450,7 @@ const pages: PageEntry[] = [
       { q: "Should I Archive Or Delete An Old Campaign?", a: "Archive if you may want to look at it again. Delete only when you are sure the grouping is no longer needed; the links themselves are kept either way." },
       { q: "Can I Still Read An Archived Campaign's Results?", a: "Archiving is described as hiding the campaign from everyday views rather than removing it, and the links keep their own analytics. Record the totals you need before archiving if they matter for a report." },
     ],
-    related: ["organization/deleting-campaigns", "organization/cleaning-up-old-links", "features/link-expiration", "features/campaign-management"],
+    related: ["organization/deleting-campaigns", "organization/cleaning-up-old-links", "product/link-expiration", "product/campaign-management"],
     status: "verified",
   },
   {
@@ -543,7 +543,7 @@ const pages: PageEntry[] = [
       { q: "Who Can Delete A Campaign?", a: "Permissions in PRL.gg come from roles configured in Roles & access. If you cannot see the delete option, ask an owner or admin in your workspace to check what your role allows." },
       { q: "Do The Links Keep Their Analytics After The Campaign Is Gone?", a: "The links themselves are kept, so their own click history stays with them. What disappears is the campaign grouping and the campaign-level total built from those links." },
     ],
-    related: ["organization/archiving-campaigns", "organization/moving-links-between-campaigns", "features/campaign-management", "organization/cleaning-up-old-links"],
+    related: ["organization/archiving-campaigns", "organization/moving-links-between-campaigns", "product/campaign-management", "organization/cleaning-up-old-links"],
     status: "verified",
   },
   {
@@ -636,7 +636,7 @@ const pages: PageEntry[] = [
       { q: "What If I Am Unsure Which Option To Pick?", a: "Keep is the least disruptive choice, because nothing on the destination changes." },
       { q: "Is A Move Recorded Anywhere?", a: "Yes. Each link's History records who changed what and when, along with the previous values." },
     ],
-    related: ["organization/grouping-links-into-campaigns", "features/campaign-management", "features/utm-tracking", "organization/deleting-campaigns"],
+    related: ["organization/grouping-links-into-campaigns", "product/campaign-management", "product/utm-tracking", "organization/deleting-campaigns"],
     status: "verified",
   },
   {
@@ -731,7 +731,7 @@ const pages: PageEntry[] = [
       { q: "Is A Default Coupon Code Required On Every Campaign?", a: "No. It is optional and only worth setting when one code genuinely applies across the whole campaign." },
       { q: "Which Parameter Carries The Coupon Code?", a: "PRL.gg credits links to coupons using the utm_coupon_code parameter, alongside utm_referral for referrers and utm_affiliate for affiliates." },
     ],
-    related: ["features/referral-and-affiliate-tracking", "features/campaign-management", "organization/creating-campaigns", "guides/credit-a-link-to-an-affiliate"],
+    related: ["product/referral-and-affiliate-tracking", "product/campaign-management", "organization/creating-campaigns", "guides/credit-a-link-to-an-affiliate"],
     status: "verified",
   },
   {
@@ -825,7 +825,7 @@ const pages: PageEntry[] = [
       { q: "Can I Sort By Unique Visitors?", a: "Yes. Unique visitors sit next to Clicks and can be sorted and filtered." },
       { q: "Can I Search By Campaign?", a: "Campaigns have their own view, which lists the links inside them. Starting from the campaign is often quicker than searching when you know which effort a link belongs to." },
     ],
-    related: ["features/link-organization", "organization/mine-vs-workspace", "organization/link-ownership", "organization/organizing-hundreds-of-links"],
+    related: ["product/link-organization", "organization/mine-vs-workspace", "organization/link-ownership", "organization/organizing-hundreds-of-links"],
     status: "verified",
   },
   {
@@ -922,7 +922,7 @@ const pages: PageEntry[] = [
       { q: "Why Do My Daily Figures Look Shifted?", a: "Dashboard days follow the workspace timezone setting, which may differ from your own." },
       { q: "Which View Should I Use When Reporting To My Manager?", a: "Use Workspace for team-wide reporting and Mine for your own contribution, and say which one the figures came from so they are compared fairly." },
     ],
-    related: ["organization/link-ownership", "organization/search-and-filter-links", "features/team-link-management", "organization/team-link-workflows"],
+    related: ["organization/link-ownership", "organization/search-and-filter-links", "product/team-link-management", "organization/team-link-workflows"],
     status: "verified",
   },
   {
@@ -1019,7 +1019,7 @@ const pages: PageEntry[] = [
       { q: "Can Adding A Place To A Group Create New Links?", a: "Yes. Adding places to a group gives the group new channel links alongside the existing ones, so a late addition to the plan does not need a separate creation step." },
       { q: "Who Can Make Group Edits?", a: "That depends on your role. Roles in PRL.gg decide who can create, edit, disable or view links." },
     ],
-    related: ["features/link-organization", "organization/search-and-filter-links", "features/bulk-link-creation", "organization/organizing-by-source"],
+    related: ["product/link-organization", "organization/search-and-filter-links", "product/bulk-link-creation", "organization/organizing-by-source"],
     status: "verified",
   },
   {
@@ -1110,7 +1110,7 @@ const pages: PageEntry[] = [
       { q: "What Happens If A Link's Clicks Come From The Wrong Channel?", a: "PRL.gg raises an issue on the Issues page and in the Links list, with options to create a matching link or mark it as expected." },
       { q: "Should A Source Be Part Of The Campaign Name?", a: "No. Keep the campaign for the effort and the source for the channel, so the campaign total covers every place at once." },
     ],
-    related: ["bulk/importing-utm-places", "guides/create-links-for-several-sources", "features/utm-tracking", "guides/fix-a-source-mismatch", "features/link-organization"],
+    related: ["bulk/importing-utm-places", "guides/create-links-for-several-sources", "product/utm-tracking", "guides/fix-a-source-mismatch", "product/link-organization"],
     status: "verified",
   },
   {
@@ -1203,7 +1203,7 @@ const pages: PageEntry[] = [
       { q: "Can I Report On One Client At A Time?", a: "Yes, if each client's links are in their own campaigns, since analytics are available per campaign." },
       { q: "Can I See Which Account Manager Made Each Client Link?", a: "Yes. Each link shows who created and last edited it, and the Links list can be filtered by person." },
     ],
-    related: ["organization/naming-campaigns", "features/team-link-management", "organization/running-multiple-campaigns", "features/campaign-management"],
+    related: ["organization/naming-campaigns", "product/team-link-management", "organization/running-multiple-campaigns", "product/campaign-management"],
     status: "needs-client-input",
   },
   {
@@ -1390,7 +1390,7 @@ const pages: PageEntry[] = [
       { q: "Does Ownership Change When Someone Edits My Link?", a: "The creator stays recorded as the creator. The edited-by detail shows the most recent editor, and the History lists every change in order." },
       { q: "Can Owners See Where People Are Signed In?", a: "Yes. Owners and admins can see the devices a person is signed in on and sign them out, which helps when someone leaves the team." },
     ],
-    related: ["organization/team-link-workflows", "organization/mine-vs-workspace", "features/team-link-management", "resources/link-hygiene-for-teams"],
+    related: ["organization/team-link-workflows", "organization/mine-vs-workspace", "product/team-link-management", "resources/link-hygiene-for-teams"],
     status: "verified",
   },
   {
@@ -1484,7 +1484,7 @@ const pages: PageEntry[] = [
       { q: "Can I Limit How Long A New Link Will Work?", a: "Yes. Set an expiry date and time when creating it, or a click limit that disables the link after a set number of clicks, including one-time links." },
       { q: "How Often Should We Clean Up?", a: "There is no required schedule. A quarterly review keeps the task small for most teams, with a quick check after each major campaign ends." },
     ],
-    related: ["organization/archiving-campaigns", "features/link-expiration", "guides/disable-a-link", "resources/link-rot"],
+    related: ["organization/archiving-campaigns", "product/link-expiration", "guides/disable-a-link", "resources/link-rot"],
     status: "verified",
   },
   {
@@ -1581,7 +1581,7 @@ const pages: PageEntry[] = [
       { q: "Do Tags Help At This Scale?", a: "Tag availability is unconfirmed, so this structure relies on campaigns, sources and slugs instead." },
       { q: "Where Should We Start With An Untidy Workspace?", a: "Start with links that are still receiving clicks. Group them into campaigns and check their sources, then deal with older links during a later clean-up." },
     ],
-    related: ["features/link-organization", "organization/naming-campaigns", "resources/link-management-checklist", "features/bulk-link-creation", "organization/organizing-by-source"],
+    related: ["product/link-organization", "organization/naming-campaigns", "resources/link-management-checklist", "product/bulk-link-creation", "organization/organizing-by-source"],
     status: "verified",
   },
   {
@@ -1679,7 +1679,7 @@ const pages: PageEntry[] = [
       { q: "How Do We Hand Over Links When Someone Leaves?", a: "Filter the Links list by that person and reassign responsibility within the team. Owners and admins can also sign people out of their devices." },
       { q: "Can Temporary Passwords Be Used When Inviting People?", a: "Yes. Someone given a temporary password must choose their own at first sign-in, so the person who set it up does not keep knowing it." },
     ],
-    related: ["features/team-link-management", "organization/link-ownership", "guides/invite-your-team", "resources/link-hygiene-for-teams"],
+    related: ["product/team-link-management", "organization/link-ownership", "guides/invite-your-team", "resources/link-hygiene-for-teams"],
     status: "verified",
   },
   {
@@ -1773,7 +1773,7 @@ const pages: PageEntry[] = [
       { q: "Will Re-Uploading The File Duplicate My Links?", a: "Slugs must be unique, so rows that reuse an existing slug are likely to be reported in the upload results. Change slugs before re-uploading." },
       { q: "Is The Export A Backup Of My Analytics?", a: "No. It is a file of links in Bulk Upload format, not a record of clicks." },
     ],
-    related: ["features/bulk-link-creation", "bulk/sample-file-and-column-guide", "bulk/upload-history", "organization/cleaning-up-old-links"],
+    related: ["product/bulk-link-creation", "bulk/sample-file-and-column-guide", "bulk/upload-history", "organization/cleaning-up-old-links"],
     status: "needs-client-input",
   },
   {
@@ -1866,12 +1866,12 @@ const pages: PageEntry[] = [
       { q: "Should Parallel Campaigns Share A Landing Page?", a: "They can. Give each campaign its own slugs pointing at the shared page, and the clicks stay separated by campaign without building extra pages." },
       { q: "How Do I Spot A Link Shared In The Wrong Place?", a: "Watch the Issues page. PRL.gg raises an issue when clicks mostly come from a different site than the link's source, which is often the first sign of a mix-up." },
     ],
-    related: ["organization/naming-campaigns", "features/campaign-management", "organization/moving-links-between-campaigns", "resources/campaign-launch-checklist"],
+    related: ["organization/naming-campaigns", "product/campaign-management", "organization/moving-links-between-campaigns", "resources/campaign-launch-checklist"],
     status: "verified",
   },
   // ───────────────────────────── BULK ─────────────────────────────
   {
-    slug: "features/bulk-link-creation",
+    slug: "product/bulk-link-creation",
     category: "bulk",
     template: "feature",
     title: "Bulk Link Creation",
@@ -2043,7 +2043,7 @@ const pages: PageEntry[] = [
       { q: "Is There A Row Limit?", a: "No row or file-size limit is published. Ask the PRL.gg team before a very large upload." },
       { q: "Can I Run A Small Test Upload First?", a: "Yes, and it is a sensible habit. Upload a few rows, check the results and the links they made, then upload the rest of the file once you are confident in its shape." },
     ],
-    related: ["features/bulk-link-creation", "bulk/preparing-your-spreadsheet", "bulk/errors-and-warnings", "guides/bulk-upload-links"],
+    related: ["product/bulk-link-creation", "bulk/preparing-your-spreadsheet", "bulk/errors-and-warnings", "guides/bulk-upload-links"],
     status: "verified",
   },
   {
@@ -2229,7 +2229,7 @@ const pages: PageEntry[] = [
       { q: "Are The Sample's Example Rows Uploaded If I Leave Them In?", a: "Treat them as illustrations and delete them before uploading, so you only create the links you intend to create." },
       { q: "Which Is Better, The Excel Or The CSV Sample?", a: "Neither is better. Choose the format your team edits most comfortably; both are accepted by bulk upload." },
     ],
-    related: ["bulk/preparing-your-spreadsheet", "organization/exporting-links", "features/bulk-link-creation", "bulk/csv-upload"],
+    related: ["bulk/preparing-your-spreadsheet", "organization/exporting-links", "product/bulk-link-creation", "bulk/csv-upload"],
     status: "needs-client-input",
   },
   {
@@ -2320,7 +2320,7 @@ const pages: PageEntry[] = [
       { q: "How Long Should A Slug Be?", a: "Short enough to read aloud or type from a poster, long enough to be distinctive. A couple of words joined by a hyphen is usually enough." },
       { q: "Do Slugs Affect How Links Appear To The People Who Receive Them?", a: "Yes. A readable slug on PRL.gg lets people recognise what a link is about before they tap it, which is the point of branded short links." },
     ],
-    related: ["features/custom-slugs", "bulk/preparing-your-spreadsheet", "bulk/bulk-for-large-campaigns", "organization/organizing-hundreds-of-links"],
+    related: ["product/custom-slugs", "bulk/preparing-your-spreadsheet", "bulk/bulk-for-large-campaigns", "organization/organizing-hundreds-of-links"],
     status: "verified",
   },
   {
@@ -2414,7 +2414,7 @@ const pages: PageEntry[] = [
       { q: "Can I Edit UTM Values After The Upload?", a: "Yes. Bulk-created links are ordinary links, so their UTM values can be edited individually or as a group from the Links list." },
       { q: "Should Every Row Have Every UTM Parameter?", a: "Not necessarily. Source, medium and campaign are the usual core; term and content are useful when you need finer detail, such as distinguishing placements." },
     ],
-    related: ["features/utm-tracking", "bulk/importing-utm-places", "bulk/errors-and-warnings", "resources/utm-naming-template"],
+    related: ["product/utm-tracking", "bulk/importing-utm-places", "bulk/errors-and-warnings", "resources/utm-naming-template"],
     status: "verified",
   },
   {
@@ -2508,7 +2508,7 @@ const pages: PageEntry[] = [
       { q: "Can I Download All The Codes As One Archive?", a: "A combined download of all QR codes from an upload is not documented. Codes are available per link." },
       { q: "Do Scans And Clicks Report Separately?", a: "QR scans show up in analytics as a source like any other, so you can compare printed and digital channels for the same campaign." },
     ],
-    related: ["features/qr-code-generator", "resources/qr-print-checklist", "bulk/bulk-for-product-catalogs", "guides/download-a-qr-code"],
+    related: ["product/qr-code-generator", "resources/qr-print-checklist", "bulk/bulk-for-product-catalogs", "guides/download-a-qr-code"],
     status: "verified",
   },
   {
@@ -2598,7 +2598,7 @@ const pages: PageEntry[] = [
       { q: "Can I Leave The Campaign Blank For Some Rows?", a: "Links can exist without a campaign and show as \"No campaign\". Check the column guide for how a blank campaign value is treated in the file." },
       { q: "Can A Campaign From The File Also Get A Default Coupon Code?", a: "Campaigns can carry a default coupon code. If the code is not set through the upload, you can add it to the campaign afterwards." },
     ],
-    related: ["features/campaign-management", "organization/naming-campaigns", "organization/moving-links-between-campaigns", "bulk/bulk-for-large-campaigns"],
+    related: ["product/campaign-management", "organization/naming-campaigns", "organization/moving-links-between-campaigns", "bulk/bulk-for-large-campaigns"],
     status: "verified",
   },
   {
@@ -2787,7 +2787,7 @@ const pages: PageEntry[] = [
       { q: "Can I Jump From An Upload To The Links It Created?", a: "Yes. Opening an upload lets you jump straight to the links it made, which is the quickest way to review them in the Links list." },
       { q: "Does The History Show Uploads By My Teammates?", a: "Recent uploads records who uploaded each file, so uploads from across the team are attributable. What each person can see depends on their role." },
     ],
-    related: ["bulk/errors-and-warnings", "features/bulk-link-creation", "organization/link-ownership", "bulk/csv-upload"],
+    related: ["bulk/errors-and-warnings", "product/bulk-link-creation", "organization/link-ownership", "bulk/csv-upload"],
     status: "verified",
   },
   {
@@ -2886,7 +2886,7 @@ const pages: PageEntry[] = [
       { q: "Which Method Is Quicker To Learn?", a: "The create flow, because it guides you step by step. Bulk upload pays off once you have a list long enough that typing each link would take longer than preparing a file." },
       { q: "Can I Add Protection Settings In Bulk?", a: "The create flow includes a Security step. For what a bulk file can set, check the in-app column guide; you can also edit protection on links after upload." },
     ],
-    related: ["guides/create-links-for-several-sources", "features/bulk-link-creation", "bulk/csv-upload", "organization/organizing-by-source"],
+    related: ["guides/create-links-for-several-sources", "product/bulk-link-creation", "bulk/csv-upload", "organization/organizing-by-source"],
     status: "verified",
   },
   {
@@ -2980,7 +2980,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Keep Partners' Links Distinct From Our Own Channels?", a: "Give each partner placement its own slug and source. Each link reports separately, so partner traffic and owned-channel traffic can be compared within the same campaign." },
       { q: "Can Links End Automatically When The Campaign Does?", a: "Yes. Links can carry an expiry date that disables them once it passes, and they can be extended or reactivated later without reissuing them." },
     ],
-    related: ["features/campaign-management", "bulk/bulk-campaign-organization", "bulk/bulk-slugs", "resources/campaign-launch-checklist"],
+    related: ["product/campaign-management", "bulk/bulk-campaign-organization", "bulk/bulk-slugs", "resources/campaign-launch-checklist"],
     status: "verified",
   },
   {
@@ -3075,7 +3075,7 @@ const pages: PageEntry[] = [
       { q: "Can I Give One Product Several Links?", a: "Yes. Many slugs can point at the same product page, for example one for packaging and one for social posts, and each reports separately." },
       { q: "How Do I Add New Products Later?", a: "Create their links individually or with a smaller follow-up upload, using the same slug pattern as the original file." },
     ],
-    related: ["bulk/bulk-qr-codes", "features/destination-management", "bulk/preparing-your-spreadsheet", "bulk/bulk-slugs"],
+    related: ["bulk/bulk-qr-codes", "product/destination-management", "bulk/preparing-your-spreadsheet", "bulk/bulk-slugs"],
     status: "verified",
   },
   {
@@ -3166,7 +3166,7 @@ const pages: PageEntry[] = [
       { q: "Can I See Each Affiliate's Links In One Place?", a: "Yes. The Affiliates tab in the UTM library shows each person's links and clicks, and the Links list has a Credited to column." },
       { q: "What If An Affiliate Shares Their Link Somewhere Unexpected?", a: "If clicks mostly come from a different site than the link's source, PRL.gg raises an issue, which you can resolve by creating a matching link or marking it as expected." },
     ],
-    related: ["features/referral-and-affiliate-tracking", "guides/credit-a-link-to-an-affiliate", "organization/default-coupon-codes", "bulk/importing-utm-places"],
+    related: ["product/referral-and-affiliate-tracking", "guides/credit-a-link-to-an-affiliate", "organization/default-coupon-codes", "bulk/importing-utm-places"],
     status: "verified",
   },
   {
@@ -3260,7 +3260,7 @@ const pages: PageEntry[] = [
       { q: "Why Import Places Before A Bulk Link Upload?", a: "So every source in the link file already exists in the library with its usual medium. That keeps tags consistent and makes source-mismatch warnings meaningful." },
       { q: "Can I Add Places One At A Time Instead?", a: "Yes. Places can be edited in a table, and when creating several links you can add custom places one by one or in bulk." },
     ],
-    related: ["organization/organizing-by-source", "bulk/bulk-utm-tagging", "features/utm-tracking", "bulk/bulk-for-affiliate-programs"],
+    related: ["organization/organizing-by-source", "bulk/bulk-utm-tagging", "product/utm-tracking", "bulk/bulk-for-affiliate-programs"],
     status: "verified",
   },
 ];

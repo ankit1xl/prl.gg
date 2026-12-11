@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   // Old URLs → spec URLs (permanent).
   async redirects() {
     return [
+      // The feature pages now live under /product.
+      { source: "/features", destination: "/product", permanent: true },
+      { source: "/features/:path*", destination: "/product/:path*", permanent: true },
       { source: "/legal/privacy-policy", destination: "/legal/privacy", permanent: true },
       { source: "/legal/terms-of-service", destination: "/legal/terms", permanent: true },
       { source: "/legal/cookie-policy", destination: "/legal/cookies", permanent: true },

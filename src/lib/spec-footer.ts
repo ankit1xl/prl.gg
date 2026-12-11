@@ -14,7 +14,7 @@ const sub = (name: string, label: string) => ({ label, href: `/ecosystem/${name}
 
 export const specFooter: SpecFooterSection[] = [
   {
-    title: "1. Main Website Pages",
+    title: "Main Website Pages",
     columns: [
       {
         heading: "About Us",
@@ -150,28 +150,28 @@ export const specFooter: SpecFooterSection[] = [
     title: "2-5. Ecosystem Subdomains",
     columns: [
       {
-        heading: "2. Customer Ecosystem",
+        heading: "Customer Ecosystem",
         items: [
           sub("account", "Account"), sub("portal", "Portal"), sub("support", "Support"), sub("community", "Community"),
           sub("academy", "Academy"), sub("billing", "Billing"), sub("onboarding", "Onboarding"), sub("feedback", "Feedback"),
         ],
       },
       {
-        heading: "3. Business Ecosystem",
+        heading: "Business Ecosystem",
         items: [
           sub("partners", "Partners"), sub("vendors", "Vendors"), sub("affiliates", "Affiliates"),
           sub("resellers", "Resellers"), sub("marketplace", "Marketplace"), sub("procurement", "Procurement"),
         ],
       },
       {
-        heading: "4. Technology Ecosystem",
+        heading: "Technology Ecosystem",
         items: [
           sub("developers", "Developers"), sub("docs", "Docs"), sub("api", "API"), sub("status", "Status"),
           sub("integrations", "Integrations"), sub("sandbox", "Sandbox"), sub("labs", "Labs"), sub("changelog", "Changelog"),
         ],
       },
       {
-        heading: "5. Corporate & Governance",
+        heading: "Corporate & Governance",
         items: [
           sub("careers", "Careers"), sub("trust", "Trust"), sub("media", "Media"),
           sub("investors", "Investors"), sub("sustainability", "Sustainability"),
@@ -180,7 +180,7 @@ export const specFooter: SpecFooterSection[] = [
     ],
   },
   {
-    title: "7. Promotional Campaigns",
+    title: "Promotional Campaigns",
     columns: [
       {
         heading: "Live Deals",

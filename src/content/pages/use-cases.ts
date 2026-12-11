@@ -81,7 +81,7 @@ const pages: PageEntry[] = [
       { q: "What Happens If Someone Tags A Link With The Wrong Source?", a: "The source check warns before saving when the chosen source does not match the URL, and the Issues page flags links whose clicks mostly come from a different site." },
       { q: "Does PRL.gg Replace My Web Analytics Tool?", a: "It reports on the click itself. UTM tags travel to the destination, so your existing site analytics can attribute the visit as well." },
     ],
-    related: ["features/utm-tracking", "features/campaign-management", "utm/multi-channel-campaign-tracking", "guides/create-links-for-several-sources", "platform/issues"],
+    related: ["product/utm-tracking", "product/campaign-management", "utm/multi-channel-campaign-tracking", "guides/create-links-for-several-sources", "platform/issues"],
     status: "verified",
   },
   {
@@ -159,7 +159,7 @@ const pages: PageEntry[] = [
       { q: "How Do We Know Who Changed A Link?", a: "Each link's History records the person, the time and the previous value of every change." },
       { q: "Can We See Which Shared Links Are Still Being Used?", a: "Yes. The Links list shows clicks and unique visitors per link, and its at-a-glance row highlights links with no clicks yet and links ending soon over 7, 30 or 90 days." },
     ],
-    related: ["features/destination-management", "features/team-link-management", "url-shortening/branded-short-links", "platform/link-history", "slugs/slug-naming-conventions"],
+    related: ["product/destination-management", "product/team-link-management", "url-shortening/branded-short-links", "platform/link-history", "slugs/slug-naming-conventions"],
     status: "verified",
   },
   {
@@ -237,7 +237,7 @@ const pages: PageEntry[] = [
       { q: "How Do We Report A Client's Results?", a: "Open the client's campaign to read clicks, unique visitors, sources and countries for the period you choose, then drill into individual links where needed." },
       { q: "What Happens To Links When A Client Engagement Ends?", a: "You can archive the campaign to hide it. If a campaign is deleted, its links remain and become 'No campaign'." },
     ],
-    related: ["features/campaign-management", "use-cases/client-campaign-reporting", "utm/utm-library", "features/bulk-link-creation", "guides/invite-your-team"],
+    related: ["product/campaign-management", "use-cases/client-campaign-reporting", "utm/utm-library", "product/bulk-link-creation", "guides/invite-your-team"],
     status: "needs-client-input",
   },
   {
@@ -399,7 +399,7 @@ const pages: PageEntry[] = [
       { q: "Which QR Format Suits A Website?", a: "SVG scales without loss, which makes it a good fit for responsive pages and high-resolution screens." },
       { q: "How Do I Ask About API Access?", a: "Use the register interest page or book a call at https://prl.gg/book-a-call/ to describe what you would build." },
     ],
-    related: ["developers/api-roadmap", "developers/avoid-hardcoded-urls", "developers/link-creation-at-scale-today", "developers/register-api-interest", "features/bulk-link-creation"],
+    related: ["developers/api-roadmap", "developers/avoid-hardcoded-urls", "developers/link-creation-at-scale-today", "developers/register-api-interest", "product/bulk-link-creation"],
     status: "needs-client-input",
   },
   {
@@ -478,7 +478,7 @@ const pages: PageEntry[] = [
       { q: "Can I Colour The QR Code To Match My Shop?", a: "Yes. QR colours can be set, and the designs PRL.gg offers are scan-tested first. A branded frame is also available alongside PNG and SVG downloads." },
       { q: "Will Scans From A Printed Card Show Up Separately?", a: "QR scans appear in analytics like any other source. For example, a café could give its window poster and its table cards separate links to compare the two." },
     ],
-    related: ["features/qr-code-generator", "guides/create-your-first-short-link", "features/link-expiration", "platform/notifications", "features/link-sharing"],
+    related: ["product/qr-code-generator", "guides/create-your-first-short-link", "product/link-expiration", "platform/notifications", "product/link-sharing"],
     status: "verified",
   },
   {
@@ -642,7 +642,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Compare Two Buttons In The Same Email?", a: "Give each its own slug, or the same campaign with a different utm_content value, and compare their clicks and unique visitors." },
       { q: "Will Image Proxies Inflate My Click Counts?", a: "PRL.gg counts a link opened once as one click, and browser prefetching or restored tabs do not add extra clicks." },
     ],
-    related: ["features/utm-tracking", "guides/add-utm-parameters", "destinations/fix-a-wrong-link", "analytics/click-timeline", "use-cases/newsletter-publishers"],
+    related: ["product/utm-tracking", "guides/add-utm-parameters", "destinations/fix-a-wrong-link", "analytics/click-timeline", "use-cases/newsletter-publishers"],
     status: "verified",
   },
   {
@@ -722,7 +722,7 @@ const pages: PageEntry[] = [
       { q: "Can I Track A Link In A WhatsApp Status Separately?", a: "Yes. Give the status its own slug pointing to the same page and compare it with the links used in chats and groups." },
       { q: "What Happens To Forwarded Links After A Promotion?", a: "You can edit the destination so they lead somewhere current, or set an expiry date so they are disabled automatically." },
     ],
-    related: ["features/link-sharing", "url-shortening/sharing-links-across-channels", "slugs/channel-specific-slugs", "utm/source-check", "use-cases/sms-marketing"],
+    related: ["product/link-sharing", "url-shortening/sharing-links-across-channels", "slugs/channel-specific-slugs", "utm/source-check", "use-cases/sms-marketing"],
     status: "verified",
   },
   {
@@ -802,7 +802,7 @@ const pages: PageEntry[] = [
       { q: "What If The Offer Page Changes After Sending?", a: "Edit the link's destination. Messages already delivered will lead to the new page." },
       { q: "Should Each Send Get Its Own Link?", a: "It helps. Giving each send, or each audience segment, its own slug pointing to the same page lets you compare them directly rather than reading one combined total." },
     ],
-    related: ["url-shortening/memorable-links", "features/url-shortening", "analytics/click-timeline", "guides/set-a-link-expiry-date", "use-cases/whatsapp-marketing"],
+    related: ["url-shortening/memorable-links", "product/url-shortening", "analytics/click-timeline", "guides/set-a-link-expiry-date", "use-cases/whatsapp-marketing"],
     status: "verified",
   },
   {
@@ -882,7 +882,7 @@ const pages: PageEntry[] = [
       { q: "Can A Campaign Carry A Discount Code?", a: "Yes. Campaigns can have a default coupon code, and individual links can carry their own coupon value." },
       { q: "Does PRL.gg Report Sales By Influencer?", a: "PRL.gg reports clicks and visitors per credited link. Sales and conversions are measured on your own site or shop using the UTM tags the links carry." },
     ],
-    related: ["features/referral-and-affiliate-tracking", "guides/credit-a-link-to-an-affiliate", "analytics/referrer-affiliate-reporting", "utm/coupon-and-referral-parameters", "use-cases/affiliate-marketing"],
+    related: ["product/referral-and-affiliate-tracking", "guides/credit-a-link-to-an-affiliate", "analytics/referrer-affiliate-reporting", "utm/coupon-and-referral-parameters", "use-cases/affiliate-marketing"],
     status: "verified",
   },
   {
@@ -964,7 +964,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Spot Inactive Affiliates?", a: "The Links list highlights links with no clicks yet, and the Affiliates tab shows each person's clicks." },
       { q: "Can I Export Affiliate Links To Send To Partners?", a: "Yes. Once you have more than 50 links, they can be downloaded from the Links list as a ready Bulk Upload file." },
     ],
-    related: ["features/referral-and-affiliate-tracking", "bulk/bulk-for-affiliate-programs", "analytics/referrer-affiliate-reporting", "guides/credit-a-link-to-an-affiliate", "use-cases/referral-programs"],
+    related: ["product/referral-and-affiliate-tracking", "bulk/bulk-for-affiliate-programs", "analytics/referrer-affiliate-reporting", "guides/credit-a-link-to-an-affiliate", "use-cases/referral-programs"],
     status: "verified",
   },
   {
@@ -1044,7 +1044,7 @@ const pages: PageEntry[] = [
       { q: "Can A Referral Link Be Limited To One Use?", a: "Yes, if your scheme needs it. A click limit can disable a link after a set number of clicks, including one-time links." },
       { q: "What If A Referrer Leaves The Scheme?", a: "Switch their link off instantly, or point it at a general page so anyone holding an old message still lands somewhere useful." },
     ],
-    related: ["features/referral-and-affiliate-tracking", "utm/coupon-and-referral-parameters", "analytics/referrer-affiliate-reporting", "guides/bulk-upload-links", "use-cases/affiliate-marketing"],
+    related: ["product/referral-and-affiliate-tracking", "utm/coupon-and-referral-parameters", "analytics/referrer-affiliate-reporting", "guides/bulk-upload-links", "use-cases/affiliate-marketing"],
     status: "verified",
   },
   {
@@ -1125,7 +1125,7 @@ const pages: PageEntry[] = [
       { q: "Can I See The Promotion As A Whole?", a: "Yes. The campaign reads all its links as one number, while each link keeps its own breakdown." },
       { q: "Can Printed Inserts Point To The Promotion?", a: "Yes. Every short link comes with a download-ready QR code in PNG, SVG or a branded frame, and QR scans report as their own source." },
     ],
-    related: ["features/campaign-management", "features/link-expiration", "destinations/seasonal-destination-swaps", "industries/ecommerce", "use-cases/product-launches"],
+    related: ["product/campaign-management", "product/link-expiration", "destinations/seasonal-destination-swaps", "industries/ecommerce", "use-cases/product-launches"],
     status: "verified",
   },
   {
@@ -1204,7 +1204,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Measure A Poster Against A Flyer?", a: "Give each its own short link and QR code pointing to the same page, then compare their clicks and unique visitors." },
       { q: "Should I Print The Short Link As Well As The QR Code?", a: "It is good practice. Some people prefer typing a short, readable address, and it gives the code context." },
     ],
-    related: ["features/qr-code-generator", "analytics/qr-scan-tracking", "qr-codes/branded-qr-frames", "guides/download-a-qr-code", "use-cases/qr-enabled-brochures"],
+    related: ["product/qr-code-generator", "analytics/qr-scan-tracking", "qr-codes/branded-qr-frames", "guides/download-a-qr-code", "use-cases/qr-enabled-brochures"],
     status: "verified",
   },
   {
@@ -1286,7 +1286,7 @@ const pages: PageEntry[] = [
       { q: "Can I Reuse The Event QR Code Next Year?", a: "Yes. Point the same short link at next year's page and existing printed material leads there." },
       { q: "Do Protected Links Still Record Clicks?", a: "Yes. Password-protected links still record analytics, so invite-only sessions can be measured alongside public ones." },
     ],
-    related: ["profiles/event-profile-pages", "features/link-expiration", "guides/limit-clicks-on-a-link", "features/password-protection", "use-cases/webinars-and-online-events"],
+    related: ["profiles/event-profile-pages", "product/link-expiration", "guides/limit-clicks-on-a-link", "product/password-protection", "use-cases/webinars-and-online-events"],
     status: "verified",
   },
   {
@@ -1365,7 +1365,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Make Dozens Of Codes At Once?", a: "Use bulk upload with one row per section. PRL.gg creates the short links and QR codes in one pass." },
       { q: "Can The QR Code Match Our Colours?", a: "Yes. QR colours can be set, and the offered designs are scan-tested before you download them." },
     ],
-    related: ["features/qr-code-generator", "qr-codes/qr-code-colours", "qr-codes/qr-scan-testing", "industries/real-estate", "use-cases/print-marketing"],
+    related: ["product/qr-code-generator", "qr-codes/qr-code-colours", "qr-codes/qr-scan-testing", "industries/real-estate", "use-cases/print-marketing"],
     status: "verified",
   },
   {
@@ -1528,7 +1528,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Know If A Landing Page Breaks?", a: "PRL.gg scans links for health and flags broken links, so check link health regularly during a campaign." },
       { q: "Can I Gate A Lead Magnet Behind A Password?", a: "Yes, if it suits the offer. A password can be added to any link and visitors enter it before the redirect resolves." },
     ],
-    related: ["features/utm-tracking", "destinations/test-destination", "platform/link-health", "guides/add-utm-parameters", "use-cases/sales-teams"],
+    related: ["product/utm-tracking", "destinations/test-destination", "platform/link-health", "guides/add-utm-parameters", "use-cases/sales-teams"],
     status: "verified",
   },
   {
@@ -1610,7 +1610,7 @@ const pages: PageEntry[] = [
       { q: "Can I Schedule A Link To Go Live At A Set Time?", a: "Scheduling of a start time is not documented. Expiry dates are, so plan to share or switch destinations at launch time." },
       { q: "What If A Bulk Row Has The Wrong Source?", a: "Rows whose source does not match their URL are created as warnings, and Download Errors & Warnings lists them so you can review each one." },
     ],
-    related: ["features/bulk-link-creation", "bulk/bulk-for-large-campaigns", "analytics/real-time-click-counts", "guides/build-a-campaign", "use-cases/product-promotions"],
+    related: ["product/bulk-link-creation", "bulk/bulk-for-large-campaigns", "analytics/real-time-click-counts", "guides/build-a-campaign", "use-cases/product-promotions"],
     status: "verified",
   },
   {
@@ -1687,7 +1687,7 @@ const pages: PageEntry[] = [
       { q: "Can I Put A Short Link In My Profile?", a: "Yes. Any PRL.gg link can be used anywhere LinkedIn accepts a link, including profile and featured sections." },
       { q: "Should I Use My Name In The Slug?", a: "It can help in personal outreach. A slug that includes your name or company tells the recipient who the link is from before they open it." },
     ],
-    related: ["url-shortening/branded-short-links", "features/link-sharing", "platform/notifications", "use-cases/sales-teams", "use-cases/social-media-marketing"],
+    related: ["url-shortening/branded-short-links", "product/link-sharing", "platform/notifications", "use-cases/sales-teams", "use-cases/social-media-marketing"],
     status: "verified",
   },
   {
@@ -1934,7 +1934,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Track Podcast Downloads?", a: "No. PRL.gg measures clicks on its links. Downloads and listens are reported by your podcast host." },
       { q: "Should Guests Get Their Own Links?", a: "It can be a kind gesture and a useful measure. Give a guest a slug for their book or project, and you can tell them afterwards how many listeners followed it." },
     ],
-    related: ["url-shortening/memorable-links", "slugs/how-to-choose-a-good-slug", "features/referral-and-affiliate-tracking", "destinations/evergreen-links", "use-cases/youtube-creators"],
+    related: ["url-shortening/memorable-links", "slugs/how-to-choose-a-good-slug", "product/referral-and-affiliate-tracking", "destinations/evergreen-links", "use-cases/youtube-creators"],
     status: "verified",
   },
   {
@@ -2017,7 +2017,7 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Send My Newsletter?", a: "No. PRL.gg provides the links. Your newsletter platform sends the issue." },
       { q: "Can I Compare This Year's Issues With Last Year's?", a: "Yes. The Overview Performance chart compares any range with the previous span or the same months last year, which helps when discussing rates with returning sponsors." },
     ],
-    related: ["use-cases/email-campaigns", "features/referral-and-affiliate-tracking", "analytics/accurate-click-counting", "analytics/unique-visitors", "features/campaign-management"],
+    related: ["use-cases/email-campaigns", "product/referral-and-affiliate-tracking", "analytics/accurate-click-counting", "analytics/unique-visitors", "product/campaign-management"],
     status: "verified",
   },
   {
@@ -2097,7 +2097,7 @@ const pages: PageEntry[] = [
       { q: "How Do Managers See Each Rep's Activity?", a: "Team activity shows each person's days active, links made and edited and clicks on their links over 7, 30 or 90 days." },
       { q: "Can A Proposal Link Point To An Updated Version?", a: "Yes. If you revise a proposal, change the link's destination and the prospect opens the latest version from the same link." },
     ],
-    related: ["features/password-protection", "features/browser-extension", "platform/team-activity", "guides/password-protect-a-link", "use-cases/linkedin-outreach"],
+    related: ["product/password-protection", "product/browser-extension", "platform/team-activity", "guides/password-protect-a-link", "use-cases/linkedin-outreach"],
     status: "verified",
   },
   {
@@ -2178,7 +2178,7 @@ const pages: PageEntry[] = [
       { q: "How Do We Spot Help Links That No Longer Work?", a: "PRL.gg scans links for health and flags broken links and warnings." },
       { q: "Can We Check Where A Help Link Goes Before Sharing It?", a: "When creating a link, Test destination checks the page and shows its name, which catches a wrong article before it reaches a customer." },
     ],
-    related: ["features/destination-management", "destinations/moved-pages-and-site-changes", "destinations/avoiding-dead-links", "platform/link-health", "guides/change-a-link-destination"],
+    related: ["product/destination-management", "destinations/moved-pages-and-site-changes", "destinations/avoiding-dead-links", "platform/link-health", "guides/change-a-link-destination"],
     status: "verified",
   },
   {
@@ -2267,7 +2267,7 @@ const pages: PageEntry[] = [
       { q: "Can I Restrict An Advert To One Country?", a: "Links can allow or block visitors by country, which may suit roles open only to candidates in specific locations." },
       { q: "How Do I Advertise A Role At A Careers Fair?", a: "Download the QR code for the role's short link and print it on your stand materials. Give the fair its own slug so applicants from the event are counted separately." },
     ],
-    related: ["features/link-expiration", "slugs/channel-specific-slugs", "guides/restrict-a-link-by-country", "analytics/country-analytics", "use-cases/referral-programs"],
+    related: ["product/link-expiration", "slugs/channel-specific-slugs", "guides/restrict-a-link-by-country", "analytics/country-analytics", "use-cases/referral-programs"],
     status: "verified",
   },
   {
@@ -2352,7 +2352,7 @@ const pages: PageEntry[] = [
       { q: "Can We Tell If Staff Opened An Announcement?", a: "You can see clicks and unique visitors on its link, though not which employee clicked." },
       { q: "Can We Switch Off A Link To A Withdrawn Policy?", a: "Yes. Any link can be disabled instantly, or redirected to the replacement policy so staff with old copies still find the current version." },
     ],
-    related: ["features/link-security", "features/password-protection", "destinations/evergreen-links", "features/team-link-management", "guides/password-protect-a-link"],
+    related: ["product/link-security", "product/password-protection", "destinations/evergreen-links", "product/team-link-management", "guides/password-protect-a-link"],
     status: "verified",
   },
   {
@@ -2435,7 +2435,7 @@ const pages: PageEntry[] = [
       { q: "How Do I See Which Promotion Worked?", a: "Use a separate slug per channel to the registration page and compare their clicks and unique visitors." },
       { q: "What If The Meeting Room Address Changes At The Last Minute?", a: "Update the join link's destination. Attendees who click the link in their reminder email reach the new room without needing a fresh invitation." },
     ],
-    related: ["use-cases/event-registration", "destinations/seasonal-destination-swaps", "guides/change-a-link-destination", "features/password-protection", "analytics/click-timeline"],
+    related: ["use-cases/event-registration", "destinations/seasonal-destination-swaps", "guides/change-a-link-destination", "product/password-protection", "analytics/click-timeline"],
     status: "verified",
   },
 ];

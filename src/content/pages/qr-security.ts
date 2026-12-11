@@ -3,7 +3,7 @@ import type { PageEntry } from "../types";
 const pages: PageEntry[] = [
   // ───────────────────────────── QR CODES ─────────────────────────────
   {
-    slug: "features/qr-code-generator",
+    slug: "product/qr-code-generator",
     category: "qr-codes",
     template: "feature",
     title: "QR Code Generator",
@@ -157,7 +157,7 @@ const pages: PageEntry[] = [
       { q: "Can A QR Code Count Its Own Scans?", a: "Not by itself. Counting happens where the code leads. A PRL.gg short link records each visit, so scans show up in your link analytics." },
       { q: "What Does A PRL.gg QR Code Contain?", a: "It contains the short link for that destination, which is why the destination can be changed later without changing the code." },
     ],
-    related: ["qr-codes/dynamic-vs-static-qr-codes", "features/qr-code-generator", "qr-codes/qr-code-best-practices", "qr-codes/editable-qr-destinations"],
+    related: ["qr-codes/dynamic-vs-static-qr-codes", "product/qr-code-generator", "qr-codes/qr-code-best-practices", "qr-codes/editable-qr-destinations"],
     status: "verified",
   },
   {
@@ -233,7 +233,7 @@ const pages: PageEntry[] = [
       { q: "Can I Turn A Static Code Into A Dynamic One?", a: "No. A printed static code always contains the address it was made with. You would need to print a new code that carries a short link." },
       { q: "What Happens To The Code If I Disable The Link?", a: "The code still scans, but the link no longer forwards visitors to the destination. You can switch it back on later." },
     ],
-    related: ["qr-codes/how-qr-codes-work", "qr-codes/editable-qr-destinations", "features/qr-code-generator", "security/disabling-links"],
+    related: ["qr-codes/how-qr-codes-work", "qr-codes/editable-qr-destinations", "product/qr-code-generator", "security/disabling-links"],
     status: "verified",
   },
   {
@@ -315,7 +315,7 @@ const pages: PageEntry[] = [
       { q: "Can I Use SVG In A Slide Deck?", a: "Many presentation tools accept SVG, but not all. If yours does not, a PNG works well at screen sizes." },
       { q: "Do I Need A New File If The Destination Changes?", a: "No. The file encodes the short link, so you update the destination in PRL.gg and keep the same image." },
     ],
-    related: ["features/qr-code-generator", "qr-codes/branded-qr-frames", "qr-codes/qr-code-print-size-and-placement", "qr-codes/qr-code-colours"],
+    related: ["product/qr-code-generator", "qr-codes/branded-qr-frames", "qr-codes/qr-code-print-size-and-placement", "qr-codes/qr-code-colours"],
     status: "verified",
   },
   {
@@ -393,7 +393,7 @@ const pages: PageEntry[] = [
       { q: "What Should The Call To Action Say?", a: "Something short that tells people what they will get, using a verb such as scan, view or book, and that stays accurate if the destination changes." },
       { q: "Can I Use A Frame On Screens As Well As Print?", a: "Yes. The framed download is an image like any other, so it can appear in slides, emails or on a website as well as on printed material. The short link inside still records each scan." },
     ],
-    related: ["features/qr-code-generator", "qr-codes/png-vs-svg", "qr-codes/qr-code-colours", "qr-codes/qr-code-best-practices"],
+    related: ["product/qr-code-generator", "qr-codes/png-vs-svg", "qr-codes/qr-code-colours", "qr-codes/qr-code-best-practices"],
     status: "verified",
   },
   {
@@ -559,7 +559,7 @@ const pages: PageEntry[] = [
       { q: "How Can I Confirm Test Scans Were Recorded?", a: "Open the link's analytics after scanning. QR scans appear there like any other visit to the short link." },
       { q: "Do I Lose Anything By Picking The First Design That Appears?", a: "No. Every design shown has already passed its scan test, so the first one is as readable as the later ones. Choose whichever suits your material and brand best." },
     ],
-    related: ["qr-codes/qr-code-colours", "features/qr-code-generator", "qr-codes/qr-code-print-size-and-placement", "qr-codes/qr-code-best-practices"],
+    related: ["qr-codes/qr-code-colours", "product/qr-code-generator", "qr-codes/qr-code-print-size-and-placement", "qr-codes/qr-code-best-practices"],
     status: "verified",
   },
   {
@@ -639,7 +639,7 @@ const pages: PageEntry[] = [
       { q: "Can I Stop A Printed Code From Working?", a: "Yes. Disable the link, set an expiry date or apply a click limit, depending on what you need." },
       { q: "Is There A Limit To How Often I Can Change The Destination?", a: "PRL.gg does not describe a limit on destination edits. Bear in mind that every change affects all printed copies at once, so it is worth checking the new page before saving." },
     ],
-    related: ["qr-codes/dynamic-vs-static-qr-codes", "features/qr-code-generator", "security/disabling-links", "qr-codes/qr-codes-for-product-packaging"],
+    related: ["qr-codes/dynamic-vs-static-qr-codes", "product/qr-code-generator", "security/disabling-links", "qr-codes/qr-codes-for-product-packaging"],
     status: "verified",
   },
   {
@@ -715,7 +715,7 @@ const pages: PageEntry[] = [
       { q: "Can I Compare Two Editions Of A Brochure?", a: "Yes. Give each edition its own short links and compare them, or group them in separate campaigns." },
       { q: "Can I Create The Brochure Links In One Go?", a: "Yes. If a brochure needs many links, bulk upload can create the short links, slugs, campaigns and QR codes from a CSV or Excel file in one pass." },
     ],
-    related: ["features/qr-code-generator", "qr-codes/png-vs-svg", "qr-codes/editable-qr-destinations", "qr-codes/qr-code-print-size-and-placement"],
+    related: ["product/qr-code-generator", "qr-codes/png-vs-svg", "qr-codes/editable-qr-destinations", "qr-codes/qr-code-print-size-and-placement"],
     status: "verified",
   },
   {
@@ -793,7 +793,7 @@ const pages: PageEntry[] = [
       { q: "What If A Product Line Is Discontinued?", a: "You can point the link at a replacement or support page, or disable it if it should no longer lead anywhere." },
       { q: "Can I Find Every Link That Already Has A QR Code?", a: "Yes. The Links list can be filtered by QR code and shows whether each link's code has been made, which helps when auditing packaging across a range." },
     ],
-    related: ["qr-codes/editable-qr-destinations", "features/qr-code-generator", "qr-codes/branded-qr-frames", "qr-codes/qr-code-print-size-and-placement"],
+    related: ["qr-codes/editable-qr-destinations", "product/qr-code-generator", "qr-codes/branded-qr-frames", "qr-codes/qr-code-print-size-and-placement"],
     status: "verified",
   },
   {
@@ -872,7 +872,7 @@ const pages: PageEntry[] = [
       { q: "Can I Bring An Expired Event Link Back?", a: "Yes. Expired links can be extended or reactivated without creating a new link." },
       { q: "Can I Reuse Signs At Next Year's Event?", a: "If the signs carry short links, you can point those links at next year's pages instead of printing new signs. Analytics stay on the same links, so consider separate links if you want each year reported on its own." },
     ],
-    related: ["features/qr-code-generator", "features/link-expiration", "qr-codes/branded-qr-frames", "security/expiring-registration-links"],
+    related: ["product/qr-code-generator", "product/link-expiration", "qr-codes/branded-qr-frames", "security/expiring-registration-links"],
     status: "verified",
   },
   {
@@ -953,7 +953,7 @@ const pages: PageEntry[] = [
       { q: "Can A Promotional Menu Link Stop Automatically?", a: "Yes. Set an expiry date and PRL.gg disables the link once it passes." },
       { q: "What If The Menu Page Goes Down During Service?", a: "You can point the short link at a backup, such as a downloadable copy of the menu, and every table card follows immediately. Keeping printed menus to hand is still sensible." },
     ],
-    related: ["qr-codes/editable-qr-destinations", "qr-codes/branded-qr-frames", "features/qr-code-generator", "qr-codes/qr-code-best-practices"],
+    related: ["qr-codes/editable-qr-destinations", "qr-codes/branded-qr-frames", "product/qr-code-generator", "qr-codes/qr-code-best-practices"],
     status: "verified",
   },
   {
@@ -1031,7 +1031,7 @@ const pages: PageEntry[] = [
       { q: "Can I See Results For A Whole In-Store Campaign?", a: "Yes. Group the display links in a campaign to read it as one number alongside each link's results." },
       { q: "Do Scans Tell Me About Sales?", a: "No. Analytics show scans of each link, with devices, countries and timing. Connecting those scans to purchases depends on your own store systems." },
     ],
-    related: ["features/qr-code-generator", "security/expiring-links-for-promotions", "qr-codes/qr-code-print-size-and-placement", "qr-codes/branded-qr-frames"],
+    related: ["product/qr-code-generator", "security/expiring-links-for-promotions", "qr-codes/qr-code-print-size-and-placement", "qr-codes/branded-qr-frames"],
     status: "verified",
   },
   {
@@ -1201,12 +1201,12 @@ const pages: PageEntry[] = [
       { q: "Is Scan-Testing Enough On Its Own?", a: "It checks the design. You should still test the printed piece in place, because size, lighting and material matter too." },
       { q: "How Should I Name The Links Behind My Codes?", a: "Use readable slugs that describe the placement or channel, such as a hypothetical spring-window or spring-leaflet. Clear names make the Links list and analytics far easier to read later." },
     ],
-    related: ["qr-codes/qr-code-print-size-and-placement", "qr-codes/dynamic-vs-static-qr-codes", "features/qr-code-generator", "qr-codes/qr-scan-testing", "qr-codes/branded-qr-frames"],
+    related: ["qr-codes/qr-code-print-size-and-placement", "qr-codes/dynamic-vs-static-qr-codes", "product/qr-code-generator", "qr-codes/qr-scan-testing", "qr-codes/branded-qr-frames"],
     status: "verified",
   },
   // ───────────────────────────── SECURITY ─────────────────────────────
   {
-    slug: "features/link-security",
+    slug: "product/link-security",
     category: "security",
     template: "feature",
     title: "Link Security",
@@ -1293,11 +1293,11 @@ const pages: PageEntry[] = [
       { q: "Does PRL.gg Offer Two-Factor Sign-In Or Single Sign-On?", a: "These are not described in PRL.gg's published product information, so we do not claim them here. Ask the team at https://prl.gg/book-a-call/ if you need them." },
       { q: "How Do I See Which Links Are Protected?", a: "Each link shows a status of Active, Expired, Protected or Disabled, so protected links are visible at a glance." },
     ],
-    related: ["features/password-protection", "features/link-expiration", "security/click-limits", "security/country-restrictions", "security/team-permissions"],
+    related: ["product/password-protection", "product/link-expiration", "security/click-limits", "security/country-restrictions", "security/team-permissions"],
     status: "verified",
   },
   {
-    slug: "features/password-protection",
+    slug: "product/password-protection",
     category: "security",
     template: "feature",
     title: "Password Protection",
@@ -1377,11 +1377,11 @@ const pages: PageEntry[] = [
       { q: "What Security Standard Is Used For Passwords?", a: "PRL.gg does not publish details of how link passwords are stored, so we make no specific claim about it here." },
       { q: "Does A Password Stop Someone Who Has The Destination's Direct Address?", a: "No. The password protects the route through the short link. Sensitive destinations should have their own access controls too." },
     ],
-    related: ["security/how-password-protected-links-work", "security/changing-link-passwords", "security/secure-document-sharing", "features/link-security"],
+    related: ["security/how-password-protected-links-work", "security/changing-link-passwords", "security/secure-document-sharing", "product/link-security"],
     status: "verified",
   },
   {
-    slug: "features/link-expiration",
+    slug: "product/link-expiration",
     category: "security",
     template: "feature",
     title: "Link Expiration",
@@ -1463,7 +1463,7 @@ const pages: PageEntry[] = [
       { q: "How Do I See Which Links Are About To Expire?", a: "The Links list includes an 'At a glance' count of links ending soon." },
       { q: "Can I Combine Expiry With A Password?", a: "Yes. Protections can be combined on the same link." },
     ],
-    related: ["security/extending-and-reactivating-links", "security/expiring-links-for-promotions", "security/expiring-registration-links", "security/link-status-explained", "features/link-security"],
+    related: ["security/extending-and-reactivating-links", "security/expiring-links-for-promotions", "security/expiring-registration-links", "security/link-status-explained", "product/link-security"],
     status: "verified",
   },
   {
@@ -1544,7 +1544,7 @@ const pages: PageEntry[] = [
       { q: "Are Attempts With The Wrong Password Limited?", a: "This is not described in PRL.gg's published information, so we do not claim it." },
       { q: "Will I Know If The Link Has Been Opened?", a: "Analytics continue to record visits to protected links, including devices and countries." },
     ],
-    related: ["features/password-protection", "security/changing-link-passwords", "security/secure-document-sharing", "security/link-status-explained"],
+    related: ["product/password-protection", "security/changing-link-passwords", "security/secure-document-sharing", "security/link-status-explained"],
     status: "verified",
   },
   {
@@ -1628,7 +1628,7 @@ const pages: PageEntry[] = [
       { q: "Is Analytics History Kept When The Password Changes?", a: "Yes. Analytics belong to the link, so earlier visits remain." },
       { q: "Should I Change The Password Or Disable The Link?", a: "Change it if some people still need access. Disable the link if nobody should reach the destination." },
     ],
-    related: ["features/password-protection", "security/how-password-protected-links-work", "security/revoking-access", "security/disabling-links"],
+    related: ["product/password-protection", "security/how-password-protected-links-work", "security/revoking-access", "security/disabling-links"],
     status: "verified",
   },
   {
@@ -1715,7 +1715,7 @@ const pages: PageEntry[] = [
       { q: "Can I See Whether The Document Has Been Opened?", a: "Analytics show clicks on the short link, with devices and countries. They do not show what happens inside the document." },
       { q: "Is The Document Itself Protected By The Link Password?", a: "Only the route through the short link. Use your storage service's own sharing controls as well." },
     ],
-    related: ["features/password-protection", "security/one-time-links", "security/sharing-proposals-and-pricing", "security/revoking-access"],
+    related: ["product/password-protection", "security/one-time-links", "security/sharing-proposals-and-pricing", "security/revoking-access"],
     status: "verified",
   },
   {
@@ -1797,7 +1797,7 @@ const pages: PageEntry[] = [
       { q: "Can I Extend A Proposal Link?", a: "Yes. Extend or reactivate it without issuing a new link." },
       { q: "Do Analytics Show Who Individually Opened The Link?", a: "Analytics report clicks, visitors, devices, browsers and countries, not personal identities." },
     ],
-    related: ["security/secure-document-sharing", "features/password-protection", "features/link-expiration", "security/changing-link-passwords"],
+    related: ["security/secure-document-sharing", "product/password-protection", "product/link-expiration", "security/changing-link-passwords"],
     status: "verified",
   },
   {
@@ -1878,7 +1878,7 @@ const pages: PageEntry[] = [
       { q: "Which Timezone Applies To Expiry?", a: "Your workspace timezone setting affects link dates and report periods, so check it when scheduling." },
       { q: "Can I See Results After The Promotion Ends?", a: "Yes. Check in your workspace how expired links appear in reports." },
     ],
-    related: ["features/link-expiration", "security/extending-and-reactivating-links", "qr-codes/qr-codes-for-retail-displays", "security/click-limits"],
+    related: ["product/link-expiration", "security/extending-and-reactivating-links", "qr-codes/qr-codes-for-retail-displays", "security/click-limits"],
     status: "verified",
   },
   {
@@ -1958,7 +1958,7 @@ const pages: PageEntry[] = [
       { q: "Does A Click Limit Equal A Capacity Limit?", a: "Not exactly. It counts clicks on the link, which may differ from completed registrations." },
       { q: "Can I Redirect Late Visitors To A Waiting List?", a: "Yes. Change the link's destination to the waiting-list page instead of letting it expire." },
     ],
-    related: ["features/link-expiration", "security/click-limits", "qr-codes/qr-codes-for-event-signage", "security/extending-and-reactivating-links"],
+    related: ["product/link-expiration", "security/click-limits", "qr-codes/qr-codes-for-event-signage", "security/extending-and-reactivating-links"],
     status: "verified",
   },
   {
@@ -2039,7 +2039,7 @@ const pages: PageEntry[] = [
       { q: "Should I Extend Or Create A New Link?", a: "Extend if it is the same offer or access. Create a new link if it is a new campaign you want to measure separately." },
       { q: "Can I Reactivate A Link That Sits Behind A Printed QR Code?", a: "Yes. The QR code carries the short link, so once the link is reactivated, scanning the printed code reaches the destination again. Consider updating the destination at the same time if the original page has changed." },
     ],
-    related: ["features/link-expiration", "security/link-status-explained", "security/expiring-links-for-promotions", "security/disabling-links"],
+    related: ["product/link-expiration", "security/link-status-explained", "security/expiring-links-for-promotions", "security/disabling-links"],
     status: "verified",
   },
   {
@@ -2118,7 +2118,7 @@ const pages: PageEntry[] = [
       { q: "Can I Allow More Than One Click?", a: "Yes. Click limits can be set to any number that suits you." },
       { q: "Can A One-Time Link Also Have A Password?", a: "Yes. Protections can be combined on the same link." },
     ],
-    related: ["security/click-limits", "security/secure-document-sharing", "features/password-protection", "security/disabling-links"],
+    related: ["security/click-limits", "security/secure-document-sharing", "product/password-protection", "security/disabling-links"],
     status: "verified",
   },
   {
@@ -2197,7 +2197,7 @@ const pages: PageEntry[] = [
       { q: "How Do I Choose A Sensible Limit?", a: "Start from the size of the intended audience and add a margin for people opening the link twice or on a second device. For a safety cap, set the limit well above expected traffic so it only triggers when something unusual happens." },
       { q: "Is A Click Limit The Same As A Sales Cap?", a: "No. It limits clicks on the link, not completed actions on the destination." },
     ],
-    related: ["security/one-time-links", "features/link-expiration", "features/link-security", "security/expiring-registration-links"],
+    related: ["security/one-time-links", "product/link-expiration", "product/link-security", "security/expiring-registration-links"],
     status: "verified",
   },
   {
@@ -2276,7 +2276,7 @@ const pages: PageEntry[] = [
       { q: "Should I Use One Link With Rules Or Several Links?", a: "Use rules to permit or deny access. Use separate links when regions need different destinations." },
       { q: "Can I Combine Country Rules With A Password?", a: "Yes. Protections can be combined on the same link." },
     ],
-    related: ["features/link-security", "security/revoking-access", "security/click-limits", "features/password-protection"],
+    related: ["product/link-security", "security/revoking-access", "security/click-limits", "product/password-protection"],
     status: "verified",
   },
   {
@@ -2441,7 +2441,7 @@ const pages: PageEntry[] = [
       { q: "Can PRL.gg Retract A Document Already Downloaded?", a: "No. Revoking access affects future visits through the short link only." },
       { q: "Will The People Who Should Have Access Need A New Link?", a: "No. All of these options keep the same short link." },
     ],
-    related: ["security/disabling-links", "security/changing-link-passwords", "security/country-restrictions", "features/link-security"],
+    related: ["security/disabling-links", "security/changing-link-passwords", "security/country-restrictions", "product/link-security"],
     status: "verified",
   },
   {
@@ -2525,7 +2525,7 @@ const pages: PageEntry[] = [
       { q: "Does Active Mean The Destination Works?", a: "Not necessarily. Status describes the link. Link health scanning checks whether destinations work." },
       { q: "Where Do I See Link Status?", a: "In the dashboard and Links list, where each link's status is shown at a glance." },
     ],
-    related: ["security/disabling-links", "security/extending-and-reactivating-links", "features/link-expiration", "features/password-protection"],
+    related: ["security/disabling-links", "security/extending-and-reactivating-links", "product/link-expiration", "product/password-protection"],
     status: "verified",
   },
   {
@@ -2611,7 +2611,7 @@ const pages: PageEntry[] = [
       { q: "Can I See Who Edited A Link?", a: "Yes. The Links list shows who created and last edited each link, and its History shows each change." },
       { q: "Can I See How Active Each Team Member Is?", a: "Yes. Team activity shows per-person activity over 7, 30 or 90 days." },
     ],
-    related: ["security/roles-explained", "security/sessions-and-devices", "security/disabling-links", "features/link-security"],
+    related: ["security/roles-explained", "security/sessions-and-devices", "security/disabling-links", "product/link-security"],
     status: "verified",
   },
   {
@@ -2693,7 +2693,7 @@ const pages: PageEntry[] = [
       { q: "Where Are Roles Configured?", a: "In Roles & access within the PRL.gg app." },
       { q: "How Do I Get The Full Permission Details?", a: "Ask the PRL.gg team, for example by booking a call at https://prl.gg/book-a-call/." },
     ],
-    related: ["security/team-permissions", "security/sessions-and-devices", "features/link-security", "security/disabling-links"],
+    related: ["security/team-permissions", "security/sessions-and-devices", "product/link-security", "security/disabling-links"],
     status: "needs-client-input",
   },
   {
@@ -2774,7 +2774,7 @@ const pages: PageEntry[] = [
       { q: "What Happens With A Temporary Password?", a: "The person must choose their own password at their first sign-in." },
       { q: "Does PRL.gg Support Two-Factor Sign-In?", a: "It is not described in PRL.gg's published information, so we do not claim it. Ask the PRL.gg team if you need it." },
     ],
-    related: ["security/team-permissions", "security/roles-explained", "features/link-security", "security/revoking-access"],
+    related: ["security/team-permissions", "security/roles-explained", "product/link-security", "security/revoking-access"],
     status: "verified",
   },
   {
@@ -2860,7 +2860,7 @@ const pages: PageEntry[] = [
       { q: "Are PRL.gg Redirects Served Securely?", a: "Every hop is served over HTTPS, with link rules applied before the visitor reaches the destination." },
       { q: "What Should Happen To Old Links?", a: "Retire them with an expiry date or by disabling them, or point them somewhere still relevant." },
     ],
-    related: ["features/link-security", "security/link-status-explained", "security/disabling-links", "qr-codes/qr-code-best-practices"],
+    related: ["product/link-security", "security/link-status-explained", "security/disabling-links", "qr-codes/qr-code-best-practices"],
     status: "verified",
   },
 ];

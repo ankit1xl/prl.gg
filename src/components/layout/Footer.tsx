@@ -33,9 +33,9 @@ const middleColumns = topColumns.filter((c) => c !== rightColumn && c !== leftCo
 const VISIBLE = 8;
 
 const featureCards = [
-  { icon: Link2, title: "URL Shortener", sub: "Short Links, Your Way", tag: "Create", href: "/features/url-shortening" },
-  { icon: BarChart3, title: "Link Analytics", sub: "Every Click, Counted", tag: "Track", href: "/features/link-analytics" },
-  { icon: ShieldCheck, title: "Link Security", sub: "Passwords And Expiry", tag: "Secure", href: "/features/link-security" },
+  { icon: Link2, title: "URL Shortener", sub: "Short Links, Your Way", tag: "Create", href: "/product/url-shortening" },
+  { icon: BarChart3, title: "Link Analytics", sub: "Every Click, Counted", tag: "Track", href: "/product/link-analytics" },
+  { icon: ShieldCheck, title: "Link Security", sub: "Passwords And Expiry", tag: "Secure", href: "/product/link-security" },
   { icon: LifeBuoy, title: "Help Centre", sub: "Guides And Answers", tag: "Support", href: "/support/help-centre" },
 ];
 
